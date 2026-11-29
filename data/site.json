@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T20:06:15.123Z",
+ "updated": "2026-11-29T07:29:53.341Z",
  "ticker": [
   {
    "name": "Mortgage, 30-yr",
@@ -5279,12 +5279,20 @@
  "news": {
   "top": [
    {
-    "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?",
+    "title": "Many Americans finding inventive ways to save on grocery costs",
+    "source": "CBS News",
+    "link": "https://www.cbsnews.com/news/americans-inventive-ways-to-save-grocery-costs/",
+    "at": "2026-11-29T02:34:26.000Z",
+    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/11/29/a0477721-c0fe-4e60-8973-556dd56c9d36/thumbnail/1200x630/cc3eba1b6b6a071f5e9baea2c00b9349/1795916959282.png",
+    "desc": "With grocery prices up about 33% between January 2019 and June 2026, many Americans are looking for new ways to save."
+   },
+   {
+    "title": "‘I’ve been a stay-at-home mom’: I’m 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)?",
     "source": "MarketWatch",
-    "link": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
-    "at": "2026-11-28T18:03:00.000Z",
-    "image": "https://images.mktw.net/im-83830528",
-    "desc": "“Retirement is a financial status, not an age.”"
+    "link": "https://www.marketwatch.com/story/ive-been-a-stay-at-home-mom-im-50-and-have-a-chronic-illness-my-husband-lost-his-job-should-he-raid-his-401-k-63e59123?mod=mw_rss_topstories",
+    "at": "2026-11-28T22:30:00.000Z",
+    "image": "https://images.mktw.net/im-96657818",
+    "desc": "“Our financial and healthcare situation has become increasingly concerning.”"
    },
    {
     "title": "Saudi Arabia shifts Vision 2030 spending amid economic and security pressure",
@@ -5293,14 +5301,6 @@
     "at": "2026-11-28T06:00:01.000Z",
     "image": "https://image.cnbcfm.com/api/v1/image/108560129-1795788133101-gettyimages-2242624345-GERMANY_BGD2025.jpeg?v=1795788271&w=1920&h=1080",
     "desc": "The Kingdom is moving from \"spending and delivery at any cost\" to \"spending and delivery at the right cost,\" Economic Minister Faisal Alibrahim told CNBC."
-   },
-   {
-    "title": "OpenAI countersues Apple over allegations of stealing trade secrets",
-    "source": "CBS News",
-    "link": "https://www.cbsnews.com/news/openai-countersues-apple-trade-secrets-lawsuit/",
-    "at": "2026-11-27T22:14:43.000Z",
-    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/11/27/645a0ac7-a8af-42d8-946b-15f1187a8ff6/thumbnail/1200x630/523edf328ef7d5f2a2f820e325996829/gettyimages-2289413265.jpg",
-    "desc": "OpenAI alleged in a lawsuit Friday that Apple sets up departing employees to be accused of stealing trade secrets."
    },
    {
     "title": "Record spending expected on Black Friday",
@@ -5319,12 +5319,20 @@
     "desc": "Beijing says new levies amount to ‘political manipulation’, while Brazil ‘will not yield to this type of threat’ Trump proposing new tariffs on 14 partners including China and EU Beijing has said it reserves the right to"
    },
    {
-    "title": "We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401(k) balance",
+    "title": "How apps are helping Americans save money on groceries by finding discounts online",
+    "source": "CBS News",
+    "link": "https://www.cbsnews.com/video/how-apps-are-helping-americans-save-money-on-groceries-by-finding-discounts-online/",
+    "at": "2026-11-29T02:26:31.000Z",
+    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/11/29/8bdbd7ba-7594-406e-900c-cbc1161353e3/thumbnail/1200x630/9eb73c8d2d905dd0ae1ee99b8c168431/cbsn-fusion-how-apps-are-helping-americans-save-money-on-groceries-by-finding-discounts-online-thumbnail.jpg",
+    "desc": "Amid an affordability crisis in the U.S., a retired Pennsylvania couple is helping their social media followers save money on groceries through a unique app that finds online discounts. Ali Bauman has the story."
+   },
+   {
+    "title": "I’m terrified of a market crash. Should I put $400,000 of my $1 million retirement savings into an annuity?",
     "source": "MarketWatch",
-    "link": "https://www.marketwatch.com/story/we-are-living-in-perilous-times-if-nvidias-jensen-huang-dictates-your-401-k-balance-e0942d1e?mod=mw_rss_topstories",
-    "at": "2026-11-28T16:00:00.000Z",
-    "image": "https://images.mktw.net/im-58425830",
-    "desc": "Why did a futurist with Huang’s prescient vision build a company where all roads lead to him?"
+    "link": "https://www.marketwatch.com/story/were-in-our-50s-and-terrified-of-a-market-crash-should-we-put-400-000-of-our-1-million-retirement-savings-into-an-annuity-1943f240?mod=mw_rss_topstories",
+    "at": "2026-11-28T22:15:00.000Z",
+    "image": "https://images.mktw.net/im-36389545",
+    "desc": "“We have a house worth $450,000. Our combined annual income is $125,000.”"
    },
    {
     "title": "Even the price of toys is on the rise. How Americans are scaling back holiday plans",
@@ -5335,28 +5343,20 @@
     "desc": "U.S. consumers face higher food, travel and gift costs in 2026 as inflation and Iran-war energy shocks pressure holiday budgets."
    },
    {
-    "title": "Allstate roiled by tech outage over Thanksgiving week",
+    "title": "OpenAI countersues Apple over allegations of stealing trade secrets",
     "source": "CBS News",
-    "link": "https://www.cbsnews.com/news/allstate-roiled-tech-outage-thanksgiving-week/",
-    "at": "2026-11-27T15:06:52.000Z",
-    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/11/27/f99d84ce-f00f-4e72-8a6d-cc0fdef3bfa6/thumbnail/1200x630/a44e8396eee5d63c3bd1013260c38522/gettyimages-2306519918.jpg",
-    "desc": "The insurer's systems are out of commission during the busiest road travel period of the year, leaving customers unable to access roadside assistance."
+    "link": "https://www.cbsnews.com/news/openai-countersues-apple-trade-secrets-lawsuit/",
+    "at": "2026-11-27T22:14:43.000Z",
+    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/11/27/645a0ac7-a8af-42d8-946b-15f1187a8ff6/thumbnail/1200x630/523edf328ef7d5f2a2f820e325996829/gettyimages-2289413265.jpg",
+    "desc": "OpenAI alleged in a lawsuit Friday that Apple sets up departing employees to be accused of stealing trade secrets."
    },
    {
-    "title": "Inflation is still hot, fueled in part by the AI boom",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/11/25/nx-s1-6053958/inflation-is-still-hot-fueled-in-part-by-the-ai-boom",
-    "at": "2026-11-25T22:04:36.000Z",
-    "image": null,
-    "desc": "The U.S. economy grew at a rapid clip during the summer and early fall, due in part to the artificial intelligence boom. That boom is also fueling higher inflation and rattling the stock market."
-   },
-   {
-    "title": "What’s the most tax-efficient way to donate to charity?",
+    "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?",
     "source": "MarketWatch",
-    "link": "https://www.marketwatch.com/story/whats-the-most-tax-efficient-way-to-donate-to-charity-3f5864bb?mod=mw_rss_topstories",
-    "at": "2026-11-28T14:27:00.000Z",
-    "image": "https://images.mktw.net/im-62972885",
-    "desc": "How to make your donations beneficial for both you and the recipient"
+    "link": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
+    "at": "2026-11-28T18:03:00.000Z",
+    "image": "https://images.mktw.net/im-83830528",
+    "desc": "“Retirement is a financial status, not an age.”"
    },
    {
     "title": "‘Ready for any storm’: UAE minister optimistic on economy as IMF lifts forecast",
@@ -5367,22 +5367,20 @@
     "desc": "The UAE is optimistic about achieving 7%-8% economic growth next year, banking on a \"different\" economic model."
    },
    {
-    "title": "Judge declines to issue long-term ban on tax-funded pro-Trump ads",
+    "title": "Allstate roiled by tech outage over Thanksgiving week",
     "source": "CBS News",
-    "link": "https://www.cbsnews.com/news/judge-declines-long-term-ban-pro-trump-ads/",
-    "at": "2026-11-26T01:07:04.000Z",
-    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/11/26/a731a1da-a089-4e72-ad3d-1200c674f4b1/thumbnail/1200x630/343162f9c2a1e5fbdfc0339ad246a5e6/gettyimages-2306218288.jpg",
-    "desc": "A federal judge has sided against Democrats on the federal government's taxpayer-funded political ads, which critics say were illegal propaganda intended to promote President Trump."
+    "link": "https://www.cbsnews.com/news/allstate-roiled-tech-outage-thanksgiving-week/",
+    "at": "2026-11-27T15:06:52.000Z",
+    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/11/27/f99d84ce-f00f-4e72-8a6d-cc0fdef3bfa6/thumbnail/1200x630/a44e8396eee5d63c3bd1013260c38522/gettyimages-2306519918.jpg",
+    "desc": "The insurer's systems are out of commission during the busiest road travel period of the year, leaving customers unable to access roadside assistance."
    }
   ],
   "housing": [
    {
-    "title": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
-    "source": "MarketWatch",
-    "link": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
-    "at": "2026-11-28T13:00:00.000Z",
-    "image": "https://images.mktw.net/im-71398430",
-    "desc": "Some countercultural advice this Black Friday: stop buying stuff, plus other rules for downsizing."
+    "title": "Today’s Refinance Mortgage Rates | Rates Chart",
+    "source": "NerdWallet",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWlF1X1h3N25UOUQ2SXphbHpiZXlHb1l4eWdZOFhvT1FkTkNFNXVtc1pOVWhPRGNoYlJzcU1yZVp6NU83VUtoY3kzODItcDFIRWIta241QVFiNUc3dkdwOV9ydDlHWHhBWnBkeTlMQzlJM3YzY3c?oc=5",
+    "at": "2026-11-29T01:32:26.000Z"
    },
    {
     "title": "Housing market outlook: Zillow says mortgage rates will stay above 7% until at least mid-2027",
@@ -5391,22 +5389,10 @@
     "at": "2026-11-28T16:27:00.000Z"
    },
    {
-    "title": "Today’s Refinance Mortgage Rates | Rates Chart",
-    "source": "NerdWallet",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWlF1X1h3N25UOUQ2SXphbHpiZXlHb1l4eWdZOFhvT1FkTkNFNXVtc1pOVWhPRGNoYlJzcU1yZVp6NU83VUtoY3kzODItcDFIRWIta241QVFiNUc3dkdwOV9ydDlHWHhBWnBkeTlMQzlJM3YzY3c?oc=5",
-    "at": "2026-11-28T15:54:10.000Z"
-   },
-   {
     "title": "Homeowners Are Becoming Accidental Landlords Rather Than Giving Up Their Low Mortgage Rates",
     "source": "Yahoo Finance",
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUkpFUExyVVBUNnp3QnR3MTJOSmZuRC1xbklNMjhGVE8zeE42cjl1MWs2ZWRIeWZwRzhhOWRZYVRMNGJMQXBYeVlOdWhWNXZRd1BYeTE3dlYwVjVhZEpuTHZoRHJHVHZsTzIxTVRXTi1iVzVKeEVPdU9QUWxPZy1LcUJiSTBsTnFvbW5lZEQ4M2pjVlVhLS1QZHJnM1c4R1dmaXo0MXE4dGVWcHJ2SEE?oc=5",
     "at": "2026-11-28T12:30:06.000Z"
-   },
-   {
-    "title": "Home Trust Mortgage Review 2026",
-    "source": "NerdWallet",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5UWszeU16S3RibFF2NFF1cHVlLWczUHBwWm9qdmVRUVNzd2FhZEJwNUZfajVKY0NyMUFFZldubGpJbHcyODJ1M2IwZnZJcHlrRlRrbkZ5UldQT3lDbEdoSjVPYjRpYzRkUnZmdg?oc=5",
-    "at": "2026-11-28T12:14:18.000Z"
    },
    {
     "title": "Mortgage and refinance interest rates today, Saturday, November 28, 2026: Purchase and refinance mortgage rates down from last week",
@@ -5415,19 +5401,39 @@
     "at": "2026-11-28T11:00:00.000Z"
    },
    {
-    "title": "Mortgage Rates Today: 27 November 2026",
-    "source": "Forbes",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RNjQ3M0x3M1JqQ1BhbVFVRFlhWXpMMHhvVnBjWmdNY1RtdkhJeTBXSlpUOTUydnI2ZU5XMnd1d0RaM3FRX2lGaDV6NkxoX2FvMUtDUnFpRkhWNXFvUTkwSENQZnhxYUU2azFn?oc=5",
-    "at": "2026-11-27T14:24:00.000Z"
+    "title": "Mortgage rates dip, but remain near 2026 high",
+    "source": "Los Angeles Times",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNXhOR0dILThaT1B3UWVtV3pZVTFGS3UtLWhPSGdDUWZkR19rNHJ2UkpjZThfS0trNTB2RVByS1k1YWRETTd2TE5NaFZSb0l2Qi1uQ3c1X2hKcEx6ZVRRVTRReHREYWVmM0ZXWEhrV3dQZklnS1ppX2xZSDRrdGp1VkVJOWNveTh3Q1dCQjNWUmUzbVFJVm5rU3FR?oc=5",
+    "at": "2026-11-27T17:24:00.000Z"
    },
    {
     "title": "Mortgage and refinance interest rates today, Friday, November 27, 2026: Mortgage rates mixed leading up to the weekend",
     "source": "Yahoo Finance",
     "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQeEtTSjVXYUhDcTlMdmhESVhSNXlwbjNERW5XOGN2T3dNamFXMjFXTjZWYlc3Y1RvNGNMN25wUnFZN0dKNUp5M1FvWDh0SVY4bklFdGs3b040LS11bWMzbHZubGFxbE5zZzkwaWxseEx0dmFyLXV0bEFiYVJIdmN6dV9icXUwdm1HYlEwRm9pMktIOUUxcG41a1phWF9CaUNfQzE2Y3VNZTdiQmdOcnRSZU05QnRRVjJrQUFYMldrQ0s0bTZGWTVPeDd3ZVVzX1lQMEhQRFVNdWpJVURLano2dThmMHBpMlpRQVVGZDJFeDk0NFc0Uk9fdDU4NzBnT1R2RFVMOXNuV1lvczcxNllMaW5tNHVLY0M3THc?oc=5",
     "at": "2026-11-27T11:00:00.000Z"
+   },
+   {
+    "title": "Current Indiana Mortgage And Refinance Rates",
+    "source": "Forbes",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0zejBKamZfX0RwUUlkaklmSmt1UFRzbmRRWkR3aWtPanowNENyRnZvT3h5S2poRU5uWEtQdFdVVmZMdjNVUmhmU0dJOGQxclhJZkZZZTRoNXJUdWdjUXRuYTdEWXpOR2ZEYS1SbWhPOXQ?oc=5",
+    "at": "2026-11-27T10:14:00.000Z"
+   },
+   {
+    "title": "Current Georgia Mortgage And Refinance Rates",
+    "source": "Forbes",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1xbGdsUk1DdG0xLXhoNERSSGxMUnVSYlN3SkRtR2VwdWFKWG96eTNJZDhJT0NneHVnNWctUnZLRnVQSHRldTgzR2RYMmUzR1ZjcC1Ma2h6YWs3SEpUR2tkWktlVTFfbWRrek5wdXMzbHY?oc=5",
+    "at": "2026-11-27T10:10:00.000Z"
    }
   ],
   "inflation": [
+   {
+    "title": "Many Americans finding inventive ways to save on grocery costs",
+    "source": "CBS News",
+    "link": "https://www.cbsnews.com/news/americans-inventive-ways-to-save-grocery-costs/",
+    "at": "2026-11-29T02:34:26.000Z",
+    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/11/29/a0477721-c0fe-4e60-8973-556dd56c9d36/thumbnail/1200x630/cc3eba1b6b6a071f5e9baea2c00b9349/1795916959282.png",
+    "desc": "With grocery prices up about 33% between January 2019 and June 2026, many Americans are looking for new ways to save."
+   },
    {
     "title": "U.S. tariff-hike threats pile pressure on partners to sign trade deals",
     "source": "CNBC",
@@ -5445,45 +5451,47 @@
     "desc": "Beijing says new levies amount to ‘political manipulation’, while Brazil ‘will not yield to this type of threat’ Trump proposing new tariffs on 14 partners including China and EU Beijing has said it reserves the right to"
    },
    {
-    "title": "Inflation is still hot, fueled in part by the AI boom",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/11/25/nx-s1-6053958/inflation-is-still-hot-fueled-in-part-by-the-ai-boom",
-    "at": "2026-11-25T22:04:36.000Z",
-    "image": null,
-    "desc": "The U.S. economy grew at a rapid clip during the summer and early fall, due in part to the artificial intelligence boom. That boom is also fueling higher inflation and rattling the stock market."
+    "title": "How apps are helping Americans save money on groceries by finding discounts online",
+    "source": "CBS News",
+    "link": "https://www.cbsnews.com/video/how-apps-are-helping-americans-save-money-on-groceries-by-finding-discounts-online/",
+    "at": "2026-11-29T02:26:31.000Z",
+    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/11/29/8bdbd7ba-7594-406e-900c-cbc1161353e3/thumbnail/1200x630/9eb73c8d2d905dd0ae1ee99b8c168431/cbsn-fusion-how-apps-are-helping-americans-save-money-on-groceries-by-finding-discounts-online-thumbnail.jpg",
+    "desc": "Amid an affordability crisis in the U.S., a retired Pennsylvania couple is helping their social media followers save money on groceries through a unique app that finds online discounts. Ali Bauman has the story."
    },
    {
-    "title": "US Gas Prices Are Falling—but These States Face a Spike",
-    "source": "Newsweek",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQVRFSjZNaTdVQ3d5SzhEQlN5QUVwTVA1bW51REg4VjdRaV9OTnFKcXJSLU45RmxhMjFNNnlibzFPLW1CQ3pqMGFaZTlNbGloamVkSENFUVdMTzRVSlJJWmhqMHRoYnZoeXhoVWxteEFha0dtV1FPbi0zaThzMnVJYXRwdG0tX3hlYzV4NkE4TlhENmc?oc=5",
-    "at": "2026-11-28T17:42:00.000Z"
+    "title": "ECB Saw Need for Another Rate Hike Unless Inflation Outlook Improved ‘Significantly’",
+    "source": "WSJ",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOU2g3T2NNRnFfQ3pTa3ZBaldiSjZlOElVeV9ubUJpQWQ4ZXhRRzJ1VWtDZVpXUnhMajVQXzRTemdoVml3WUVoQm9NNzlwd1A3N3BjVm44VExaYWhLelQyTkppcmNxNnRIRElVYnhOUThpcl9uZ3FTQUNIQU1WMk1iLV9YZU5RZ2M0dkhiOFotUk5MRGFxRWg4dzk2MFVJX25sa3RjZVVYeElVR1l4dEx2REFiU0NZZUFndUFvZGFMY29oTFNuZFpCVjFuMjNuSm92?oc=5",
+    "at": "2026-11-28T23:22:09.000Z"
    },
    {
-    "title": "Weather, supply uncertainties may accelerate India inflation, report says",
+    "title": "She Bought Silver at 66 to Protect Her Social Security From Inflation. Her 2027 Raise Is 3.6%, and the Silver Fund Is Down 44.71% This Year",
+    "source": "Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbWFCU2Nwd2JwdkdSbGJlY21QZjhWSTBYZ3BfSFpiM01xYjVacUdPVHlCNVdTMUE5YWZ3VUZpd2tVeFJGa3Z5WTZ5MWFnSGVSbWpFTlFWUVNDQmlaZkFHc0J0c0tUWm5FUldaNnZQMXVzaEIzTWxQZWNhanFjNFlwSHlBVUV0aUhaaHJDTHBjUmtVX00tWGREVkNwd2dzRzQ?oc=5",
+    "at": "2026-11-28T21:04:58.000Z"
+   },
+   {
+    "title": "Steady US Job Growth Set to Keep the Fed’s Focus on Inflation",
+    "source": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWFZHUS1tZm51Tm9uSVRDODVGVHFLRWduTjdZMEJQRFpOQW9hSnJweE0yNnJpUlpzal9jblpZNEpBbUUxbDVmTkstZF8yWHlqRG5VSmFpQmlhTzZuTlhtZzhEN0RhM1dSOHlMTkFDRnpEUklna29Rb05KRHB4UDJ2MzFYWWJMXzk0NWdkNEl6QkstUENtbEV3NFF0a1duRlNZRWNRMWFtNUZvT3ZYZEhGcHVn?oc=5",
+    "at": "2026-11-28T21:00:00.000Z"
+   },
+   {
+    "title": "Iran rial hits record low near 3 million per dollar as inflation, sanctions bite",
     "source": "Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQnFCVFNaUTFCYVRvQ2t2Wi1oeG1zUWdkQnpqT1R1MG1sQy10cHZ6SmpycF9tSG05dV9fV2EtbUJrR1lhUEtYVWt1N0lzWnFSdlYwdVRpTFNPXzJVQjhHc2c4S1ZnN004UE9ydk05VjFxUDZVT2h0UWxEdXZtamxqSlkwS0hJdTFkTHRaaFhJYXBoMmZldHBuUmNaYjJSQkhiYTZPVlZqWVE5VWdDdFVoX1RhRjBRYnpLa2l3?oc=5",
-    "at": "2026-11-28T09:05:43.000Z"
-   },
-   {
-    "title": "Black Friday shoppers undeterred by inflation and bad weather",
-    "source": "AP News",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQS1feGtndkRIT3NUc2hNSFhEX2pNWXZOR0JBSkdpT196Zk5sdlFqc0NpNUVnRmtnQ2xDUjNNcXF2VnF3a05oejFCZHZzODZ5NXN5NFNOZUVMQmRWdEg4dC05dHFTcHBiZVpjUFRpT2xCaGtXcm54eXRwWTNYOXp3R2NDV2VqSFVURVJZMG9wUElMaWdxamVEOTJCcTNNMDM1WlYw?oc=5",
-    "at": "2026-11-28T01:15:00.000Z"
-   },
-   {
-    "title": "Video: Black Friday Shoppers Flock to Stores Despite Rising Inflation",
-    "source": "The New York Times",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZ3Fsb3pDQlpHWjV6V0RuM3NNakdOR0JTb2tRWkpTSk9RQllvMHhmblUyVWN3aXFvZGwwTDFMaTNEWF94VWRQUFdlQW9TaTNqaU5aZ004WllodlhNTEVlN3MzZ0t4cXFtTXExNm1mVlNHSURvSTN1VUtacERVRi1mVTJqai1mZUo0WnVtbnJQSVZqcFhyM3FQbW9LelMybUFuVmpXSFBrc1JLYnd5Y1RnS09oV2lWX0E?oc=5",
-    "at": "2026-11-27T23:56:31.000Z"
-   },
-   {
-    "title": "Inflation is squeezing Americans so bad grocery bills are reason Black Friday shoppers cut back",
-    "source": "Fortune",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNa3doN0lsQmtPZ2VxQlZGS3hlNTlHbnd1ZVN3V3ZfOXR6SEwtUEpfcmFXUEUzdVlPa2FvSWc2cEl3QktMRnJUZ0F2Vm1lTVV6eE1QSVlWUHhHcU12VndYSzRrU3J3NEFRd2M0ODFNcHA3OUN1eEhDT2oyMUROcV9lWEV3Y3dsT1FsbjZmYmU3dnhtY001M1czUENaNDRkVzN0Tl9oRTBKZmdOSDlueEFqemxRcy11QnF5SDJhSV9WYzZRZW9DMDhNZnFDZjU?oc=5",
-    "at": "2026-11-27T19:37:00.000Z"
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVlV3UUQ5MlRjNWZ3b0VrRGVEa05LYXA4NEtwUjMyMTZlZlVLdWZtZWpkdUViLWNvem9QZU5kN2JuNnhwWHhCNmVuRU1xcllPV2FqZGlhbVRwVHItZ1BsMkNZR25FMXFnVXFrR1hVS0hVLUw4c3lleFp1NlM4RU5lTHRoUldFVE4zbllNbmtadFhuOEJ0ZmwxR09ob3pmY0VOWWF0MTYzdTNFUDB0Ml9HSXhDUllEd0g2c0hr?oc=5",
+    "at": "2026-11-28T19:34:42.000Z"
    }
   ],
   "jobs": [
+   {
+    "title": "‘I’ve been a stay-at-home mom’: I’m 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)?",
+    "source": "MarketWatch",
+    "link": "https://www.marketwatch.com/story/ive-been-a-stay-at-home-mom-im-50-and-have-a-chronic-illness-my-husband-lost-his-job-should-he-raid-his-401-k-63e59123?mod=mw_rss_topstories",
+    "at": "2026-11-28T22:30:00.000Z",
+    "image": "https://images.mktw.net/im-96657818",
+    "desc": "“Our financial and healthcare situation has become increasingly concerning.”"
+   },
    {
     "title": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
     "source": "MarketWatch",
@@ -5493,16 +5501,22 @@
     "desc": "“He explained that he wasn’t trying to hide the payment, but his former wife lost her job in a medical billing company.”"
    },
    {
+    "title": "Steady US Job Growth Set to Keep the Fed’s Focus on Inflation",
+    "source": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWFZHUS1tZm51Tm9uSVRDODVGVHFLRWduTjdZMEJQRFpOQW9hSnJweE0yNnJpUlpzal9jblpZNEpBbUUxbDVmTkstZF8yWHlqRG5VSmFpQmlhTzZuTlhtZzhEN0RhM1dSOHlMTkFDRnpEUklna29Rb05KRHB4UDJ2MzFYWWJMXzk0NWdkNEl6QkstUENtbEV3NFF0a1duRlNZRWNRMWFtNUZvT3ZYZEhGcHVn?oc=5",
+    "at": "2026-11-28T21:00:00.000Z"
+   },
+   {
+    "title": "SAP weighs 10,000 job cuts again in brutal 2026 AI tech layoff cycle",
+    "source": "Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOc2tqMTdzVmEyUkxwd0xWcTk3UzhTOWkzakxwLVpsUGR0a1NHMXdic3FnaGlWX2VwNXJFamt0aFp4MzRzenhxaWpZc1NDNXAwS2duMDZ2N0hDQTZscmtDSTBGSkRfbk1Wb1c1UWdNTEw5U1ZIR3l0VHZ2Z2R4UU1SZFVyaDVaMGJQbVFrMS1B?oc=5",
+    "at": "2026-11-28T15:37:00.000Z"
+   },
+   {
     "title": "US Jobs Report Could Shift DICK'S Sporting Goods Stock And Other Consumer Winners",
     "source": "Yahoo Finance",
     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORVNpcXVhcXNRcGJmaUJ4NHh6OHVkTE43M09yWjlHQXd0eFg0bmh2SDRrT0lOZGRLNXE5ZUFkZmVQaHU2cGd6S2JBbC1UeXd4UUl5OUxwYWFSU3JGVGFGX2ZNM1p6MVNxTlEwRTQ3UnhVUHE4dlNaV1UydEgyVVlOcTVmV21yN2VJQ0N5aGYxcm9NQ2dfUGc?oc=5",
     "at": "2026-11-27T21:15:48.000Z"
-   },
-   {
-    "title": "The Most Versatile College Majors: Which Degrees Let Graduates Adapt as Job Markets Change",
-    "source": "Investopedia",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZVZRM3UzeFcxdjhiQTkzUlZtWXRabWhRNWRwXzZmR2RTZDF5NnRpUjd5Q3RHV1RVQVZQY2JmenhxS3VqOXpUZG1JVC0wMjBDV1l4aWhHbGVXNkJUWGt1ZXMzSmtHam5wQjdUaUpNdDRzTFkySWV1NjJQTGhhZWdZVGhaNWIxa0RHbi1rYkUzaVhnb3BnWGFZb1NwWkpIbEx3b3VwM3NzWlBkU0tKNXpTVFRmTXFUZlNBdlNqNWh6WUZOWFo0aXc?oc=5",
-    "at": "2026-11-27T20:05:00.000Z"
    },
    {
     "title": "What you should expect from the November jobs report",
@@ -5521,26 +5535,38 @@
     "source": "MarketWatch",
     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTzBYNzI3a0p4YVJPUXBENllKbGZ2Q01EZzFyNTEzM3lsaTBUTHVDU29XbnZtS0lMNnhMVkloSjhTdUV3MmpuNWhmUFhpSFRpRXZzM2VyLW5raWhCRjFmdEpNTEZRUkkyUnZkcEthUnZuN2Z3cnZRQU5EZGlPYWxsdUc3RDlUMERSNXNHVW5JUGpaOTRvZUlMTkRmQnJVaWpxNlkwSlVuT0k4QTloRDdjNlQxZ0lfNWsxSFh1aHFZb29GcWZqeTlhbU9n?oc=5",
     "at": "2026-11-27T10:49:00.000Z"
-   },
-   {
-    "title": "German unemployment falls, but agency says revival not in sight",
-    "source": "Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWC0zaXkzRTlfR3NuSjFZa2V2dWtMa293aVp5MUV4NEZXdlRYVzZPVmdIV2M4bldtYl9DcFJtcU1YRVFBdWpvdzlYY3lLd1BQSHN5eldVMTVIam9nR0lmY0pWUWNuYklQbE1fd0xocUQ0SE0xNkhhVEY4UFZ1M0dBX2t3LTAtOUVjODRxRlJ4ZmRyS3BqVmtMaWlwVQ?oc=5",
-    "at": "2026-11-27T09:48:37.000Z"
-   },
-   {
-    "title": "New Layoff Data Show Job Cuts Down 41% So Far This Year",
-    "source": "WSJ",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9tRUQ3eGRWZVptRTlGZFB0TlFkS2dtWEZ3Tm4zeDBYeHFOQ1dyUm5nQ2J2TmtNWERob2s5TmlMQVg1aXNFaC1tSk5abVNKOHpsYXQ0bTNRT01ob3Vsb0lqUVNldDJEZWVrMzctdDlhSQ?oc=5",
-    "at": "2026-11-26T23:27:40.000Z"
    }
   ],
   "debt": [
    {
+    "title": "Treasury Yields Rise After Huang Returns as Nvidia CEO; European Bond Yields Slip",
+    "source": "WSJ",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ01XVnNSdmRPYmYxOWNxejJQZ3Zsa3Ywa21rWWNDSi0ydnk5N0RjZ1BNQS1BRnNuSlZDcXpkUkZ4QkQ0V25rLUQ1MjRMa2hsRWlOQy1HOVRadlBZcG5TT3NIZ0duRDJvb0JGVHc4ZFE4dlVQSDBQcDhuMTFsdkRuRGQ4djl3bDE4c3lpMjEzU0dZWHo1dlNRTWo5LThIMHZtVk9iVjhoWGR1azJKUEE?oc=5",
+    "at": "2026-11-29T06:50:49.000Z"
+   },
+   {
+    "title": "Ukraine’s national debt reaches $235 billion by late November",
+    "source": "Mehr News Agency",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQN3VNWHB1OGdUelk5aVp3ZnFQQVhxVWVfai1jamNfeXgwVjhrT3huT3pEeEQ4VEhlV01nbHU1NFpSUF9GY1JSRjFIVnNnVFlKV1A3aFNDQ1NJUnNWYkNKdEtwZDljb0owUXloVnkyeWVlZzI3RWJaeTY3N0MxMUZ6WDFGRDJaOEJjdVFDQU5oaVRQV3BuNUUtSGp6bW8?oc=5",
+    "at": "2026-11-29T06:10:00.000Z"
+   },
+   {
+    "title": "national debt so hai",
+    "source": "CILISOS",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdlQ0M3ZaNzJNdk1yNUY2WkhYRUtCQzJDWTVaY3o1TGVvenAyMzVZcVItMjhaSVRzdDVJeC1tRDJMNkVPZktvbnlKNzNfSGhTZkh2WGJDSlFCV2RzV01QNkdjZFVDT3l6em8ycFl3MjlGS3V4MG1HWl9qcUpBR1V0NkFmeno2U2Q4UUpIRXJqcHNLajEwbkZjY2RkWnp6SVNTQk5lVDY0NHRuNjdj0gGyAUFVX3lxTE5BZ09XMWl3MlplNXFFRHdyQjlfLTgtXzdZR05GVWR0aDRibWs3SmtVcWE2akZjSGpVRTRCSlVmOGtDYWlfLU9aek1ZQm9NQ3Ayb05BRGhZRlJQSUFHWjlYRWhmcXdOcFpzN05ka2dZenpnbnhWSVl2NmhiYnYwUE04a1M1Qm9XZlJDT015NmhwV3lQblpyclpjY1lHdnVUUHhJTUtJUkFYQ295RHZxTWRTYlE?oc=5",
+    "at": "2026-11-28T23:17:02.000Z"
+   },
+   {
     "title": "EUR/USD Slips as Rising Treasury Yields Lift Dollar Ahead of Key US and Eurozone Data",
     "source": "VT Markets",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNY0ZuUHp1enNyMWRRVE9YMDNLM0ktNWs0b29NSmhuSDNhLXdBTHVmMlRWWUJ2Tm9KMWNrUVFOeks3bnpyZ0czTDZ2Vnh3b2owQmY1Nll0SjNVQndtWWcxVG9SWm1kREpGTHFhYWZLa3l0dUdvU2I3WEVwMWNkbHlwNFFkam1HVjk3eEdVQUtsbU8tZDBsOXVtZkRUUmhOOXZ5T3hEYVpiZEFwcDBoZXp3Qy1UQXRrZUVTWE05VVdKdlNFSFFLazY5QVAyWQ?oc=5",
-    "at": "2026-11-28T15:29:32.000Z"
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOS19BYjNPeUpxTUM0dWRyMUhpOGYwekpNZWRmQnVOMHh0amZVcFpTMnFRMDBCMlhQZkNuS1BkeHlLZW1hRTVXMXJhZEsxaEx0MlVLeW9zMHAtNDNUSW9ZMlBHa2JUTk1tNVl0X24xdmk5aFZ0YU9EUk1ZR0lJd1kxUDRIV2M1cDJFNHNEbGVmZmhqeFJoam5LaG9mRVdKYUgwZjJwVkI5RW84MHFFWlFod3VQbTUtdk1OeVZ5VXkyRGJpSVhQTFhyODczc2Z2eHc?oc=5",
+    "at": "2026-11-28T20:46:31.000Z"
+   },
+   {
+    "title": "Lim: A brilliant idea",
+    "source": "SunStar Publishing Inc.",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1EZ3huaV8yTjl4T1lXcGhFWWpoRFo3YXdVR1hJYUlmaGJNcHdGeHU2dlJhTzFtOUhkZTQtRS1OMFNERHZJLWl6aklCb3RrOXZIeThZNkpjeEt5Y1NWWHJVMFAxQ3RzWDNjY2R5aUNkUdIBb0FVX3lxTE1EZ3huaV8yTjl4T1lXcGhFWWpoRFo3YXdVR1hJYUlmaGJNcHdGeHU2dlJhTzFtOUhkZTQtRS1OMFNERHZJLWl6aklCb3RrOXZIeThZNkpjeEt5Y1NWWHJVMFAxQ3RzWDNjY2R5aUNkUQ?oc=5",
+    "at": "2026-11-28T11:00:38.000Z"
    },
    {
     "title": "Sheboygan letters on national debt and delivery vehicles",
@@ -5559,30 +5585,6 @@
     "source": "investingLive",
     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaVZRdFczUjZoVzBlWjdJcngwRUNpM1VNcENKVTNTQlBnVVdiWGZrTzBHZFhvT0VyODNzUFN0dW51c1ZWQmM3SmUzUDc1b1MwWXhKQkRTRUpMNE1tTFYzYWExdW02TTJ0dnpUVnlHV2lrd0Y4bGppSlRzMGJxcGFzUmpoSWkyVl9fX2ZPM0Q2d0ZBd1Y5V2VHdGRObWFyZFh6QW5scDVPRWZTNVdMZWsw?oc=5",
     "at": "2026-11-28T04:30:08.000Z"
-   },
-   {
-    "title": "Japanese Yen weakens as US Treasury yields rise amid calmer equity markets",
-    "source": "www.tmgm.com",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVmEwSVlqOTFqcnMxTVB0Nk5XVXJGM0h4bVpHc0NMWDluUXlSeTNqbG1Idm5QZGM4ZnRlQTdIaDlvenZxd0l5dHJkb0k4MHV1cUpEVkd4NUk4Y1NZdWpqVWdualc1WDhWbkF2TFpiV0xpMjcxb2h4TFVWNGxCWDBYby1PWVJydnBya0E3S1ZxY2otYzVnSndHX19oeEdqdDFlZmswSENtY3FnNENWeTRIZjI0cS1OR2NKdkpaZG1MVlU0Q1ZnanIwaDh2M1FPWVRFWVQ4?oc=5",
-    "at": "2026-11-28T01:43:12.000Z"
-   },
-   {
-    "title": "U.S. Dollar Gains Ground Amid Rising Treasury Yields: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY",
-    "source": "FXEmpire",
-    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNkFkUGhqUTRReFFqcE1hd1dsdTd1cVltSlJhd2tmT29VSzRxTGR0cGs2YXFRRDZudUtnSGFFamQzSjE4bmZ1R2ktbXJIQl93aEtpTzVQd1NfRzRyUS16UFBZSFdCNDFENnNORFdwR3ljS2o5SGl3NTEyemdMbDNOU09UdkdTd3hCUnQ2Wl9rNmIzNTFRbnVPRFNxTFlIdC1JeFJ3czF1NlFhMmJnV1VNakVfX0lDQWVzNmVNcm9pMFNKUTF5aXVVckJ4TnJLU0FHSjgxZjk4bjlVekpiSmxPOQ?oc=5",
-    "at": "2026-11-28T00:56:00.000Z"
-   },
-   {
-    "title": "Gold prices surge Rs11,500 per tola",
-    "source": "The Express Tribune",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBjWFNIRkxLWUpqaWMySWUyZ2NzdlJuY2VfUE16MnBFZVE2aHd4M0doNHN5YkdJMldWaFN0TzVJeXUzcW5fVGJFX0RsMzlUdjZTUEo1YlduazlGVlh1ZUV0SEltTjJqajJydVJLMHNFdWt3dHpMM19HV0UyMNIBgwFBVV95cUxQc043R05zbS12LUtqdkVkckNvVjMtaG05N19vYmFxbm1vUF9VNHY2RnhQaWtFNnV5OGplWVQ5S3F6cVllTHBqTFJWa0pvdHlBclg1S3YyUEI1enRUYlRycFB1OEFYaXdlSFhRNGFzcVNvRG53YzYxQjdUUVB1RUItWUktOA?oc=5",
-    "at": "2026-11-28T00:29:15.000Z"
-   },
-   {
-    "title": "$3,700 target: Gold bulls withstand surging US Dollar and Treasury yields",
-    "source": "www.tmgm.com",
-    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcVA2TFBHUmxWNTlmUHg4VUxGSzN3Rzk3cFB1eEgzYVpreXY3OWZyamFJZ0FiYVNhdjZGWHFPamJqR2dFYkNCdEFVZWNpeElfVjktb05TbGZjNmVQMTJ5UllEak9IdnpNV3JOQVUwcEFGYndMMUJmYTJpWGl4NnZvbDY1ZE5kai15TFVkbmsyeGhMTDBtV0p2QnlCOE1NN3JrSVhod0E0RE84a2tnMHRpclhFNWZCdGhreGFEVkhiNUxwREx4cmJROGRPTThwcnF6X0Y0eg?oc=5",
-    "at": "2026-11-27T20:16:47.000Z"
    }
   ]
  }
