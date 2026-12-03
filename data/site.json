@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T02:35:48.303Z",
+ "updated": "2026-12-03T07:25:53.527Z",
  "ticker": [
   {
    "name": "Mortgage, 30-yr",
@@ -31,10 +31,10 @@
   },
   {
    "name": "10-yr Treasury",
-   "value": "4.93%",
-   "dir": "down",
-   "asOf": "2026-11-30",
-   "when": "Nov 30"
+   "value": "5.06%",
+   "dir": "up",
+   "asOf": "2026-12-01",
+   "when": "Dec 1"
   }
  ],
  "videos": [
@@ -4730,114 +4730,114 @@
     },
     {
      "name": "10-year Treasury yield",
-     "value": "4.93%",
-     "when": "Nov 30",
-     "asOf": "2026-11-30",
-     "change": "+0.84 pts vs. a year ago",
+     "value": "5.06%",
+     "when": "Dec 1",
+     "asOf": "2026-12-01",
+     "change": "+0.97 pts vs. a year ago",
      "dir": "up",
      "tone": "bad",
      "spark": [
-      4.25,
-      4.17,
-      4.32,
-      4.57,
-      4.62,
-      4.62,
-      4.79,
-      4.57,
-      4.55,
+      4.18,
+      4.15,
+      4.4,
       4.52,
-      4.54,
-      4.53,
-      4.25,
-      4.28,
-      4.32,
-      4.25,
-      4.35,
-      4.2,
-      4.34,
-      4.29,
-      4.32,
-      4.25,
-      4.37,
-      4.45,
-      4.54,
-      4.41,
-      4.51,
-      4.41,
-      4.34,
-      4.24,
-      4.42,
+      4.55,
+      4.67,
+      4.78,
+      4.6,
+      4.55,
+      4.43,
+      4.62,
       4.5,
-      4.35,
-      4.34,
-      4.22,
       4.29,
+      4.29,
+      4.27,
+      4.24,
+      4.38,
+      4.06,
+      4.4,
+      4.34,
+      4.29,
+      4.33,
+      4.37,
+      4.43,
+      4.51,
+      4.46,
+      4.49,
+      4.46,
       4.3,
+      4.26,
+      4.34,
+      4.46,
+      4.4,
+      4.38,
+      4.22,
+      4.24,
+      4.29,
+      4.24,
+      4.17,
+      4.01,
+      4.11,
+      4.18,
+      4.1,
+      4.14,
+      4.02,
+      4.02,
+      4.11,
+      4.11,
+      4.13,
+      4.04,
+      4.09,
+      4.18,
+      4.15,
+      4.18,
+      4.18,
+      4.19,
+      4.17,
+      4.24,
       4.26,
       4.22,
       4.04,
-      4.06,
-      4.16,
+      4.03,
+      4.05,
       4.12,
-      4.13,
-      3.99,
-      4.01,
-      4.11,
-      4.11,
-      4.14,
-      4.06,
-      4.09,
-      4.17,
-      4.18,
-      4.17,
-      4.14,
-      4.15,
-      4.15,
-      4.26,
-      4.24,
-      4.21,
-      4.09,
-      4.08,
-      3.97,
-      4.15,
-      4.28,
-      4.39,
-      4.44,
+      4.23,
+      4.34,
       4.35,
-      4.31,
+      4.34,
+      4.3,
       4.26,
-      4.31,
-      4.39,
-      4.38,
-      4.59,
-      4.56,
-      4.47,
-      4.56,
-      4.47,
+      4.35,
+      4.45,
+      4.42,
+      4.61,
       4.5,
-      4.44,
-      4.56,
-      4.55,
-      4.67,
-      4.67,
-      4.63,
+      4.46,
+      4.53,
+      4.43,
+      4.41,
+      4.48,
+      4.54,
+      4.57,
+      4.71,
       4.68,
-      4.65,
-      4.66,
-      4.79,
-      4.95,
-      4.94,
-      5.18,
+      4.69,
+      4.63,
+      4.69,
+      4.67,
+      4.77,
+      4.96,
+      5.01,
+      5.17,
+      5.28,
       5.24,
-      5.22,
-      5.09,
+      5.15,
       5,
-      4.94,
-      4.86,
-      5.12,
-      4.92,
-      4.93
+      4.91,
+      4.88,
+      5.1,
+      4.91,
+      5.06
      ],
      "source": "Federal Reserve"
     }
@@ -5279,36 +5279,44 @@
  "news": {
   "top": [
    {
-    "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
+    "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
     "source": "MarketWatch",
-    "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
-    "at": "2026-12-02T00:45:00.000Z",
-    "image": "https://images.mktw.net/im-59772288",
-    "desc": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”"
+    "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+    "at": "2026-12-03T03:45:00.000Z",
+    "image": "https://images.mktw.net/im-90868481",
+    "desc": "“I’ve read that this strategy is not always as successful as it sounds.”"
    },
    {
-    "title": "The $2,000 tax break you could lose if you don't act before Dec. 31",
-    "source": "CBS News",
-    "link": "https://www.cbsnews.com/news/giving-tuesday-charitable-tax-break-non-itemizers-dec-31/",
-    "at": "2026-12-01T22:27:11.000Z",
-    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/01/c7c91ea9-d811-4fed-8d31-b6935ec0813a/thumbnail/1200x630/ff0cef0cd39993256b585d6b1e9cc81f/gettyimages-2298811230.jpg",
-    "desc": "The tax deduction, introduced for the 2026 tax year, rewards taxpayers who make cash contributions to charitable causes. Here's what to know."
-   },
-   {
-    "title": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says",
+    "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
     "source": "CNBC",
-    "link": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html",
-    "at": "2026-12-01T19:57:38.000Z",
-    "image": "https://image.cnbcfm.com/api/v1/image/108312120-1779821426997-gettyimages-2277720954-AFP_B44A7JU.jpeg?v=1779821490&w=1920&h=1080",
-    "desc": "U.S. GDP growth will be reduced by about 0.2 percentage points this year as fewer immigrants come to the country and more people leave, according to the team."
+    "link": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
+    "at": "2026-12-03T02:44:30.000Z",
+    "image": "https://image.cnbcfm.com/api/v1/image/108256390-1769185145192-gettyimages-2256907598-davos_2026-01-18_1.jpeg?v=1782495399&w=1920&h=1080",
+    "desc": "AI will reshape millions of roles by 2032, while 64% of workers may need training to keep pace with changing job demands."
    },
    {
-    "title": "Why Scott Bessent is seen as a 'transformational' Treasury Secretary",
+    "title": "U.S. rents expected to rise in 2027, after easing for several years",
+    "source": "CBS News",
+    "link": "https://www.cbsnews.com/news/rent-housing-costs-2027-realtor/",
+    "at": "2026-12-02T22:35:00.000Z",
+    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2025/02/19/e15cb7e5-0de3-4289-8de9-a64b488b60e0/thumbnail/1200x630/01212af9881d9a854df77c0bb3d0a2a9/gettyimages-944371676.jpg",
+    "desc": "Renters are likely to face higher housing costs next year in many parts of the U.S., a new analysis found."
+   },
+   {
+    "title": "More Jobs and Fewer Immigrants Are Reshaping the Labor Market",
+    "source": "The New York Times",
+    "link": "https://www.nytimes.com/2026/12/02/business/economy/jobs-immigrants-us.html",
+    "at": "2026-12-02T18:53:17.000Z",
+    "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04biz-immigration-labor-01-mkpv/04biz-immigration-labor-01-mkpv-mediumSquareAt3X.jpg",
+    "desc": "Opposing forces could be good for some workers, even as they lead to shortages in critical sectors."
+   },
+   {
+    "title": "Job hunting? Employers prefer critical-thinking skills to AI chops",
     "source": "NPR",
-    "link": "https://www.npr.org/2026/12/01/nx-s1-6059522/why-scott-bessent-is-seen-as-a-transformational-treasury-secretary",
-    "at": "2026-12-01T18:10:24.000Z",
+    "link": "https://www.npr.org/2026/12/02/nx-s1-6058061/jobs-hiring-ai-communication-critical-thinking",
+    "at": "2026-12-02T10:00:00.000Z",
     "image": null,
-    "desc": "New Yorker staff writer Jason Zengerle discusses his profile of Bessent, who made a fortune working for billionaire George Soros before becoming MAGA. He's now tasked with steering the U.S. economy."
+    "desc": "With technology changing so rapidly, it turns out it's the old-fashioned soft skills that employers think will help new hires keep up."
    },
    {
     "title": "California’s consumer czar Rohit Chopra is coming for the chatbots",
@@ -5319,36 +5327,36 @@
     "desc": "Former CFPB chief discusses his new role as the state’s top consumer regulator, oversight of AI and why consumers feel powerless against corporations Rohit Chopra knows a thing or two about fighting for consumers. As the"
    },
    {
-    "title": "My wealthy brother and I split a $6,000 bill 50/50 for our parents’ Christmas flights and hotel. Is that fair?",
+    "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
     "source": "MarketWatch",
-    "link": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
-    "at": "2026-12-02T00:30:00.000Z",
-    "image": "https://images.mktw.net/im-47129320",
-    "desc": "“My costs last year came to $3,000, and they went straight onto my credit card.”"
+    "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
+    "at": "2026-12-03T03:30:00.000Z",
+    "image": "https://images.mktw.net/im-50910665",
+    "desc": "“He said I’m treating a conversation we had 10 years ago as a contract.”"
    },
    {
-    "title": "Tech fails now do more economic harm than many natural disasters",
-    "source": "CBS News",
-    "link": "https://www.cbsnews.com/news/tech-outages-november-2026/",
-    "at": "2026-12-01T22:08:34.000Z",
-    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/01/12668fd5-a8e4-49df-8b5e-90876d2afd63/thumbnail/1200x630/046482b59c21172b591044ed81e75238/gettyimages-2254127946.jpg",
-    "desc": "The Microsoft outage and other recent tech outages have cost the U.S. more than $6 billion in economic losses. \"It's not people's imaginations,\" one expert said."
-   },
-   {
-    "title": "Job openings rose in October to highest level in more than two years",
+    "title": "Here's why apartment rents heated up during the slowest month of the year",
     "source": "CNBC",
-    "link": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html",
-    "at": "2026-12-01T17:01:17.000Z",
-    "image": "https://image.cnbcfm.com/api/v1/image/108300171-1777569700351-gettyimages-2273898394-jr_17633_euk4z7nd.jpeg?v=1777569740&w=1920&h=1080",
-    "desc": "Available positions rose to 7.74 million, up by 214,000 from September to reach their highest since May 2024."
+    "link": "https://www.cnbc.com/2026/12/02/apartment-rent-november-2026.html",
+    "at": "2026-12-02T18:28:27.000Z",
+    "image": "https://image.cnbcfm.com/api/v1/image/108326338-1782325560501-gettyimages-2282597430-NYC_RENTS.jpeg?v=1796235469&w=1920&h=1080",
+    "desc": "November is traditionally the slowest month for apartment rentals, but rents are gaining, now positive annually for the second month in a row."
    },
    {
-    "title": "AI is coming for Santa's job. How much is a human ho-ho-ho really worth?",
+    "title": "MLB institutes lockout as owners push salary cap",
+    "source": "CBS News",
+    "link": "https://www.cbsnews.com/news/mlb-lockout-owners-push-salary-cap/",
+    "at": "2026-12-02T14:39:00.000Z",
+    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/01/284b96ff-cedf-4056-9a52-5826ae88ee8a/thumbnail/1200x630/34c26a830a2bfdcf3f95c97f11de3be2/gettyimages-2291590301.jpg",
+    "desc": "Major League Baseball enacted a lockout Wednesday as the MLB Players Association continues to resist calls from owners to institute a salary cap."
+   },
+   {
+    "title": "Why Scott Bessent is seen as a 'transformational' Treasury Secretary",
     "source": "NPR",
-    "link": "https://www.npr.org/sections/planet-money/2026/12/01/g-s1-155890/ai-is-coming-for-santas-job-how-much-is-a-human-ho-ho-ho-really-worth",
-    "at": "2026-12-01T11:30:00.000Z",
+    "link": "https://www.npr.org/2026/12/01/nx-s1-6059522/why-scott-bessent-is-seen-as-a-transformational-treasury-secretary",
+    "at": "2026-12-01T18:10:24.000Z",
     "image": null,
-    "desc": "\"Elf Annie\" built a business selling live phone calls with Santa. Now she's facing a question familiar to workers far beyond the North Pole. What happens when AI can do your job for less?"
+    "desc": "New Yorker staff writer Jason Zengerle discusses his profile of Bessent, who made a fortune working for billionaire George Soros before becoming MAGA. He's now tasked with steering the U.S. economy."
    },
    {
     "title": "UK defence spending exceeded cold war peak as it rose to £70.5bn in 2025, thinktank says",
@@ -5359,30 +5367,38 @@
     "desc": "Figure above £60.6bn in 1984 and comes after Labour under Starmer slashed aid to expand military funding UK defence spending has already exceeded its cold war peak after Labour slashed aid to expand military funding, acc"
    },
    {
-    "title": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",
+    "title": "Snowflake’s stock pops as blowout sales forecast outweighs earnings miss",
     "source": "MarketWatch",
-    "link": "https://www.marketwatch.com/story/treasury-yields-and-oil-prices-are-surging-why-this-time-it-could-actually-signal-good-news-for-the-economy-e1fbd1fc?mod=mw_rss_topstories",
-    "at": "2026-12-02T00:30:00.000Z",
-    "image": "https://images.mktw.net/im-31744908",
-    "desc": "Oil and Treasury yields are rising together again. That could be good news for the economy."
-   },
-   {
-    "title": "Bidding for commercial real estate weakens, despite ample credit. Here's why",
-    "source": "CNBC",
-    "link": "https://www.cnbc.com/2026/12/01/bidding-for-commercial-real-estate-weakens-despite-ample-credit.html",
-    "at": "2026-12-01T13:32:24.000Z",
-    "image": "https://image.cnbcfm.com/api/v1/image/108560899-1796062487524-gettyimages-2241476217-anotherday129720131_ryzc8i7z.jpeg?v=1796062493&w=1920&h=1080",
-    "desc": "Two indices from JLL measuring bid intensity and credit intensity tell the inside story of how investors are thinking about future deals."
+    "link": "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983?mod=mw_rss_topstories",
+    "at": "2026-12-03T01:06:00.000Z",
+    "image": "https://images.mktw.net/im-52891768",
+    "desc": "Snowflake accelerated product-revenue growth for a fourth straight quarter, though less profitable AI workloads weighed on earnings."
    }
   ],
   "housing": [
    {
-    "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
-    "source": "MarketWatch",
-    "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
-    "at": "2026-12-02T00:45:00.000Z",
-    "image": "https://images.mktw.net/im-59772288",
-    "desc": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”"
+    "title": "U.S. rents expected to rise in 2027, after easing for several years",
+    "source": "CBS News",
+    "link": "https://www.cbsnews.com/news/rent-housing-costs-2027-realtor/",
+    "at": "2026-12-02T22:35:00.000Z",
+    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2025/02/19/e15cb7e5-0de3-4289-8de9-a64b488b60e0/thumbnail/1200x630/01212af9881d9a854df77c0bb3d0a2a9/gettyimages-944371676.jpg",
+    "desc": "Renters are likely to face higher housing costs next year in many parts of the U.S., a new analysis found."
+   },
+   {
+    "title": "Here's why apartment rents heated up during the slowest month of the year",
+    "source": "CNBC",
+    "link": "https://www.cnbc.com/2026/12/02/apartment-rent-november-2026.html",
+    "at": "2026-12-02T18:28:27.000Z",
+    "image": "https://image.cnbcfm.com/api/v1/image/108326338-1782325560501-gettyimages-2282597430-NYC_RENTS.jpeg?v=1796235469&w=1920&h=1080",
+    "desc": "November is traditionally the slowest month for apartment rentals, but rents are gaining, now positive annually for the second month in a row."
+   },
+   {
+    "title": "Mortgage refinance demand plunges 13%, even as rates briefly fall back",
+    "source": "CNBC",
+    "link": "https://www.cnbc.com/2026/12/02/mortgage-refinance-demand-plunges-13percent-even-as-rates-briefly-fall-back.html",
+    "at": "2026-12-02T12:00:01.000Z",
+    "image": "https://image.cnbcfm.com/api/v1/image/108560267-1795803600750-gettyimages-2305797251-261121_tohomes_112.jpeg?v=1796166952&w=1920&h=1080",
+    "desc": "Mortgage rates fell last week, but it wasn't enough to spur demand, especially in refinances. Borrowers continue to seek savings in adjustable-rate loans."
    },
    {
     "title": "Bidding for commercial real estate weakens, despite ample credit. Here's why",
@@ -5391,14 +5407,6 @@
     "at": "2026-12-01T13:32:24.000Z",
     "image": "https://image.cnbcfm.com/api/v1/image/108560899-1796062487524-gettyimages-2241476217-anotherday129720131_ryzc8i7z.jpeg?v=1796062493&w=1920&h=1080",
     "desc": "Two indices from JLL measuring bid intensity and credit intensity tell the inside story of how investors are thinking about future deals."
-   },
-   {
-    "title": "My wealthy brother and I split a $6,000 bill 50/50 for our parents’ Christmas flights and hotel. Is that fair?",
-    "source": "MarketWatch",
-    "link": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
-    "at": "2026-12-02T00:30:00.000Z",
-    "image": "https://images.mktw.net/im-47129320",
-    "desc": "“My costs last year came to $3,000, and they went straight onto my credit card.”"
    },
    {
     "title": "Some FHA borrowers pay mortgage insurance for a decade or more. There's an industry push to change the rules",
@@ -5409,30 +5417,22 @@
     "desc": "Mortgage industry groups want the rules applying to mortgage insurance for FHA loans to be changed to bring down the cost for borrowers."
    },
    {
-    "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
-    "source": "MarketWatch",
-    "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-    "at": "2026-12-01T23:45:00.000Z",
-    "image": "https://images.mktw.net/im-88187690",
-    "desc": "“She had unmonitored access to their entire estate but denied taking anything.”"
+    "title": "A silent crash is rocking the housing market. Next year, it will get much louder | Aditya Chakrabortty",
+    "source": "The Guardian",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaWQwZ3BERjUxQ3dnTFlCWnJEelRBMWVvbFNBSUxBQkpQVmVJRXZrNlItejRhdUZjZm42eHFwVkppQVhTa3NFOHVNVVJSUXc4cmhZOXNNcEh1UVViS1VZZ3JNLWxFRURKZTNYaEMzY0NHRmZ4cll1bXd5R3pTdEllVlRsSU5sM2FHN3ZSb2NaYkFXMlo4N2MzNWU3cF9uNmFIbThYTWpJc2lDdw?oc=5",
+    "at": "2026-12-03T07:00:00.000Z"
    },
    {
-    "title": "Mortgage rates remain stubbornly high: Is now a good time to buy a house?",
-    "source": "Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWXM3MkJidGh3NkFLYkZnVENxSDNzUlIxdzQwUWRhZ2w0TlZXWm9NNUdsNERJZzlKTzdiR1c2bEJLWjRTZF9ieGNvaHd4ODZSNXFUQ2NsTEJxcFRkcU5ubGJ2ZzNDQlBndWZfNHZaa1ZzR2NZblVXVmN0Sld0djJTV21SRldEamlvd0JRNEJxeDJFYlJRT3NENWFyeHhwWFcyMjU5cW1CWVNpaWhaNkRBYmZFcXpEbkI5akdNdERLTm45WjVMYzg0c3A2T3h6aHFGRVZYWGc3WWpyekJjMnhwRQ?oc=5",
-    "at": "2026-12-01T22:25:53.000Z"
-   },
-   {
-    "title": "Is the housing market headed for a crash? Economists say no.",
-    "source": "Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQYlpIS2w5OHB0d0lSeGhnYTR1ZTNpeFoyQVFzQndpUUJoT3cwTWpLV1V4b1ZUYmpLbmd2VlhxTDFyRWo5RFdxeXIwaThuTDZORmxlX3BONlBfMTJNVGpsbDMyRS1LUFlSOFdib0RDVkRNby15QVpQVXNhYVpORW42SGM3V2EzRHQ5cElEbVRoT3NGTDVfMWFHZ01ReUxMZVpla29KWGNvT3YtUWM0TFZKZUYzQnBZbUdzZUNHRzFOWXBIVEJEZlVJamdiUUVPNWM?oc=5",
-    "at": "2026-12-01T21:46:25.000Z"
-   },
-   {
-    "title": "2027 Housing Market: Hope for a Rebound, Plan Around Reality",
+    "title": "Today’s Refinance Mortgage Rates | Rates Chart",
     "source": "NerdWallet",
-    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE90UUxyTl9NaVpnRmhpeGRBNGVTQmhzbVl6ZHNIeHliYnJzcElXR3ZNMmI0dURLZnlxU2t6bk1EeGFHYndGYkdhX1NSdkhhNlRDVlB3eTBjc1dCalhGU05zU0NmNXhCYWtyZVJfY1c4YWk2NjNPZHRFekJ0bjZFQQ?oc=5",
-    "at": "2026-12-01T17:56:19.000Z"
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWlF1X1h3N25UOUQ2SXphbHpiZXlHb1l4eWdZOFhvT1FkTkNFNXVtc1pOVWhPRGNoYlJzcU1yZVp6NU83VUtoY3kzODItcDFIRWIta241QVFiNUc3dkdwOV9ydDlHWHhBWnBkeTlMQzlJM3YzY3c?oc=5",
+    "at": "2026-12-02T23:46:02.000Z"
+   },
+   {
+    "title": "Signet Jewelers is blaming high mortgage rates for a slump in engagement ring sales",
+    "source": "Quartz",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zdUc5N2FKT2ViRTFWYmhXd0VldFROM1BFN2FwZDA4bThJY1RiblAyT0h3SUhibHVIdkY5ZWhMVlFaQy1HWlVFOVhObmpfNGxZRllDUVdERExtOTgzeDlmNzJHWDhVMTNFUlRkMlRXNUJGbDZhc0Q1dTJVRk1pM00?oc=5",
+    "at": "2026-12-02T20:02:33.000Z"
    }
   ],
   "inflation": [
@@ -5445,58 +5445,80 @@
     "desc": "Europe has been hit hard by an energy price shock tied to the Iran war and the ongoing Russia-Ukraine war."
    },
    {
-    "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
+    "title": "Trump wants credit for gas falling below $3.50. Does he deserve it?",
+    "source": "USA Today",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTTVFSzJ4M1lhRnZGTjJaZVlWekJSY28taWpCdjhCdnJfUnBYalNKcnY1ZUVHWXUxYXZiZTR3ZE9YZmZEb0hxSHVRRHZ6VU8xYVZTUFpNRndqN3pTcEplbUJMcWQyWWRzbENwb2ZpakJBa2VLY1l6djNBZUVDczdYT1kwMmNjTFA3STBsWFJHNDQ2QVVaWkRhaUotcXI2NnZkSWdNR2JB?oc=5",
+    "at": "2026-12-03T03:46:00.000Z"
+   },
+   {
+    "title": "There is a need for changes in inflation models, according to former World Bank president David Malpass",
     "source": "CNBC",
-    "link": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
-    "at": "2026-11-30T06:43:14.000Z",
-    "image": "https://image.cnbcfm.com/api/v1/image/108243978-1766106767166-gettyimages-2247129723-JAPAN_BOJ.jpeg?v=1766106864&w=1920&h=1080",
-    "desc": "Ueda pointed out that the producer price index in Japan has remained high at about 7%, due to AI-related demand, high oil prices, and yen depreciation."
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQOUVtdy1mNk1wdHpON2lac3ZMOUhsdlhaZndSVGlxaXpkWW0weVkwSWJSVlNGU0lWenlheHZUR2pCZnJGMTZqTG5fMnU0VjRzMHI2eC11ZEJGeGZwRDZLcmQyMEU3OGVIZlVQSlNsbFhvMERROC1hZTdSV1NacTBTTTdxM1BMUFUwTmZzRGROZ1U3azByc0FVcWNmN0Vic2JGbFpnTWhPQnR6V1RQNnZWYVAyOGk0Rk1PY20zOElMREdseXFoQTBMWlRGSnlTb2hTbmdCMVotOXdCTS0yOUE?oc=5",
+    "at": "2026-12-02T22:23:37.000Z"
    },
    {
-    "title": "Inflation pressures see some call for 50 bps rate hike by Indian central bank",
+    "title": "Inflation Is Heating Up Again. Five Investing Pros Share Where to Put Your Money Now.",
+    "source": "Barron's",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOY1U0VjF6RVJzSnZseVhaRlVRdkd0Y05VZTRTUnoxQWxsRWJDdVhmUGdzM1lpVnlGXzNKTU5ONjBaVjBlUUU2SG1lczdrYk5hM0ZRNktOdlBHczJBRUs1MHR6a0xONFE5ZXUzTlUyQmRpSVlRYllYWjdzaWpNbnI2MjNpR0g5Y21XdHExRTJJNGJXQQ?oc=5",
+    "at": "2026-12-02T21:05:00.000Z"
+   },
+   {
+    "title": "November inflation drop not a game changer for ECB, Kocher says",
     "source": "Reuters",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWGlvRmZLQk9fZTFIYlpTU3hSOEFxZ1pleEpNVmhDRlZnckNQbDdQX0poU1J0RmE4WGtVTTRGR096Sk13S0kyUjk3cmtSMjNtbkVxOXhsaGxKSW9yT3ZRLS01dWdJYVpOM2JxVnFjcjIwc1EwdHF6NVk0a1F2eE5acUdWaUZKYXRWSFFwZWdQZmJMZ1I2LW9MTGgyR2FRWFVlXzdqUk9HTFVPY3Y1S2lMUDcyUGFNLXZXOXJWdFNn?oc=5",
-    "at": "2026-12-02T00:34:00.000Z"
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQjNPeDZ1clkwZWlUQWNKV1pOVEVBZTdaSDFiS2w4ZEkwRWk3OFRwLXdXRzYzb3daRmllbG0xdUJGNTc2cFk0T2RfN092aXNwQURHcl9OcUJ5WWMybXEwT21vZWc0TFFqZ0taMzBYX0xpVUI3SmxCSnEwZ0xtam5VZzlRSW5wSTVlOVZxeUpQZGtxX3B2a2FTQUluV29fVU1lbzlRc1J4WkQ?oc=5",
+    "at": "2026-12-02T16:53:23.000Z"
    },
    {
-    "title": "South Korea’s Inflation Eases in November",
-    "source": "WSJ",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcE4wU1dMMmdoNUFPZVRwSmFFcTNkQVc1bDgtSG0xQWp5c1J5TmJ1M2tIVlF4aG1YeXJROHBCeFZKeHFzMUVWYThBbHN2SjNNUW8ycTZIMnc4MXo0VDJwU3pFR21adkY2QkQzcTQxeGp0RjFrNFBlTDZiNlZCSkhCS0NEbw?oc=5",
-    "at": "2026-12-01T23:32:00.000Z"
+    "title": "Iran inflation hits 91% as food, drink and tobacco prices soar",
+    "source": "Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYlNuT1g5NmM5azRsTnBSN2dxQmV3Q1R3Z0VHVHpHT1dmdmVyak1VYjdyZzJ6Ni1aXzhvM3RyZ0dfWGl6RFUtcm1aLWhZcW15NWxTVm5MWmtDT2JlVzlvMTZpOEVEUXlxbnBBYjJfekc5UDNkcUg5cXZucjV4d28wSHNxdkxaY2J4WFlIaXFn?oc=5",
+    "at": "2026-12-02T16:48:38.000Z"
    },
    {
-    "title": "COMMENTARY: US inflation could soon hit 2%, but be careful what you wish for",
-    "source": "Reuters",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVXJQdC1WRDVfVkRnV0RWOEJlSm1tV0RlSTB6UVZKNVNzU1FsVlFVbmRCbHlXMGVyeEpiRUd0RVpOMDJKZWFsV2p2eWNqZENLeU56bk82NVJhYzhqTzJBZG1RbHIwQzhwSnRWLTVUeWlYT1cyWGVKaXBPdl9VazU0UzBwQnp5QUEwRktfMU1aMmlhQml0TkE3R2VYOUNyLURwRENFUDBvLTBrb3JiTms5anlISGg0SlVLMlczWEJod0NEUWc3UDNKWU9ObVE?oc=5",
-    "at": "2026-12-01T23:30:25.000Z"
+    "title": "JPMorgan warns more inflation shocks will eat into Americans’ wealth in 2027",
+    "source": "Business Insider",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNLWxQMjFMWmlQWmNia1IwZXV3ZTBtS25adlJCTTIwenNNZEtTeWhuREdJRUlIYTQwTDZNVGxDT1JmOWNQZ1B4RU96SE9jTkFHelhCTm1pQWNyTkQzOUgtNGN2LWZId2hJNkZKOWpETEd0akt5QUt1ckhib3pzSm12Mm5kYUx5ZjZQcFdtLVZ4bFJ4SFVBN3VUaGF3?oc=5",
+    "at": "2026-12-02T16:25:00.000Z"
    },
    {
-    "title": "California sues Berkshire's Pilot unit for allegedly manipulating gas prices",
-    "source": "Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPczJ0ZnRJanAwM3BJd19hejNFSHRUbTE5aXJpWVFGYTY3MU9xUFpnMVJkNkp0eDFkUlF0MzV4NzNNRXdJZ2REUDJSRDhOeDY1OWh1MENDVG1MaElEUFp1RmIwcVNkUV9vTlp0STZldGRhVmU2aGIway1hM1NVRXVXWFFIZnRqM3otUW5MTEZIb1JpMUs1LVdzNUZDWlgtaDljQ1FlWWt4MExQZGVRbmtpWFhiSGFpOEhXTE1vV01JYlp2UQ?oc=5",
-    "at": "2026-12-01T21:30:27.000Z"
-   },
-   {
-    "title": "Gas prices dip below $3.50 for first time since early March: AAA",
-    "source": "The Hill",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJelNRQTh1TTdTTG51Mk42MlZFd0d6d2tiRXdNU3Y1MS1RNUJLRk5GNUk4VHo4ZDZVcU9zdjloTTBGWm1yOGRiNmpBZXJaMDhhVTBDcWkwVnlCZXdNS0EwTlczeGlvRDFqbEVvdl9ZbmkxZ9IBd0FVX3lxTE16VE9tZmlpRE13ejBac2s1U20zZkpWQU1DZkc5aW9aYWg1Y1BpbHhVbWZ2ampvTVdCRHVMcUJLb21OdWlLRTVKTkIxaWFHaUZlWTFFd2s4UC1PMWZ6ckktdmRSaTdsV0pneDRXc1lZS3dFMEFDeFNv?oc=5",
-    "at": "2026-12-01T21:13:00.000Z"
-   },
-   {
-    "title": "Gas prices fall below $3.50 for the first time since early days of Iran war",
-    "source": "NBC News",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNalY3dWlqbGlnOWlidzlUSy02Ym1BaV81VmNJVERCTnJxVmMySVhIQllGMDd3RS1TbDc4TTJ3di1zeGdLcV9Jb09uazJLWmc5OEVwQzVZMHZncTZIaHVaaTJ1MmNUNjR1R2tpY3lfMWtLblR0THcxUVlVWnl4X2R5UUh4c2ctTVh6WldvQzZfWQ?oc=5",
-    "at": "2026-12-01T20:42:16.000Z"
+    "title": "How I'm Fighting Inflation, as a New Retiree",
+    "source": "Kiplinger",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNLTI1ZGxVTHZtQ2VUSjdqRkxGel9QekV6c0sxOUFVTVAyR1k3MDlkaW12Z1RTS3lVYzFLN1kxaF9TRy1RRXFHOEtQbTBxY2R5TkZyNnp5QkVHNjdzNHpWcFpib29FVFRTUWNaNVpNMjBwMmVrb3dvVVJLcENMQWVXRnlWcDJwYVhycmNYaEU4bGRpbEp0TWprRnFvRQ?oc=5",
+    "at": "2026-12-02T13:30:00.000Z"
    }
   ],
   "jobs": [
    {
-    "title": "Job openings rose in October to highest level in more than two years",
+    "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
     "source": "CNBC",
-    "link": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html",
-    "at": "2026-12-01T17:01:17.000Z",
-    "image": "https://image.cnbcfm.com/api/v1/image/108300171-1777569700351-gettyimages-2273898394-jr_17633_euk4z7nd.jpeg?v=1777569740&w=1920&h=1080",
-    "desc": "Available positions rose to 7.74 million, up by 214,000 from September to reach their highest since May 2024."
+    "link": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
+    "at": "2026-12-03T02:44:30.000Z",
+    "image": "https://image.cnbcfm.com/api/v1/image/108256390-1769185145192-gettyimages-2256907598-davos_2026-01-18_1.jpeg?v=1782495399&w=1920&h=1080",
+    "desc": "AI will reshape millions of roles by 2032, while 64% of workers may need training to keep pace with changing job demands."
+   },
+   {
+    "title": "More Jobs and Fewer Immigrants Are Reshaping the Labor Market",
+    "source": "The New York Times",
+    "link": "https://www.nytimes.com/2026/12/02/business/economy/jobs-immigrants-us.html",
+    "at": "2026-12-02T18:53:17.000Z",
+    "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04biz-immigration-labor-01-mkpv/04biz-immigration-labor-01-mkpv-mediumSquareAt3X.jpg",
+    "desc": "Opposing forces could be good for some workers, even as they lead to shortages in critical sectors."
+   },
+   {
+    "title": "Job hunting? Employers prefer critical-thinking skills to AI chops",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/02/nx-s1-6058061/jobs-hiring-ai-communication-critical-thinking",
+    "at": "2026-12-02T10:00:00.000Z",
+    "image": null,
+    "desc": "With technology changing so rapidly, it turns out it's the old-fashioned soft skills that employers think will help new hires keep up."
+   },
+   {
+    "title": "Private companies added 76,000 jobs in November, close to expectations",
+    "source": "CNBC",
+    "link": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
+    "at": "2026-12-02T15:25:52.000Z",
+    "image": "https://image.cnbcfm.com/api/v1/image/108368240-1790358261404-gettyimages-2297113215-jr_18872_a3mltyi2.jpeg?v=1790358312&w=1920&h=1080",
+    "desc": "The ADP report serves as a precursor for the nonfarm payrolls count that the Bureau of Labor Statistics will release Friday."
    },
    {
     "title": "AI is coming for Santa's job. How much is a human ho-ho-ho really worth?",
@@ -5507,51 +5529,15 @@
     "desc": "\"Elf Annie\" built a business selling live phone calls with Santa. Now she's facing a question familiar to workers far beyond the North Pole. What happens when AI can do your job for less?"
    },
    {
-    "title": "Solid job market data ensures Fed will hike rates next week, CIO says",
-    "source": "Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5TSHZoYkhWWkl2ejgyUTM1N19oYk1wRnA5NDU3eVNTV3d5UzA1aUR1NENtNWh3bmJXckZIdHJ6aGxRQzViNkUyWUVfNzlIdV9ENGlkTm14eTZwZjQwa2FjSU1lUklWT00?oc=5",
-    "at": "2026-12-01T22:51:19.000Z"
-   },
-   {
-    "title": "Amazon cuts white-collar jobs across units as company hosts flashy AWS show",
-    "source": "Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNb0VpVjhiN0F2Q1pfTVdPdjFpanRXUDkyUnhqX1dpaTdDTk5idlBUVXhoSjZzeml5SkhTWnMzSXBIeDNUbWMydmEtTXJiSDhCTGZ6MFdRNDBsN3dRS2xhZ1VmV1FwUzlRTW53OFVhUUd2RGktNF9PZmoxQk1HYXpIX2t1Wm1FMUxzd29rN2I3NFMybTFGUnBxM0Jobm0wWkZtaFgxZjdJOHI0VUtmUHI0Z0RwaDNCYzNrOHc0QmZhUU96WkE?oc=5",
-    "at": "2026-12-01T20:29:49.000Z"
-   },
-   {
-    "title": "US job openings near 2-1/2-year high in October; layoffs drop further",
-    "source": "Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQnczQUh1ZUlJdkdkUXZjeEJBWEtzMFd6VGc2aDlCN3N3dHc1OVA3akoxNVNSOVVmVnNqMWFwZHJWaDg3MjRSejJxcXJQTGlMZEprb09vcWJlTERBVGxteUl1bFYwSi1PY1RqTF9RUUJwVEZZNG9IcWphV3ItMXluWThMZGJvNlhRSG03d1hSRlpoTDJwMmlOVnA4STRwRWo0V01j?oc=5",
-    "at": "2026-12-01T18:14:14.000Z"
-   },
-   {
-    "title": "Ford’s German Layoffs Show Why Europe’s Car Makers Are in Danger",
-    "source": "Barron's",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nYTVFX2xuaWxoXzNOSExMa2RhUlA1a2JTOW0tUDBEZTFDX1RCR1Z5bVlGYkFVZEtXdGxueVJyT1YtZXFjRXFnaWlOT09GbjE3bUNxOUtVdU1TNlExNHBVeVpJVUtMNlBUZm1RVWRCZDFLdW9QWVE?oc=5",
-    "at": "2026-12-01T15:23:00.000Z"
-   },
-   {
-    "title": "It's still a low-hire, low-fire job market, latest survey data shows",
-    "source": "Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSjhaVWx0M19pX0RDSEJjWHBOc0xiVDc2dTU1azRla3VLczZmSGVXQnE0MV9pOTl0b3ZDTWd6RU5VeEpSMUhnR1BZek9QbVB4ZkExX3lZa1JBWFRFbnQ4UUlRZ2F2dGpKU3JwZzBxd2JBdlpwVV9ZR25lbEhpVk5icEpPVUdsRkVpUFV4SXoxeTdXcWRsTXg3enVDXzE2U2RWVzQ5T0lnQXdHNFItdnpVNkxFT2xRdE5ENlNCQVFTSQ?oc=5",
-    "at": "2026-12-01T15:14:31.000Z"
-   },
-   {
-    "title": "List of Companies Laying Off Employees in December",
-    "source": "Newsweek",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9qTUxfSHViRS1UdWZBRmFHbW5zYnhkQlg2MHRkZE9iZF8ySnVxMUU5N1ExeVZmV0JxRlZ4VUU2aUFscXZHV1l0YWFySFdDV1NWS2x1Q1NOUU9QLWFGQjBPWDNOU0NQX0lpTW5EdTFCZ0pkV2NMZFRRVDI4TQ?oc=5",
-    "at": "2026-11-30T16:01:00.000Z"
+    "title": "Job openings rose in October to highest level in more than two years",
+    "source": "CNBC",
+    "link": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html",
+    "at": "2026-12-01T17:01:17.000Z",
+    "image": "https://image.cnbcfm.com/api/v1/image/108300171-1777569700351-gettyimages-2273898394-jr_17633_euk4z7nd.jpeg?v=1777569740&w=1920&h=1080",
+    "desc": "Available positions rose to 7.74 million, up by 214,000 from September to reach their highest since May 2024."
    }
   ],
   "debt": [
-   {
-    "title": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",
-    "source": "MarketWatch",
-    "link": "https://www.marketwatch.com/story/treasury-yields-and-oil-prices-are-surging-why-this-time-it-could-actually-signal-good-news-for-the-economy-e1fbd1fc?mod=mw_rss_topstories",
-    "at": "2026-12-02T00:30:00.000Z",
-    "image": "https://images.mktw.net/im-31744908",
-    "desc": "Oil and Treasury yields are rising together again. That could be good news for the economy."
-   },
    {
     "title": "Why Scott Bessent is seen as a 'transformational' Treasury Secretary",
     "source": "NPR",
@@ -5561,40 +5547,46 @@
     "desc": "New Yorker staff writer Jason Zengerle discusses his profile of Bessent, who made a fortune working for billionaire George Soros before becoming MAGA. He's now tasked with steering the U.S. economy."
    },
    {
-    "title": "News by CNBC TV18 on TradingView, 2026-12-02 — cnbctv:f8d8e14b8094b:0",
-    "source": "TradingView",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SYzRveFpRUlRwZ0MySWt2TXZ0dTd5bkZMa3VZTnFNS3RnRXpUbTZHckN4VXhxb1JFeEY1RzdhZjR5T3pVYkMzOUpHLV9TT0l0dkRlRlFoSzZCcEktSy1ic2xLS2xLMTQ?oc=5",
-    "at": "2026-12-02T01:56:00.000Z"
+    "title": "Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects",
+    "source": "WSJ",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORHhZUFZsVnd4X19SU2tJYnVtUngwMmxfdGY3bFhTM2NXVWwxeEhDMFVINjVjYnRjWG1jcTlSM3l0OE5YRXh3SlB1U291RHhQUXdmNFZTVWNTVFBia0xOcG9XTmVIUWpTcTdNb1UxdjJNZWhEWGwzSXVpWDdSa3dvMkdoVjVFbmNFclhnbXFwX1ZaNWtLYkUwcjdEWFFLSEtRbkg0ZHBiT0IwNXl6UlJ5MWV5Rmk?oc=5",
+    "at": "2026-12-02T15:51:00.000Z"
    },
    {
-    "title": "Breitbart Business Digest: The Debt Ceiling Is Coming Back",
-    "source": "Breitbart",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWmZlZDAyVWJlUjMzOEtUTG5UY25xd1NYb1NUM01VeDJXYkFxZllzVWxidEJsN2hjRHFjck1IWkI2ZUZwVlZ0TUZZNTE3RWg3bUJuMlNNWEd1OFFPbDNSYkNiZ08waFU3VHoyUlZBSURTdEFkbl9Fb3dWUW5DUkF6bkxiemRad0l2T3ZrYTR2TnlZMFQ0eVhCT0cxcU0yN0t6S180ZHNn?oc=5",
-    "at": "2026-12-02T01:20:58.000Z"
+    "title": "Bitcoin Pressured As Treasury Yields Rise Above 5%",
+    "source": "Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWDEzbTM2VlNTa3VoRF9SbHcwQmgtblBhQmFzR1R0NHdBTVBZUHJ2RDE3elkwRHlPdjg5NmtqSE1sNDFIN0hsQmxhWUlITFNpZlM2R3FIa3cwUVM1VGpVTk5mcHFDb3VZTmVQOXNUMWdlZzFma3RCcmdYY3RqZkIwQWQ4UWdNelZ2YmNCbEQ5S1lOWHpUUFJZUWZGVWR0RUFxQ280cER3?oc=5",
+    "at": "2026-12-02T14:49:00.000Z"
    },
    {
-    "title": "Treasury Yields Surge Above 5 Percent on Strong Labor Data",
-    "source": "Peradaban.id",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5nSjZnV2dyWnFMMUxQNm1TcTlaMmJVWFM2OWVVQ2IwZkJYS0xDMWZ0R3hJRlpPSklsZVZZSjAxYVdrVDVoMGVjaEM4SjB6Sk9UWFkteGxsbWkzbExld2VwVnMwcDFNb1U?oc=5",
-    "at": "2026-12-02T00:51:50.000Z"
+    "title": "10-year Treasury yield holds above 5% as traders look ahead to jobs data",
+    "source": "CNBC",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE56a1JiSl91aktoS2c5c1ZhQzhPZnJOLVR2b1hzeVdzMUs3Z3B3bUlLbk4tTnFCMzhzZ1BmV09IcWJqTkZVWHByZTBLRjdOMHlYOXlwNl9PWmMwQVB2UmxnWWU4b295X0d3TDlyb2FqVdIBdEFVX3lxTE93OFl4SG9HX1VWWEdVejg0Tk9FaWZ1azU5WFpsX2dfR211ZjdaLWo0V2ZySzlmWnJCNkxLTzlHTGpqbEdrSmJkZ08wT2NSYmR4QTl5b2l5b1I4UWV0cmNDUTlaZDEtd0dQZ1dCM2dOZ1NZUVJQ?oc=5",
+    "at": "2026-12-02T09:31:56.000Z"
    },
    {
-    "title": "Treasury Yields Surge Above 5% as US Labor Market Tightens",
-    "source": "Demokratis.co.id",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE83UFdrMllKLU5PWWVvM1FQbFpOZEMweFJMNnJMbVBJTTZUV1YybWpjWUw4VjQtZDNWMmVpS2VybEZKXzg3TGhvQ3FMRlV1Sjd4M3JOdTBfTFBuSHF4R2ZOZG5CNFVuZTlDdUFia3FHNA?oc=5",
-    "at": "2026-12-02T00:33:48.000Z"
+    "title": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",
+    "source": "MarketWatch",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxObW1SV2NsQnB4WmE5MjU1YUQ2c0UybEdyaU5vcnBSdTB4NTdmNE05M2FaRHdpU1drMTNLQm9OOWxELUpVR212YTMzSENXSVR1MU1zRG1SeXRxQkl1UlB0LU9nVWQ1S2VsekxMbjBYYjN5M2EzdDVYaW9ZZTV3OWxYOElMOTJEQ2V5aXlubnNZc0V5YU5TMGhSMXRMSnNiRVpJU1pPVjBkU3Z0cVhMZFJTZ19zOWlrMDBzTTJWOFZwbjQ0eUVBRUNoZ0hyRVBybXU4bmJ2a0F6OWw4MGFxYklvelM1Rmk?oc=5",
+    "at": "2026-12-02T00:30:00.000Z"
    },
    {
-    "title": "Treasury Yields Surge as 10-Year Note Tops 5.06%",
-    "source": "cwibc.co.id",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwb2l5WmxqbDZfakhGVTFvcVE1aDE3YWZOQmloWlFBZVNrSTZ6UWcxbzVSeU5KNlFfTEMybVpSUThRMDJSNkY3bVk1SWpZeGJEOG1TWGNhTW10NkhWeWxiOTFIaHd1M2k5Rmc?oc=5",
-    "at": "2026-12-02T00:33:28.000Z"
+    "title": "U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data",
+    "source": "WSJ",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOellLMjExWUcwZjg1VEVPWWpEVE92VmdaUGFGb2g1OGk3VTdKWWdReE5oV0VteHlyQ2pWSXpDYnljYW1TRXdHWUhBN1FMUjhxMk1nMGp4NTB2LVNLYVZfbi00QkRrcjdkOXM1VGdrX2VRQm03amhncXhyS3BnYmU0dHJ4OGNwdjY1NTJ0YTFHMmU5NHFicWdKS1B5amRsRUdFTmZhRzdHeUFrdTVCUTEyX0R3d08zQlI4dGgteUZWX19QUQ?oc=5",
+    "at": "2026-12-01T20:03:00.000Z"
    },
    {
-    "title": "Treasury Yields Top 5 Percent as Oil Prices Surge",
-    "source": "SuaraGarut.ID",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jLUZqbXdFdXl1bFRoeEtDalhsYnNtZU1wS25WZ0s2YWJmUk5pZW5xTDZQUEFKdURlYXQxNmFaZzRWRVFhWjdfbDRlcUVyekg4ZklYWkdvSGlJZ2xFQ2lF?oc=5",
-    "at": "2026-12-02T00:29:01.000Z"
+    "title": "Congress now has 10 days to avoid the fourth shutdown of Trump’s second term, as Treasury’s borrowing room shrinks by about $8 billion a day",
+    "source": "Fortune",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZlJkZF9sUlhWOUNQdXBJUy04Nk9LR0tXdFVXUjBSVFc0SmF2YlVFMl9oQzVhNlR2SVB2QTlaRXdmT3dGS1J5a1FNeGlSLWNHQXRrYVczRUl3Z0F4dTVfVG1oMUJlU0EyYV9LTGczZDU4bEVnMDBuYm8xbkZxQVBmRFdWQ0JOMGpmdmVUTVVn?oc=5",
+    "at": "2026-12-01T12:03:00.000Z"
+   },
+   {
+    "title": "10-year Treasury yield moves back above 5%",
+    "source": "CNBC",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBhelhFdjlXa1NFVEY5Z0tMRXVHQVljVlBQVm95TDFtTzAtWExwS3pSMkc0Q3NueDRyNTV0RWV6WUhmcllKd00zNWx3alIxbFlaRjlkSmVZTjZuSi1aNzNuYUtzWnRFWGdCbjBVdWMxY9IBdEFVX3lxTE1VdkZTeVpqdzByNjZrcVJSVWozUHF6WDZOUF9MeDFGd0tSczJOaFZMeFlxell2UUNfYVIyY0N5b0hJSlk0WUhEb1hQVUdwdEV3TnFTV1FPUnRfZVJTem9NaWhoeTVTSjRaVzl0dm11TS1VSHBi?oc=5",
+    "at": "2026-12-01T08:56:44.000Z"
    }
   ]
  }
