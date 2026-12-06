@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T07:37:20.806Z",
+ "updated": "2026-12-06T20:33:34.227Z",
  "ticker": [
   {
    "name": "Mortgage, 30-yr",
@@ -5291,12 +5291,28 @@
  "news": {
   "top": [
    {
-    "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+    "title": "My wealthy brother and I split a $6,000 bill for our parents’ Christmas flights and hotel 50/50. Is that fair?",
     "source": "MarketWatch",
-    "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
-    "at": "2026-12-05T20:00:00.000Z",
-    "image": "https://images.mktw.net/im-90868481",
-    "desc": "“I’ve read that this strategy is not always as successful as it sounds.”"
+    "link": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
+    "at": "2026-12-06T18:30:00.000Z",
+    "image": "https://images.mktw.net/im-47129320",
+    "desc": "“My costs last year came to $3,000, and they went straight onto my credit card.”"
+   },
+   {
+    "title": "AI is changing the labor market — even if it’s not killing jobs",
+    "source": "CNBC",
+    "link": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
+    "at": "2026-12-06T15:06:45.000Z",
+    "image": "https://image.cnbcfm.com/api/v1/image/108264378-1770816437743-108264378-1770816236827-gettyimages-2260443049-US_JOBS.jpg?v=1770816446&w=1920&h=1080",
+    "desc": "AI has not caused massive U.S. job losses, but data shows it is changing hiring, job hunting and how employees spend their time."
+   },
+   {
+    "title": "Wall Street’s opening bell sounds a different tune as 23 hours-a-day trading begins",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/06/wall-street-23-hour-trading-begins",
+    "at": "2026-12-06T14:39:33.000Z",
+    "image": "https://i.guim.co.uk/img/media/2b7c0d5ab4fb1c92d327affd0bee95ae9d7d9840/509_0_5031_4024/master/5031.jpg?width=700&quality=85&auto=format&fit=max&s=3c3be1c4af2311ca6f74a7bab2227f5e",
+    "desc": "Move prompted by popularity of global retail trading apps and 24-hour dealing in assets such as crypto and FX The ringing of the opening and closing bell has marked the start and end of trading on Wall Street for more th"
    },
    {
     "title": "Cryptocurrency prices tumble after NSA warns of AI cryptography threat",
@@ -5305,14 +5321,6 @@
     "at": "2026-12-05T16:17:00.000Z",
     "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/05/fd22b26e-5289-4bc0-aaa1-0f2492c4635b/thumbnail/1200x630/d1a5456e97fd33562e72edaa923820d0/cbsn-fusion-cryptocurrency-prices-tumble-after-nsa-warns-of-ai-cryptography-threat-thumbnail.jpg",
     "desc": "The National Security Agency is urging businesses to update their digital defenses, saying that AI-driven advancements could pose a threat to current encryption standards. Nicole Sganga reports."
-   },
-   {
-    "title": "AI is changing the labor market — even if it’s not killing jobs",
-    "source": "CNBC",
-    "link": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
-    "at": "2026-12-05T13:00:01.000Z",
-    "image": "https://image.cnbcfm.com/api/v1/image/108264378-1770816437743-108264378-1770816236827-gettyimages-2260443049-US_JOBS.jpg?v=1770816446&w=1920&h=1080",
-    "desc": "AI has not caused massive U.S. job losses, but data shows it is changing hiring, job hunting and how employees spend their time."
    },
    {
     "title": "U.S. job growth stalls in November with loss of 6,000 jobs",
@@ -5331,20 +5339,28 @@
     "desc": "Employers shed jobs in November while the unemployment rate sank, showing a tight supply of workers even with anemic job creation."
    },
    {
-    "title": "US unexpectedly lost 6,000 jobs in November, a stark contrast to economists’ predictions",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november",
-    "at": "2026-12-04T13:41:07.000Z",
-    "image": "https://i.guim.co.uk/img/media/b0ef3d6df94771b225d78edf742dee0f9dbf5fdd/1_0_2999_2400/master/2999.jpg?width=700&quality=85&auto=format&fit=max&s=7e1cd9d76de4123d4e5559ef63e0c942",
-    "desc": "Labor department also revised down employment figures from past two months by a combined 78,000 fewer jobs The US lost 6,000 jobs in November, the first time the economy has seen job losses since July, though the unemplo"
+    "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+    "source": "MarketWatch",
+    "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+    "at": "2026-12-06T18:00:00.000Z",
+    "image": "https://images.mktw.net/im-88187690",
+    "desc": "“She had unmonitored access to their entire estate but denied taking anything.”"
    },
    {
-    "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
-    "source": "MarketWatch",
-    "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
-    "at": "2026-12-05T19:00:00.000Z",
-    "image": "https://images.mktw.net/im-59772288",
-    "desc": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”"
+    "title": "Opportunity Zone tax rules change in 2027: What wealthy investors need to know",
+    "source": "CNBC",
+    "link": "https://www.cnbc.com/2026/12/06/opportunity-zone-2027-tax-rules.html",
+    "at": "2026-12-06T13:50:35.000Z",
+    "image": "https://image.cnbcfm.com/api/v1/image/108562894-1796246205262-gettyimages-1137742403-AFP_1FQ5JA.jpeg?v=1796246247&w=1920&h=1080",
+    "desc": "Opportunity Zone rules change Jan. 1, 2027, adding a five-year deferral, a new map and a larger basis increase for qualifying rural funds."
+   },
+   {
+    "title": "‘It’s just an empty tax’: small retailers reel from Trump tariffs as holiday season heats up",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/05/us-small-retailers-tariffs",
+    "at": "2026-12-05T12:00:26.000Z",
+    "image": "https://i.guim.co.uk/img/media/774d9cd4716a4d9f4905736c8596592d681ca772/347_0_6718_5374/master/6718.jpg?width=700&quality=85&auto=format&fit=max&s=e96da8753261c0827eab7a0c6578340d",
+    "desc": "Store owners reliant on imported goods say slew of levies means they have been forced to pass cost rises to shoppers As the holiday season gets into full swing, US small business retailers reliant on holiday shopping sal"
    },
    {
     "title": "November jobs report shows concerning labor market slump",
@@ -5355,14 +5371,6 @@
     "desc": "A shocking November jobs report showed 6,000 U.S. jobs were lost, undermining a forecasted 90,000 gain."
    },
    {
-    "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
-    "source": "CNBC",
-    "link": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
-    "at": "2026-12-04T15:52:20.000Z",
-    "image": "https://image.cnbcfm.com/api/v1/image/108149299-1747916799052-gettyimages-2212776125-jr_18412_7rmp1ycq.jpeg?v=1796327689&w=1920&h=1080",
-    "desc": "The new payroll numbers counter earlier signs of labor market stability, though the unemployment rate edged lower."
-   },
-   {
     "title": "How a Falling Unemployment Rate Squares With a Drop in Hiring",
     "source": "The New York Times",
     "link": "https://www.nytimes.com/2026/12/04/business/economy/jobs-economy-labor-market-size.html",
@@ -5371,30 +5379,30 @@
     "desc": "Changes in the trajectory of the U.S. population are affecting the shape of the work force."
    },
    {
-    "title": "Why unhappy US consumers are spending $17.5m every minute",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/04/us-consumer-spending-economy",
-    "at": "2026-12-04T11:00:42.000Z",
-    "image": "https://i.guim.co.uk/img/media/2fa42d3d49a0c84545c4b794cb8078a9f6aaf6e1/501_0_4991_3995/master/4991.jpg?width=700&quality=85&auto=format&fit=max&s=e397da2802ddeb76c1b767aae3b53e7b",
-    "desc": "The psychology of money and spending is complicated, so the reason for the gap is complex Americans have never felt worse about the economy, but that hasn’t stopped a rush of spending this holiday season. Consumer sentim"
-   },
-   {
-    "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+    "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
     "source": "MarketWatch",
-    "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-    "at": "2026-12-05T18:00:00.000Z",
-    "image": "https://images.mktw.net/im-88187690",
-    "desc": "“She had unmonitored access to their entire estate but denied taking anything.”"
+    "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+    "at": "2026-12-06T16:30:00.000Z",
+    "image": "https://images.mktw.net/im-67672307",
+    "desc": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”"
    }
   ],
   "housing": [
    {
-    "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
+    "title": "My wealthy brother and I split a $6,000 bill for our parents’ Christmas flights and hotel 50/50. Is that fair?",
     "source": "MarketWatch",
-    "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
-    "at": "2026-12-05T19:00:00.000Z",
-    "image": "https://images.mktw.net/im-59772288",
-    "desc": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”"
+    "link": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
+    "at": "2026-12-06T18:30:00.000Z",
+    "image": "https://images.mktw.net/im-47129320",
+    "desc": "“My costs last year came to $3,000, and they went straight onto my credit card.”"
+   },
+   {
+    "title": "Wall Street’s opening bell sounds a different tune as 23 hours-a-day trading begins",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/06/wall-street-23-hour-trading-begins",
+    "at": "2026-12-06T14:39:33.000Z",
+    "image": "https://i.guim.co.uk/img/media/2b7c0d5ab4fb1c92d327affd0bee95ae9d7d9840/509_0_5031_4024/master/5031.jpg?width=700&quality=85&auto=format&fit=max&s=3c3be1c4af2311ca6f74a7bab2227f5e",
+    "desc": "Move prompted by popularity of global retail trading apps and 24-hour dealing in assets such as crypto and FX The ringing of the opening and closing bell has marked the start and end of trading on Wall Street for more th"
    },
    {
     "title": "Why this venture capitalist is betting on a token for U.S. home prices",
@@ -5408,7 +5416,7 @@
     "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
     "source": "MarketWatch",
     "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-    "at": "2026-12-05T18:00:00.000Z",
+    "at": "2026-12-06T18:00:00.000Z",
     "image": "https://images.mktw.net/im-88187690",
     "desc": "“She had unmonitored access to their entire estate but denied taking anything.”"
    },
@@ -5416,34 +5424,36 @@
     "title": "Today’s Refinance Mortgage Rates | Rates Chart",
     "source": "NerdWallet",
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWlF1X1h3N25UOUQ2SXphbHpiZXlHb1l4eWdZOFhvT1FkTkNFNXVtc1pOVWhPRGNoYlJzcU1yZVp6NU83VUtoY3kzODItcDFIRWIta241QVFiNUc3dkdwOV9ydDlHWHhBWnBkeTlMQzlJM3YzY3c?oc=5",
-    "at": "2026-12-06T04:16:30.000Z"
+    "at": "2026-12-06T17:53:58.000Z"
    },
    {
-    "title": "Australians were swindled into letting the housing market become a proxy for the economy. How can Albanese fix the mess? | Julianne Schultz",
-    "source": "The Guardian",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTG9aa2NXR1lHdnczY2tkWk02eUxKT21zdVV0UDhTaEo1ZldfOXp4dHRXd0RodTFWcDNvQmxobGtnTDY5dU5aLUZqMlV6REd3aHJTSXI0LUtfb0tVX1A5Q3lEYmxzM29Ld1IwR3dhcEQ2eV9NUkJwYnNwWnBBSmx5bDBjdVNqaXhLWHJ5SEhxMFI4eHlBTmhtM2ZIRlNPcllIUXBFSlR4U2l3SUJLcWM3UTdxdVpTeFlrX2I0U1NITllXa0VzYm1KUWlCWUJpWVIySUlvVXR3?oc=5",
-    "at": "2026-12-06T00:53:00.000Z"
-   },
-   {
-    "title": "Canton-Massillon housing market remains 'very hot' in latest survey",
+    "title": "Housing Market 2027: 6 Expert Predictions for January",
     "source": "Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPd0ZTZU5yX1JkSXBDZlRCOGRUUDVSd2NlTmQ0REc4OFNkS3VJUV9YU1R5dEszZUJKeFY3U3BBVHhPemF3WHNwS0VHcmdHUWFhX3U1TzV4M243dGRaajd0a01kcUVlMk5IbmJwb2pNMHpyM1dKQjNFYUI3UjVzTFVjMElHMzRjWlVESU8yRko0ZUJfeElzdlJiWThuLVpXNHlGWFo4?oc=5",
-    "at": "2026-12-05T10:59:25.000Z"
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUVVvSE9meGEtNWEtQ195R0tEZmNFOWVBUzNoVHlEWExhb2R3YnFCN0NBRDNiV3dVY1VfbFZYeG1DUHdLbUdqWEJPOXltX19fSEZkSUEtVWVESWhldUJtRmJMY21UcEdpQkdfOXdoX3pKWHpMOWNkU3NFOFpoVGlmNHU4Ym5LSW11TVY2cjExWmxaZmk0?oc=5",
+    "at": "2026-12-06T17:00:43.000Z"
    },
    {
-    "title": "Home prices are expected to fall in 11 major markets next year",
-    "source": "Fox Business",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPU3I1dzdyU25FTHJYWEVJSnRWTm1mZWtYVUlPVmJxTjBab0loUUFXdEZUWlVEWDlLQWFMR2RDeGlIRFl1T1BFWmJ5SlY0dUVkbkNUbTlwbW5ZZDVmLTNVQjNfRFNheGpnaU14R3BOOFI1eldoel9sLTFxN0UtZnVjcWIxRGV0RVc1N1lIYmFJbTgxQdIBlwFBVV95cUxQSjZ6cmsyVGlFSl9RRnEtejRWT1Y1UnF4bXZ2aGlpbjRXNVVBbEd6enBzSnB3Qm9rYTJidVlyRG9TWmhmemJQTWtLNXUxUGREc0JEcGhnbkRwLUJhMy1fTlpXQW9qR1Vha2FScXo3dmM5b3duSnRIM0lYOUtOQ3ZIdWdjU3ZydkRwcEc3by1kODAyYTlLY3B3?oc=5",
-    "at": "2026-12-04T21:14:00.000Z"
+    "title": "KB Home Stock And 2 Affordable Housing Plays As High Mortgage Rates Reshape Demand",
+    "source": "Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdTdPTklKNDY3eHItOU9lalh5ZjFzZjI5VmNVX2dTR0tlbDVOa3ZxZDREU3l3UGpFR18tQnRad2Nfb19RaG40VzYxM2JqVFJfNE1kWGRpdkRmSm1LSkMzVldtZ1JKdzhwTGxLV0RGdjhBRGhmZGtWOUd6UUEzenZMYWpkV0hpY3NxVzR1OXdaYzhBZw?oc=5",
+    "at": "2026-12-06T08:09:10.000Z"
    },
    {
-    "title": "Will Home Prices Rise or Fall Near You in 2027? See Zillow’s Forecast for 50 Metro Areas",
-    "source": "Investopedia",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVUkybzJ3TFBYZm1fX1pUbTZSTTlBT3RIdjA2aUhjS1FXb0U5N3AwaHVwSjYyQ25MRmFQQWVuU1FDcUNlZ0xTSFRydUM1V3BJU0ZaMmtqYWpzLWg1VHdFSjR0d0NaV1BZYTRuMW1VOE52Wkgyd1hfMDIyd2w0cF9nd1JHSV9vbkhIZE9oM3NVdHVIQzdvRGZyWlI4LVdkODc1VUR0V2EtTnRDVkhYb013TlZoTlVHYWNyak9NRjQ3VGZKN0E?oc=5",
-    "at": "2026-12-04T19:16:30.000Z"
+    "title": "Australia House Auctions Struggle as Property Downturn Deepens",
+    "source": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSUphLUdFUEc3RzdLQzhnM0t5WnprTHVLSUJ0M2hnNWVUQmtZekU2TzI4WU9aM0Y5NEJuZVVINF9KbnFYS3NOdWNLakEyM0xGMk4wQ0lSV2lMQkYzY3dMRHRQejlTaG0xWnFlR1F0ZTBRbWhBTkdZZXdKS3Q1SUQ0Sk1OZGNIVEJoVGtXSlduN2tyZ2hoNTVOcXFjUEE4blpId0Q4dDhlZ2l2VWp0UjVYMl8xUQ?oc=5",
+    "at": "2026-12-06T05:07:00.000Z"
    }
   ],
   "inflation": [
+   {
+    "title": "‘It’s just an empty tax’: small retailers reel from Trump tariffs as holiday season heats up",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/05/us-small-retailers-tariffs",
+    "at": "2026-12-05T12:00:26.000Z",
+    "image": "https://i.guim.co.uk/img/media/774d9cd4716a4d9f4905736c8596592d681ca772/347_0_6718_5374/master/6718.jpg?width=700&quality=85&auto=format&fit=max&s=e96da8753261c0827eab7a0c6578340d",
+    "desc": "Store owners reliant on imported goods say slew of levies means they have been forced to pass cost rises to shoppers As the holiday season gets into full swing, US small business retailers reliant on holiday shopping sal"
+   },
    {
     "title": "Despite Lackluster Job Gains, Fed Remains Focused on Inflation",
     "source": "The New York Times",
@@ -5461,43 +5471,45 @@
     "desc": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027."
    },
    {
+    "title": "Trump calls for 'giant' cut to federal interest rate: 'Time is of the essence'",
+    "source": "Fox Business",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbkpQNkhrSENfS1VTV0xnYk50RUpKNlB2MVFJdF81UWpaaVlCZGsxSmtXU3ZOX2RJNmFpM0lzTFdkZ1M0TFFZcFQ1S3ZTTWZzYmZKOTNmNmZsUFZ5c0hZZ2Q5NFhTN2NFZWZrdjJzT3lyTGdYR0NkWFd5aXI5dHJQdzhZUXBHMFBLTWZNXzNmby1sYXlCZzg3RVR3TGdGQdIBngFBVV95cUxNbkpQNkhrSENfS1VTV0xnYk50RUpKNlB2MVFJdF81UWpaaVlCZGsxSmtXU3ZOX2RJNmFpM0lzTFdkZ1M0TFFZcFQ1S3ZTTWZzYmZKOTNmNmZsUFZ5c0hZZ2Q5NFhTN2NFZWZrdjJzT3lyTGdYR0NkWFd5aXI5dHJQdzhZUXBHMFBLTWZNXzNmby1sYXlCZzg3RVR3TGdGQQ?oc=5",
+    "at": "2026-12-06T17:37:00.000Z"
+   },
+   {
     "title": "Tracking U.S., state and county gas prices, in maps and charts. Updated daily.",
     "source": "NBC News",
     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMWgwSVltbkxJVmRPeHZtbUNLb0wwcEFVUnpnc0MzdEsxSTVTd3NnVGI3TGQ5Y2t2RHVad05VZmF2UmlIZFhFSS00Q05xTEpJSW9nbnJXMndOLVU1bmFLUkJCeGtnSE9uODE0NnFWUmU2YS1rM2FfbjgzNDRObmZpYk9DMWoyUTlUMkZBMU04THAxTFFLdEJockxn?oc=5",
-    "at": "2026-12-06T03:53:51.000Z"
+    "at": "2026-12-06T17:23:52.000Z"
    },
    {
-    "title": "The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week",
-    "source": "AP News",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWEJERGFtMkVESU1rUzBhSWJSU251NExlMVFXNGMzcTB4dVZHQWxjdTJhWWZLZk02NGliVVBIVDg5MTJ1T2NzMkNFWjMwdmREZjZkQzRrcTNsV05oTnBkWmR0bElXY0hPVFE0ZVRZRVlHNm5CX0NQUnJleTFJNmJDVlE5Qy1MNzhpZWdUWS04c3Z0QzhBUzQ3OWFlMm1lS0Vh?oc=5",
-    "at": "2026-12-05T16:00:00.000Z"
+    "title": "Trump Demands Fed Make ‘Giant’ Rate Cut Ahead of Expected Hike",
+    "source": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcmxMaGNtWTMyVnNKamluNVRSd3JrSl9SOUtJSmVid2w3QXR0QmJXeDFKQVVnOWtkUnRpRktpWXdxWXBQRU1nUnBfSjMzMHJWVlZ2cDlUVElmQmVNT0gwajk4OElXeVBfd09Yb2FoMHBabHlNYm9XSXkxeU4yUzMzR1o4ZGxPSDZUcnMwdm13RWU5ZWdfajFfQV9BZWkzRlNqRWg5RnhKbjJhbFRsUlVvVQ?oc=5",
+    "at": "2026-12-06T16:14:51.000Z"
    },
    {
-    "title": "Americans are already buying less food, yet grocery bills could go up anyway",
-    "source": "CNN",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5VSUVYY3dBYU1qY2tvcWdMWU5yNEZlVEJrS19GTHkyYnBGeFMxXy03MkNfbV91QWNDVDRPd1VuWXo0T0VpUDVBQUFHX3Zqc0pSSTB6VkRUVkhzOE9YWWZjaWItVWRPSGs1YkF2N1VHRnhmb1RDcnpuTQ?oc=5",
-    "at": "2026-12-05T11:00:15.000Z"
-   },
-   {
-    "title": "Domino's Pizza (ASX:DMP) Shares May Look Fully Valued Despite Inflation Shock",
+    "title": "What To Expect In Markets This Week: AVGO, GME, ADBE, LULU, COST Earnings, Fed Meeting, CPI And More",
     "source": "Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPelM1WkFOaHd3NUN5OTRFUnZteEU5M21NWWp1eFpZQjhGOXJ3eDFWbUxtUDV0dTlOdW1qWGJXeXIyUFdPU09IVkZneDIxN1RJMGxLYlVBMjRaVlVxVllfVm9BdXAxYTRnazZlaW9QZHVRVE5YaEN3OWs2VHFPR3dJXzNUeXFkY09zU3I1M3RlMGtQVWRYZWFBLQ?oc=5",
-    "at": "2026-12-05T09:11:18.000Z"
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOXJMUmFCdFJLQi1HZTFjbTYxdDV1UEpHa0F0NUN1S0FEaFdZTlR4NlJZTTJPZ2xUbTc2MGI2Y2c5WjN2WmNUYXhNVlA4WW4xc2JISHZjdkdtSWxkRHhKLXVrSkFUR2VuVHdrdHE5YnFfUHF6VnJiRnBpSFlOQlNJaW5UX1RQMktIellzR1FvcGN3Ry1Lb0lZRw?oc=5",
+    "at": "2026-12-06T14:21:18.000Z"
    },
    {
-    "title": "Australian inflation rate predicted to dip below OECD average in 2027 as real wages increase – barely",
-    "source": "The Guardian",
-    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPSVlOemUtald4RWIxWFBjRFVrMFZJTG12ZmhTMThmRjhLRy1kNERYa2h2bklQeDk0bEwtMXAtenAwdWd5V0RhY1NGekV5YVNjdGZQSWw1bDhKUlhnWGtZa0stMkxtTWFiYlh3emJTZGlaZm9zNnFzYW1TUTQyazgtalc5YXFka0pvQk1UY2xGMGg2N0VuQzdDRV9VOVVlQ2R5ZkMyVml5MFIyRHA0dFg4M0JnMndsQklVVVRPS3ZhZHhLYTRmajFpbDBMQ1lMbHBZLVJ6MWx0LWlzeGJaa3plU2F3?oc=5",
-    "at": "2026-12-04T22:08:00.000Z"
-   },
-   {
-    "title": "Next week's Fed meeting, inflation data could be the year's last major catalysts. Here's what's ahead",
-    "source": "CNBC",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNR29lS1RHRDAtTFRSSG1KWVdnbjRPclo1eWwzNVNzeEtLY1JBNkVNYW10ckMwY1V6dk1lSnkyQWxOT2NCQTh1bGZBTHlFYWxEdkF0ZVVMOUl5bEN4VnlKeGNlZXY0Mzh1dVR1elRpSkJxNDRoLVV1UVctcVRLVjRBLUxKTUtnYVNfcjl0UXVB?oc=5",
-    "at": "2026-12-04T20:56:43.000Z"
+    "title": "Think Inflation Only Hurts Your Finances? Here’s How You Can Actually Come Out on Top",
+    "source": "Kiplinger",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZTBrUS1yUVhMX1lUM2F1My15M3dsQ19sOUJ2ZG5xN1d1cHlSTzVqTjlWYi1lcjVwTkZzTUdDUTRfYzljd2F4VllmLVAyNTYzejY1OUF3RklmcTFJUmtDVlZZa2UwQVo4NWo3UlUydEJZaVVxZF9aU241REppOTU3Q21CdEFKQUREX011QWFIZDBFTmpXcHRv?oc=5",
+    "at": "2026-12-06T14:00:00.000Z"
    }
   ],
   "jobs": [
+   {
+    "title": "AI is changing the labor market — even if it’s not killing jobs",
+    "source": "CNBC",
+    "link": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
+    "at": "2026-12-06T15:06:45.000Z",
+    "image": "https://image.cnbcfm.com/api/v1/image/108264378-1770816437743-108264378-1770816236827-gettyimages-2260443049-US_JOBS.jpg?v=1770816446&w=1920&h=1080",
+    "desc": "AI has not caused massive U.S. job losses, but data shows it is changing hiring, job hunting and how employees spend their time."
+   },
    {
     "title": "November jobs report shows concerning labor market slump",
     "source": "CBS News",
@@ -5505,14 +5517,6 @@
     "at": "2026-12-05T16:15:30.000Z",
     "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/05/ea2c02ae-1f27-4b60-a14e-599b0448f5db/thumbnail/1200x630/ba3143f7fc7086848ef9148938cb8db4/cbsn-fusion-november-jobs-report-shows-concerning-labor-market-slump-thumbnail.jpg",
     "desc": "A shocking November jobs report showed 6,000 U.S. jobs were lost, undermining a forecasted 90,000 gain."
-   },
-   {
-    "title": "AI is changing the labor market — even if it’s not killing jobs",
-    "source": "CNBC",
-    "link": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
-    "at": "2026-12-05T13:00:01.000Z",
-    "image": "https://image.cnbcfm.com/api/v1/image/108264378-1770816437743-108264378-1770816236827-gettyimages-2260443049-US_JOBS.jpg?v=1770816446&w=1920&h=1080",
-    "desc": "AI has not caused massive U.S. job losses, but data shows it is changing hiring, job hunting and how employees spend their time."
    },
    {
     "title": "U.S. job growth stalls in November with loss of 6,000 jobs",
@@ -5539,20 +5543,20 @@
     "desc": "Labor department also revised down employment figures from past two months by a combined 78,000 fewer jobs The US lost 6,000 jobs in November, the first time the economy has seen job losses since July, though the unemplo"
    },
    {
-    "title": "U.S. labor market unexpectedly shed 6,000 jobs in November",
-    "source": "CBS News",
-    "link": "https://www.cbsnews.com/news/november-jobs-report-us-hiring-unemployment-rate/",
-    "at": "2026-12-04T18:47:54.000Z",
-    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/04/78929d33-feca-46bd-9c9a-1e8eb28837b5/thumbnail/1200x630/cf4053020d4b6e7711b661dafade51b2/gettyimages-2303396522.jpg",
-    "desc": "The latest jobs report signals that employers may be starting to hit the brakes on hiring as they grapple with elevated interest rates and inflation."
-   },
-   {
     "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
     "source": "CNBC",
     "link": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
     "at": "2026-12-04T15:52:20.000Z",
     "image": "https://image.cnbcfm.com/api/v1/image/108149299-1747916799052-gettyimages-2212776125-jr_18412_7rmp1ycq.jpeg?v=1796327689&w=1920&h=1080",
     "desc": "The new payroll numbers counter earlier signs of labor market stability, though the unemployment rate edged lower."
+   },
+   {
+    "title": "U.S. labor market unexpectedly shed 6,000 jobs in November",
+    "source": "CBS News",
+    "link": "https://www.cbsnews.com/news/november-jobs-report-us-hiring-unemployment-rate/",
+    "at": "2026-12-04T18:47:54.000Z",
+    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/04/78929d33-feca-46bd-9c9a-1e8eb28837b5/thumbnail/1200x630/cf4053020d4b6e7711b661dafade51b2/gettyimages-2303396522.jpg",
+    "desc": "The latest jobs report signals that employers may be starting to hit the brakes on hiring as they grapple with elevated interest rates and inflation."
    },
    {
     "title": "How a Falling Unemployment Rate Squares With a Drop in Hiring",
@@ -5565,52 +5569,52 @@
   ],
   "debt": [
    {
-    "title": "STABLECOINS | BIS Study Finds Stablecoin Inflows Lower U.S. Treasury Yields, Deepening Ties With Traditional Finance",
-    "source": "BitKE",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVl9hM3RudVNsNnFSTTFBUWduMmVlOUdhZmZBSzBheDJjRjhhSzJzMFI1eWVBUWJJMVBUSlJxaGJlbDRYSE80Mm0tdHBPWi1kNWMwYUstbjNfbnU2T3pEc3dvN0pmNlNwV2JRTjlBSFdtOExFSEhEWXdCZjRaMDRMUDBnWUFXeTVn?oc=5",
-    "at": "2026-12-06T06:00:33.000Z"
+    "title": "Gold regains momentum",
+    "source": "Kuwait Times",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORl9iRi1JZTBWQTlteDA1bS1ZN1BhZ1FkQWFFTHdudjlOOHBybm9zeHFQTEUyQ0RjVnE3c1NoX20zdlBmMTdUNTh4eE5USkp1cDdQSlgxbjdRQkRsWTBIeTh2VGE5aW1VRkJwa2V3aFRHTmFscTBFbDdyc1JSSU9aTzN4QkJ3eFEw0gGIAUFVX3lxTE5GX2JGLUllMFZBOW14MDVtLVk3UGFnUWRBYUVMd252OU44cHJub3N4cVBMRTJDRGNWcTdzU2hfbTN2UGYxN1Q1OHh4TlRKSnVwN1BKWDFuN1FCRGxZMEh5OHZUYTlpbVVGQnBrZXdoVEdOYWxxMEVsN3JzUlJJT1pPM3hCQnd4UTA?oc=5",
+    "at": "2026-12-06T18:06:00.000Z"
    },
    {
-    "title": "“How Is This Possible?”: America’s National Debt Nears $41 Trillion as Borrowing Costs Mount",
-    "source": "The Union Star",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNR2lUNlJLRzhDeWhrU05mYlpPeVhfN0JDdk9xYl9pc3dhb0tyanU0N0VQaWplQzVOOFhOdFk5OTNxTWlmWXd5eG54bThiazdLN0hYS3pLYkZMU3AzVW5HanRVYzgyakthbzdvTEcwRWtrYlM1V08zNXF0M2pZV3VqbjRBclFWZXZlX1FBZjRCZGJNMlZTQjZrY0NOUjc3QUlBZTFrNHR2STNKX216eVNURURDLVEwZzA?oc=5",
-    "at": "2026-12-06T01:41:40.000Z"
+    "title": "Everyday Economics: Another government shutdown looms. What does it mean?",
+    "source": "North Penn Now",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQY3FsQzhzSlc4aTExRXNtcDBMZW90WnBfMmxzN2pjOXlBbXhVclBseklNZDZPQm95ZHBlY3JyMmdJa1pJaTQ1Nkw3bENROUVNT2JUNzRXd0FTcEFXVWxvQ0N4LU1nM0lmeFJ2REQ1VDJHZThVdHJaakxTa0VSSUJCenlzdlg3U1Qzb01HTXhoem8yUDAxWWtHNVY1WDR4U0VWbUI4UjlpOHRXN3hqWENB?oc=5",
+    "at": "2026-12-06T18:02:00.000Z"
    },
    {
-    "title": "One critical question about the US national debt",
-    "source": "Schiff Sovereign",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOWMwRTRuNG1XV0wzN1VxM29kWlZwbnp0VlR0dkJ2bUloRWI2OGtSVXpyWVRic05Va3ZJZkdQYVdybkJ6clZsLXpBRHB1R3RSUEtXTEFHeUw0dXJZZkw3bkZaRVVhTGNpXzhjaHFjOU83cmhDamN1UEdZejRlRzN0Z3c4b1paaHpuYk9IU09lTElMaUlUVEUtai1Va2xqejQ?oc=5",
-    "at": "2026-12-05T21:24:08.000Z"
+    "title": "Hubbis Macro Corner: Asia’s Chip Boom, Higher Treasury Yields and the Case for AI Adopters",
+    "source": "Hubbis",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcEpuQXRHRGhmWE5IVnZJMHA1ZU41TW4wSFFSYXpBZDd5cUxPaDhGTXhaMVVSOUJIdnd0cmxPVjVoYk9HVU1obkVFc3NMYXBFUVpuVklFQWRRd3F2a2lXWEFGNDlHZmhXQk9BSXVMajU1Z0tjem1HT2l5aVpraEtjdEV0UVlWN20yakh4Q3F6UW1BZlVjXzVTOFRCNHkxRkZlSHB3bUN1MXNyU25yZkRzZnB3d1p4eVk?oc=5",
+    "at": "2026-12-06T16:00:31.000Z"
    },
    {
-    "title": "Treasury Yields Fall After November Jobs Decline",
-    "source": "Oz Arab Media",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5xMFp0Wk9seGJ1LXA3NUV4NGp4dkloNzhkblhwTHRvMm1QRXMyTVJ5TVozdEpuMEJlc0NGMFhkQzB1Vl9BZ2phUFhSaVhmakNyc19VbG5HamdHVEJoMGRqVHozR2l2bk54OURLbWt2X3doaG9NSERnZkpn?oc=5",
-    "at": "2026-12-05T19:20:15.000Z"
+    "title": "Future Response Must Start Now",
+    "source": "조선일보",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdDlaSkxyNktiZm50R2tOenhFT0NaWndiSmZrY1ZWMEM0SmJ2QXpOTmprclFfSExUOHVMTDVCTk54LTBFMTZPS2FFdWl2UDJpVmJDREstQXFuZkE3bXpvaGVzaHF3eXR3bjJ0aE4tMGZsaFNFY3hJRzVwUnJNbWRVQXBCQVVJUlk?oc=5",
+    "at": "2026-12-06T14:56:56.000Z"
    },
    {
-    "title": "Stablecoin Demand Lowers Treasury Yields, Lifts Dollar",
-    "source": "Wisevoter",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPY2FsdW1hTF9FRTlMUkNJOEU2RlFhVWZQOC1iVmtabllYSGJVLUZiMkYzM3YxcVRmX0o0V1pTTDNrOGRqdVZrUVpxUV9uNW11RV9XbmhXWVhNOVU0X1hqT0daUFE4TXFZUUt6YlpOWWU2U1JsSXZ3OENQTkNJNHE1TWxhbjB0djQ3ZUE?oc=5",
-    "at": "2026-12-05T13:40:00.000Z"
+    "title": "Treasury, Eurozone Bond Yields Rise",
+    "source": "WSJ",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOby1pbWxYT3lPeVBsNGVsUFNBVFNxWURxZWxKOVduVEpPODdES1pDdkhxU1F4ZHdidlpEVnBfSC1pbk5TNTBDMnkzMTg3VTY0Q093S2JmYkpncFNhYURzbkZoWHdmdEhkcWktYi1HVFhkNVFUNEY3VEJiMm05SFRsLXNwRXdjQlhuV1lVaVlOWHRLTG5pdEpvOVQwWFhLQ0p1eVViakFIMm9xZlpx?oc=5",
+    "at": "2026-12-06T13:55:07.000Z"
    },
    {
-    "title": "One Critical Question About The U.S. National Debt",
-    "source": "InsuranceNewsNet",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYldRRTljcU80RVBUT1N6QmQ4VlI2aDJpbGZNbzBQcGE3YjdiNkNMV3N2aTVNeE5uaC1DeThLSDNDeEhaRGpaZE5QNjE5ZEZUWkxjYmdLLV9DM1pHZHdtempXS3NPRkRmbElmNHJVSGlHLUhaVlptRHhFeDZtXzVvbWRFOExyTWNfMlJyZndEQ0o?oc=5",
-    "at": "2026-12-05T12:27:01.000Z"
+    "title": "US Treasury Yields, Payrolls and Federal Reserve Outlook",
+    "source": "Kalkine India",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdWN2WjhCZzAtQ21UX1BOb1dxSUhHckw2NDZlNjZYZ1ltMHE2aXpZS2w2RlVYaFF1cHhrRVFLZ3ZzdmhuckM3dUpyOGFwZ3JVbm13dENpUEMwaUpKbmNlVWkyV2RleHhSdzkwdXBsbVNQSDIzaFZrRlYyMEozZkJaM1h3TVhwRkpDZHJXTzNWNGt3RUhVZmwyOEhRZnl5T1d0MUozN2ZrbEVzdm5QeWNMdU1oUGlTQ0c5aXFjYWhQTkhkTlBTSmVPRmg1am4wZUk?oc=5",
+    "at": "2026-12-06T12:45:00.000Z"
    },
    {
-    "title": "Sheboygan readers weigh Congress' priorities and national debt | Letters",
-    "source": "The Sheboygan Press",
-    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPTTdoQ05RUXdkeThRaEw4dE04N0UxWmpWQ2R5UHhqYlJ6eHljYVltcHJ5X0FfUTNSSkx4aThKSTZFeklzSlJjVWxoLUcwVnRqNXQ5N2NjWVN0UjRudFBMSEZXaC1yRndHRGFZandsbTRXZTNmSkI3eWdDRGJQS21qOFhWd0JjNUc3TDRGUEIwZzgxMElFcDNxdVFVaWlNc3NnYzVLNXFNU2NHUG1VSjFDcTVwZDJmVGhzLW92cmNCWEtJNVN2c05ZelMxMjI0dUFfY01NQm0yTDVHbmc4aGZWa3Y2RjRXQW12VWN0S18yVjZFQQ?oc=5",
-    "at": "2026-12-05T10:07:00.000Z"
+    "title": "Philippine Treasury yields may trade mixed ahead of bill and bond auctions",
+    "source": "Traders Union",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUGVQX3FlUkFERC11XzB6aDUzenU2WjVGcERURUVVVjF5UzhFVFAycVJsZHVRZVRYWmpjcHZRMENNeXhORFFSX09pWXl6ZzlwVlNEenB1QVhQRlJUUmdncnVsRlpNV3U4VnFWdzYwTTdndjNkR3R4RGxPaUxfMGxrRE5LWnlTSUJMdHRjdGNEVVZ6dEh3d2VmRTR5N2pVZmhy?oc=5",
+    "at": "2026-12-06T11:55:31.000Z"
    },
    {
-    "title": "MSNBC's Brewer Floats Unconstitutional Idea That Obama Could Unilaterally Raise Debt Ceiling | MRC Video",
-    "source": "MRC Video",
-    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE94cnozX211LXA4MWdFWllkVDJ5UHBXa0poSmpaNmVIMVFubVhxR1dzWDlQd0g2M3d2bUg5S1pER3MzcE9ZS2toNA?oc=5",
-    "at": "2026-12-05T08:21:18.000Z"
+    "title": "Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects",
+    "source": "WSJ",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORHhZUFZsVnd4X19SU2tJYnVtUngwMmxfdGY3bFhTM2NXVWwxeEhDMFVINjVjYnRjWG1jcTlSM3l0OE5YRXh3SlB1U291RHhQUXdmNFZTVWNTVFBia0xOcG9XTmVIUWpTcTdNb1UxdjJNZWhEWGwzSXVpWDdSa3dvMkdoVjVFbmNFclhnbXFwX1ZaNWtLYkUwcjdEWFFLSEtRbkg0ZHBiT0IwNXl6UlJ5MWV5Rmk?oc=5",
+    "at": "2026-12-06T09:48:22.000Z"
    }
   ]
  }
