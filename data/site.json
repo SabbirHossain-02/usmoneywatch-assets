@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-10T03:04:53.037Z",
+ "updated": "2026-12-10T22:48:47.339Z",
  "ticker": [
   {
    "name": "Mortgage, 30-yr",
-   "value": "7.21%",
-   "dir": "flat",
-   "asOf": "2026-12-03",
-   "when": "Dec 3"
+   "value": "7.23%",
+   "dir": "up",
+   "asOf": "2026-12-10",
+   "when": "Dec 10"
   },
   {
    "name": "Gas, regular",
-   "value": "$4.45",
+   "value": "$3.95",
    "dir": "down",
-   "asOf": "2026-10-01",
-   "when": "Oct"
+   "asOf": "2026-11-01",
+   "when": "Nov"
   },
   {
    "name": "Inflation, CPI",
    "value": "3.7%",
-   "dir": "up",
-   "asOf": "2026-09-01",
-   "when": "Sep"
+   "dir": "down",
+   "asOf": "2026-11-01",
+   "when": "Nov"
   },
   {
    "name": "Unemployment",
@@ -31,10 +31,10 @@
   },
   {
    "name": "10-yr Treasury",
-   "value": "5.01%",
-   "dir": "flat",
-   "asOf": "2026-12-08",
-   "when": "Dec 8"
+   "value": "4.92%",
+   "dir": "down",
+   "asOf": "2026-12-09",
+   "when": "Dec 9"
   }
  ],
  "videos": [
@@ -94,14 +94,13 @@
    "cards": [
     {
      "name": "30-year mortgage rate",
-     "value": "7.21%",
-     "when": "Dec 3",
-     "asOf": "2026-12-03",
-     "change": "+1.02 pts vs. a year ago",
+     "value": "7.23%",
+     "when": "Dec 10",
+     "asOf": "2026-12-10",
+     "change": "+1.01 pts vs. a year ago",
      "dir": "up",
      "tone": "bad",
      "spark": [
-      6.6,
       6.72,
       6.85,
       6.91,
@@ -204,7 +203,8 @@
       7.11,
       7.28,
       7.21,
-      7.21
+      7.21,
+      7.23
      ],
      "source": "Freddie Mac"
     },
@@ -242,14 +242,13 @@
     },
     {
      "name": "Rent inflation",
-     "value": "2.8%",
-     "when": "Sep 2026",
-     "asOf": "2026-09-01",
-     "change": "−0.61 pts vs. a year ago",
-     "dir": "down",
-     "tone": "good",
+     "value": "3.0%",
+     "when": "Nov 2026",
+     "asOf": "2026-11-01",
+     "change": "+0.06 pts vs. a year ago",
+     "dir": "up",
+     "tone": "bad",
      "spark": [
-      7.41,
       7.182,
       6.876,
       6.466,
@@ -284,7 +283,8 @@
       2.842,
       2.865,
       2.75,
-      2.782
+      2.782,
+      3.033
      ],
      "source": "BLS"
     },
@@ -2622,6 +2622,10 @@
      [
       "2026-12-03",
       7.21
+     ],
+     [
+      "2026-12-10",
+      7.23
      ]
     ]
    }
@@ -2631,13 +2635,12 @@
     {
      "name": "Inflation (CPI)",
      "value": "3.7%",
-     "when": "Sep 2026",
-     "asOf": "2026-09-01",
-     "change": "+0.73 pts vs. a year ago",
+     "when": "Nov 2026",
+     "asOf": "2026-11-01",
+     "change": "+0.94 pts vs. a year ago",
      "dir": "up",
      "tone": "bad",
      "spark": [
-      3.7,
       3.241,
       3.137,
       3.352,
@@ -2672,20 +2675,20 @@
       3.531,
       3.365,
       3.397,
-      3.738
+      3.738,
+      3.677
      ],
      "source": "BLS"
     },
     {
      "name": "Core inflation",
-     "value": "2.6%",
-     "when": "Sep 2026",
-     "asOf": "2026-09-01",
-     "change": "−0.45 pts vs. a year ago",
-     "dir": "down",
-     "tone": "good",
+     "value": "2.9%",
+     "when": "Nov 2026",
+     "asOf": "2026-11-01",
+     "change": "+0.33 pts vs. a year ago",
+     "dir": "up",
+     "tone": "bad",
      "spark": [
-      4.129,
       4.027,
       4.018,
       3.915,
@@ -2720,21 +2723,20 @@
       2.566,
       2.467,
       2.446,
-      2.566
+      2.566,
+      2.927
      ],
      "source": "BLS"
     },
     {
      "name": "Gas, regular, per gallon",
-     "value": "$4.48",
-     "when": "Sep 2026",
-     "asOf": "2026-09-01",
-     "change": "+34.2% vs. a year ago",
+     "value": "$3.95",
+     "when": "Nov 2026",
+     "asOf": "2026-11-01",
+     "change": "+22.3% vs. a year ago",
      "dir": "up",
      "tone": "bad",
      "spark": [
-      3.782,
-      3.5,
       3.289,
       3.221,
       3.359,
@@ -2768,21 +2770,21 @@
       4.195,
       4.094,
       4.2,
-      4.482
+      4.482,
+      4.454,
+      3.948
      ],
      "source": "BLS"
     },
     {
      "name": "Eggs, per dozen",
-     "value": "$2.27",
-     "when": "Sep 2026",
-     "asOf": "2026-09-01",
-     "change": "−34.9% vs. a year ago",
+     "value": "$2.30",
+     "when": "Nov 2026",
+     "asOf": "2026-11-01",
+     "change": "−19.5% vs. a year ago",
      "dir": "down",
      "tone": "good",
      "spark": [
-      2.065,
-      2.072,
       2.138,
       2.507,
       2.522,
@@ -2816,7 +2818,9 @@
       2.141,
       2.189,
       2.272,
-      2.272
+      2.272,
+      2.32,
+      2.301
      ],
      "source": "BLS"
     }
@@ -3626,6 +3630,10 @@
      [
       "2026-09-01",
       3.738
+     ],
+     [
+      "2026-11-01",
+      3.677
      ]
     ]
    }
@@ -4742,114 +4750,114 @@
     },
     {
      "name": "10-year Treasury yield",
-     "value": "5.01%",
-     "when": "Dec 8",
-     "asOf": "2026-12-08",
-     "change": "+0.84 pts vs. a year ago",
+     "value": "4.92%",
+     "when": "Dec 9",
+     "asOf": "2026-12-09",
+     "change": "+0.74 pts vs. a year ago",
      "dir": "up",
      "tone": "bad",
      "spark": [
-      4.15,
-      4.4,
-      4.52,
-      4.55,
+      4.2,
+      4.39,
+      4.59,
+      4.58,
       4.67,
-      4.78,
-      4.6,
-      4.55,
-      4.43,
-      4.62,
-      4.5,
-      4.29,
-      4.29,
-      4.27,
+      4.66,
+      4.65,
+      4.52,
+      4.45,
+      4.52,
+      4.42,
       4.24,
-      4.38,
-      4.06,
-      4.4,
-      4.34,
+      4.32,
+      4.31,
+      4.25,
+      4.27,
+      4.01,
+      4.48,
+      4.42,
+      4.23,
+      4.36,
+      4.45,
+      4.46,
+      4.43,
+      4.46,
+      4.47,
+      4.39,
+      4.29,
+      4.3,
+      4.35,
+      4.47,
+      4.43,
+      4.37,
+      4.23,
       4.29,
       4.33,
-      4.37,
-      4.43,
-      4.51,
-      4.46,
-      4.49,
-      4.46,
-      4.3,
-      4.26,
-      4.34,
-      4.46,
-      4.4,
-      4.38,
       4.22,
-      4.24,
-      4.29,
-      4.24,
-      4.17,
-      4.01,
-      4.11,
-      4.18,
       4.1,
+      4.06,
       4.14,
-      4.02,
-      4.02,
-      4.11,
-      4.11,
+      4.2,
       4.13,
-      4.04,
-      4.09,
-      4.18,
-      4.15,
-      4.18,
-      4.18,
-      4.19,
-      4.17,
-      4.24,
-      4.26,
-      4.22,
-      4.04,
-      4.03,
       4.05,
+      4,
+      4.01,
+      4.13,
+      4.13,
       4.12,
-      4.23,
-      4.34,
-      4.35,
-      4.34,
+      4.01,
+      4.06,
+      4.13,
+      4.16,
+      4.15,
+      4.19,
+      4.18,
+      4.24,
+      4.22,
+      4.29,
+      4.22,
+      4.05,
+      4.04,
+      4.06,
+      4.15,
+      4.2,
+      4.39,
       4.3,
+      4.33,
       4.26,
-      4.35,
-      4.45,
-      4.42,
-      4.61,
-      4.5,
-      4.46,
-      4.53,
+      4.3,
+      4.36,
       4.43,
-      4.41,
-      4.48,
-      4.54,
-      4.57,
-      4.71,
-      4.68,
-      4.69,
-      4.63,
-      4.69,
+      4.46,
       4.67,
-      4.77,
+      4.48,
+      4.49,
+      4.55,
+      4.49,
+      4.4,
+      4.49,
+      4.56,
+      4.55,
+      4.69,
+      4.75,
+      4.65,
+      4.68,
+      4.74,
+      4.73,
+      4.78,
+      4.97,
       4.96,
-      5.01,
-      5.17,
-      5.28,
       5.24,
-      5.15,
-      5,
-      4.91,
-      4.88,
-      5.1,
-      4.91,
+      5.31,
+      5.21,
+      5.12,
+      4.99,
+      4.95,
+      4.98,
       5.07,
-      5.01
+      4.85,
+      5.08,
+      4.92
      ],
      "source": "Federal Reserve"
     }
@@ -5291,110 +5299,110 @@
  "news": {
   "top": [
    {
-    "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+    "title": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
     "source": "MarketWatch",
-    "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
-    "at": "2026-12-10T02:00:00.000Z",
-    "image": "https://images.mktw.net/im-75736016",
-    "desc": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”"
+    "link": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
+    "at": "2026-12-10T22:45:00.000Z",
+    "image": "https://images.mktw.net/im-71398430",
+    "desc": "The Moneyist shares his five rules for downsizing."
    },
    {
-    "title": "Patel bought risky chip stock fund the day Trump paused tariffs",
+    "title": "Stocks tumble as investors fret over inflation and interest rates",
     "source": "CBS News",
-    "link": "https://www.cbsnews.com/news/kash-patel-chip-stock-fund-trump-tariffs/",
-    "at": "2026-12-10T01:26:39.000Z",
-    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/09/ddc3867a-0651-45f2-9fe4-972e682e1112/thumbnail/1200x630g1/d288a227fb0b590da4174f3731ef7f86/gettyimages-2272944535.jpg",
-    "desc": "Patel's previously unreported trade of a triple-leveraged fund paid off when shares more than tripled."
+    "link": "https://www.cbsnews.com/news/stocks-dow-november-inflation-cpi-fed-rate-hikes/",
+    "at": "2026-12-10T22:25:43.000Z",
+    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/10/14f80123-d355-42ca-be93-9a67ee2adb30/thumbnail/1200x630/3fbddd2be8cf0b1a0245e67022047328/gettyimages-1344825959.jpg",
+    "desc": "Dow dives more than 1,500 points and other stock indexes slide as new economic data shows inflation remains hot."
    },
    {
-    "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
-    "source": "CNBC",
-    "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
-    "at": "2026-12-09T22:59:12.000Z",
-    "image": "https://image.cnbcfm.com/api/v1/image/108567597-1796845551789-gettyimages-2308470690-Federal_Reserve_Announces_Last_Interest_Rate_Decision_Of_2026.jpeg?v=1796858220&w=1920&h=1080",
-    "desc": "The Federal Reserve chairman defended another interest rate increase despite stock market wobbles and President Donald Trump's demands for lower rates."
-   },
-   {
-    "title": "November Home Sales Plunge to Lowest Point Since 2010 Amid Inflation and High Mortgage Rates",
-    "source": "The New York Times",
-    "link": "https://www.nytimes.com/2026/12/09/business/economy/home-sales-interest-rates.html",
-    "at": "2026-12-09T20:37:20.000Z",
-    "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09dc-fed-housing-twpj/09dc-fed-housing-twpj-mediumSquareAt3X.jpg",
-    "desc": "Buyers sat on the sidelines as elevated inflation and high mortgage rates ate away at their purchasing power."
-   },
-   {
-    "title": "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation",
-    "at": "2026-12-09T19:05:41.000Z",
-    "image": null,
-    "desc": "The Federal Reserve raised its benchmark interest rate by a quarter percentage point in an effort to bring rising prices under control — despite President Trump's call for lower rates."
-   },
-   {
-    "title": "Going out? In this economy? Gen Z opt for cheaper dates in time of high inflation",
+    "title": "US stocks tumble amid fears over AI overspending and higher interest rates",
     "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/07/gen-z-dating-economy-inflation",
-    "at": "2026-12-07T11:00:23.000Z",
-    "image": "https://i.guim.co.uk/img/media/52769c3afe0962e9cae48b130ebec1d0f564611e/779_0_3516_2814/master/3516.jpg?width=700&quality=85&auto=format&fit=max&s=43716dd2c769d3ab4d58dd24358e01e7",
-    "desc": "Young people ‘still connecting’ despite tightening budgets as more choose low-cost dates over high-end extravagance A walk through the park instead of a trip to a winery, drinks from the corner store instead of lavish me"
+    "link": "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise",
+    "at": "2026-12-10T22:02:47.000Z",
+    "image": "https://i.guim.co.uk/img/media/af5ba4661bee33d67a68bb3dda34f5bfe9c0f84a/333_0_3333_2667/master/3333.jpg?width=700&quality=85&auto=format&fit=max&s=b5c1b71587a9eaffa6b3e819e1ceb785",
+    "desc": "New data shows inflation remained stubbornly high in November as prices increased at an annual rate of 3.7% US stocks took a tumble on Thursday amid renewed fears of AI overspending and higher interest rates, as new data"
    },
    {
-    "title": "I’m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
+    "title": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
+    "source": "CNBC",
+    "link": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html",
+    "at": "2026-12-10T19:51:51.000Z",
+    "image": "https://image.cnbcfm.com/api/v1/image/108147199-1747634311844-gettyimages-2211973571-20250424-194848.jpeg?v=1760637045&w=1920&h=1080",
+    "desc": "The U.S. budget hole grew deeper in November, putting the deficit at more than half a trillion dollars just two months into the fiscal year."
+   },
+   {
+    "title": "State Unemployment Benefits Systems Are Hit in Cyberattack",
+    "source": "The New York Times",
+    "link": "https://www.nytimes.com/2026/12/10/business/economy/ai-attack-unemployment-states.html",
+    "at": "2026-12-10T19:37:28.000Z",
+    "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10dc-unemployment-outtage-pfhj/10dc-unemployment-outtage-pfhj-mediumSquareAt3X.jpg",
+    "desc": "Some states experienced outages into Thursday, as the federal government opened an investigation."
+   },
+   {
+    "title": "Inflation stays high at 3.7% in November even as gas prices fall",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/10/nx-s1-6068281/inflation-consumer-prices-economy-federal-reserve",
+    "at": "2026-12-10T13:40:28.000Z",
+    "image": null,
+    "desc": "While falling gasoline prices gave drivers some relief in recent weeks, the overall cost of living is still climbing, according to a report from the Labor Department."
+   },
+   {
+    "title": "Private equity in your 401(k)? Trump says yes. Warren Buffett said no.",
     "source": "MarketWatch",
-    "link": "https://www.marketwatch.com/story/im-68-retired-and-live-on-98-000-a-year-would-a-400-000-lump-sum-settlement-kill-me-in-taxes-8bda4876?mod=mw_rss_topstories",
-    "at": "2026-12-10T01:45:00.000Z",
-    "image": "https://images.mktw.net/im-31998422",
-    "desc": "“I haven’t converted my traditional IRA to a Roth IRA, even though I had savings that could have helped pay the tax.”"
+    "link": "https://www.marketwatch.com/story/private-equity-in-your-401-k-trump-says-yes-warren-buffett-said-no-e6565327?mod=mw_rss_topstories",
+    "at": "2026-12-10T22:26:00.000Z",
+    "image": "https://images.mktw.net/im-87867666",
+    "desc": "Many 401(k) already offer hedge funds, gold and crypto. Few take the option to buy them — usually for good reason."
    },
    {
-    "title": "Principal Financial 401(k) plan users locked out of their accounts",
+    "title": "AI hurts the economy by taking over entry-level jobs, analysis finds",
     "source": "CBS News",
-    "link": "https://www.cbsnews.com/news/principal-financial-outage-401k-access-systems-offline/",
-    "at": "2026-12-09T22:21:06.000Z",
-    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/08/82d04a42-13b9-4441-bdf4-e60d954e7e61/thumbnail/1200x630/f962441a287e6f9103d1749afdd6f485/gettyimages-2191786319.jpg",
-    "desc": "Principal Financial, which manages retirement plans for millions of workers, said it has no firm timeline for restoring access to its systems."
+    "link": "https://www.cbsnews.com/news/entry-level-job-losses-ai-economy-implan/",
+    "at": "2026-12-10T20:58:42.000Z",
+    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/10/a75d9da0-2629-44b1-89a8-c3e8a0e169a9/thumbnail/1200x630/010b259f991395599188dcaed470a119/gettyimages-2164743441.jpg",
+    "desc": "For every two entry-level jobs lost in AI-exposed fields, roughly one additional job is lost in other sectors, according to economic forecaster Implan."
    },
    {
-    "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
-    "source": "CNBC",
-    "link": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
-    "at": "2026-12-09T21:38:45.000Z",
-    "image": "https://image.cnbcfm.com/api/v1/image/108551000-1794578001883-gettyimages-2304341925-AFP_D7CL6MQ.jpeg?v=1794578045&w=1920&h=1080",
-    "desc": "The monthly look at the consumer price index is expected to show a headline decline of 0.1%."
-   },
-   {
-    "title": "What a Fed rate increase means for credit cards, mortgages and more.",
-    "source": "The New York Times",
-    "link": "https://www.nytimes.com/2026/12/09/business/economy/fed-interest-rates-mortgages-credit-cards.html",
-    "at": "2026-12-09T19:09:07.000Z",
-    "image": null,
-    "desc": ""
-   },
-   {
-    "title": "Federal Reserve expected to raise interest rates",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/09/nx-s1-6069514/federal-reserve-expected-to-raise-interest-rates",
-    "at": "2026-12-09T09:41:04.000Z",
-    "image": null,
-    "desc": "The Federal Reserve is expected to raise interest rates Wednesday in an effort to combat inflation. The move could make borrowing money for a car or carrying a balance on a credit card more expensive."
-   },
-   {
-    "title": "Shrinking tubs, higher prices: the climate crisis is the Grinch for Christmas chocolate",
+    "title": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
     "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/07/shrinking-tubs-higher-prices-why-the-climate-crisis-is-the-grinch-for-christmas-chocolate",
-    "at": "2026-12-07T06:00:17.000Z",
-    "image": "https://i.guim.co.uk/img/media/a49be8b88671bc8812fd1696f6ce0f6b0838e952/44_0_2041_1632/master/2041.jpg?width=700&quality=85&auto=format&fit=max&s=cac9edb3c1c993e7f2d43bf367c2998b",
-    "desc": "From Quality Street to Celebrations, Toblerone to Terry’s Chocolate Orange, cocoa price hikes have hit festive confectionery hard The Christmas tradition of diving into a box of Quality Street or Celebrations costs as mu"
+    "link": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
+    "at": "2026-12-09T22:49:18.000Z",
+    "image": "https://i.guim.co.uk/img/media/e775d7c1d92457939118a449ae566f81ede4cc7d/0_0_1920_1536/master/1920.jpg?width=700&quality=85&auto=format&fit=max&s=60a8246ee8f234e5c4d0d2acf90936dd",
+    "desc": "Board hikes rates by quarter-percentage point despite pressure from Trump and signals more hikes next year The US Federal Reserve voted to raise interest rates for the second time this year and signaled more rate hikes n"
+   },
+   {
+    "title": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
+    "source": "CNBC",
+    "link": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html",
+    "at": "2026-12-10T16:51:27.000Z",
+    "image": "https://image.cnbcfm.com/api/v1/image/103696500-RTX2FKQ8.jpg?v=1683655745&w=1920&h=1080",
+    "desc": "Implan estimates fewer entry-level hires in AI-exposed fields could reduce U.S. GDP by about $11 billion a year."
+   },
+   {
+    "title": "Inflation Eased in November, but Price Increases Remain Widespread",
+    "source": "The New York Times",
+    "link": "https://www.nytimes.com/2026/12/10/business/economy/cpi-inflation-report-november.html",
+    "at": "2026-12-10T17:36:52.000Z",
+    "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10biz-inflation-gjzp/10biz-inflation-gjzp-mediumSquareAt3X.jpg",
+    "desc": "The Consumer Price Index ticked down with sinking oil prices, even as energy costs weighed on other areas and consumers kept spending."
+   },
+   {
+    "title": "How the Fed's interest rate hike could affect consumer prices",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/10/nx-s1-6070667/how-the-feds-interest-rate-hike-could-affect-consumer-prices",
+    "at": "2026-12-10T09:45:53.000Z",
+    "image": null,
+    "desc": "NPR's Steve Inskeep asks Claudia Sahm, chief economist at New Century Advisers, about consumer prices and the impact of the Federal Reserve's latest interest rate hike."
    }
   ],
   "housing": [
    {
-    "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+    "title": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
     "source": "MarketWatch",
-    "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
-    "at": "2026-12-10T02:00:00.000Z",
-    "image": "https://images.mktw.net/im-75736016",
-    "desc": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”"
+    "link": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
+    "at": "2026-12-10T22:45:00.000Z",
+    "image": "https://images.mktw.net/im-71398430",
+    "desc": "The Moneyist shares his five rules for downsizing."
    },
    {
     "title": "November Home Sales Plunge to Lowest Point Since 2010 Amid Inflation and High Mortgage Rates",
@@ -5411,6 +5419,14 @@
     "at": "2026-12-09T19:41:29.000Z",
     "image": "https://image.cnbcfm.com/api/v1/image/108475980-1793212256398-gettyimages-2301904925-WARSH_FOMC.jpeg?v=1793212278&w=1920&h=1080",
     "desc": "The Fed's December rate hike will impact a range of consumer borrowing and savings costs, including mortgages, credit cards, car loans and deposit rates."
+   },
+   {
+    "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+    "source": "MarketWatch",
+    "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+    "at": "2026-12-10T22:01:00.000Z",
+    "image": "https://images.mktw.net/im-75736016",
+    "desc": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”"
    },
    {
     "title": "What a Fed rate increase means for credit cards, mortgages and more.",
@@ -5443,40 +5459,56 @@
     "at": "2026-12-09T15:58:44.000Z",
     "image": "https://image.cnbcfm.com/api/v1/image/108564525-1796391012941-108564525-1796390871514-gettyimages-2308139588-l1092271_copy_sqewo1xb.jpg?v=1796391050&w=1920&h=1080",
     "desc": "Existing home sales dropped sharply in November, as mortgage rates remained elevated and supply stayed lower. Prices, however, finally started to drop."
-   },
-   {
-    "title": "Housing Is Expensive. Red Tape Makes It Worse. Could A.I. Help?",
-    "source": "The New York Times",
-    "link": "https://www.nytimes.com/2026/12/07/business/economy/ai-home-building-permits.html",
-    "at": "2026-12-07T20:50:18.000Z",
-    "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01biz-AIPermit-hqzf/01biz-AIPermit-hqzf-mediumSquareAt3X.jpg",
-    "desc": "Government inefficiency is a culprit in the slow process of home building. Now companies are trying to sell A.I. solutions to clear bureaucratic sludge."
    }
   ],
   "inflation": [
    {
-    "title": "Patel bought risky chip stock fund the day Trump paused tariffs",
+    "title": "Stocks tumble as investors fret over inflation and interest rates",
     "source": "CBS News",
-    "link": "https://www.cbsnews.com/news/kash-patel-chip-stock-fund-trump-tariffs/",
-    "at": "2026-12-10T01:26:39.000Z",
-    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/09/ddc3867a-0651-45f2-9fe4-972e682e1112/thumbnail/1200x630g1/d288a227fb0b590da4174f3731ef7f86/gettyimages-2272944535.jpg",
-    "desc": "Patel's previously unreported trade of a triple-leveraged fund paid off when shares more than tripled."
+    "link": "https://www.cbsnews.com/news/stocks-dow-november-inflation-cpi-fed-rate-hikes/",
+    "at": "2026-12-10T22:25:43.000Z",
+    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/10/14f80123-d355-42ca-be93-9a67ee2adb30/thumbnail/1200x630/3fbddd2be8cf0b1a0245e67022047328/gettyimages-1344825959.jpg",
+    "desc": "Dow dives more than 1,500 points and other stock indexes slide as new economic data shows inflation remains hot."
    },
    {
-    "title": "The Fed just raised rates for the second time in four months. Why it may take 3 more hikes to tame inflation.",
-    "source": "MarketWatch",
-    "link": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories",
-    "at": "2026-12-09T22:27:00.000Z",
-    "image": "https://images.mktw.net/im-77705899",
-    "desc": "The Federal Reserve sent a clear message to Wall Street and Main Street alike: It’s going to jack up interest rates as much as needed to bring stubborn U.S. inflation under control."
+    "title": "Inflation Eased in November, but Price Increases Remain Widespread",
+    "source": "The New York Times",
+    "link": "https://www.nytimes.com/2026/12/10/business/economy/cpi-inflation-report-november.html",
+    "at": "2026-12-10T17:36:52.000Z",
+    "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10biz-inflation-gjzp/10biz-inflation-gjzp-mediumSquareAt3X.jpg",
+    "desc": "The Consumer Price Index ticked down with sinking oil prices, even as energy costs weighed on other areas and consumers kept spending."
    },
    {
-    "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
+    "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
     "source": "CNBC",
-    "link": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
-    "at": "2026-12-09T21:38:45.000Z",
-    "image": "https://image.cnbcfm.com/api/v1/image/108551000-1794578001883-gettyimages-2304341925-AFP_D7CL6MQ.jpeg?v=1794578045&w=1920&h=1080",
-    "desc": "The monthly look at the consumer price index is expected to show a headline decline of 0.1%."
+    "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+    "at": "2026-12-10T16:34:49.000Z",
+    "image": "https://image.cnbcfm.com/api/v1/image/108547570-1794323517569-gettyimages-2300828388-US-NEW_YORK-US_INFLATION-SEPTEMBER-RISE.jpeg?v=1794323558&w=1920&h=1080",
+    "desc": "The CPI was expected to show an annual inflation rate in November of 3.7% on a monthly decrease of 0.1%, according to the Dow Jones consensus forecast."
+   },
+   {
+    "title": "Inflation stays high at 3.7% in November even as gas prices fall",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/10/nx-s1-6068281/inflation-consumer-prices-economy-federal-reserve",
+    "at": "2026-12-10T13:40:28.000Z",
+    "image": null,
+    "desc": "While falling gasoline prices gave drivers some relief in recent weeks, the overall cost of living is still climbing, according to a report from the Labor Department."
+   },
+   {
+    "title": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
+    "at": "2026-12-09T22:49:18.000Z",
+    "image": "https://i.guim.co.uk/img/media/e775d7c1d92457939118a449ae566f81ede4cc7d/0_0_1920_1536/master/1920.jpg?width=700&quality=85&auto=format&fit=max&s=60a8246ee8f234e5c4d0d2acf90936dd",
+    "desc": "Board hikes rates by quarter-percentage point despite pressure from Trump and signals more hikes next year The US Federal Reserve voted to raise interest rates for the second time this year and signaled more rate hikes n"
+   },
+   {
+    "title": "U.S. inflation eased in November, new CPI data shows",
+    "source": "CBS News",
+    "link": "https://www.cbsnews.com/news/cpi-report-inflation-november-2026/",
+    "at": "2026-12-10T17:01:00.000Z",
+    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/09/8498ccfc-d109-4b00-b6b5-9ea1d2c62dbb/thumbnail/1200x630/bac11679fb20c0feb86389acef1bc626/gettyimages-2307784597.jpg",
+    "desc": "Gasoline prices fell nearly 9% last month, while the cost of apparel, health care services and used vehicles also dipped."
    },
    {
     "title": "November Home Sales Plunge to Lowest Point Since 2010 Amid Inflation and High Mortgage Rates",
@@ -5487,31 +5519,39 @@
     "desc": "Buyers sat on the sidelines as elevated inflation and high mortgage rates ate away at their purchasing power."
    },
    {
-    "title": "Going out? In this economy? Gen Z opt for cheaper dates in time of high inflation",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/07/gen-z-dating-economy-inflation",
-    "at": "2026-12-07T11:00:23.000Z",
-    "image": "https://i.guim.co.uk/img/media/52769c3afe0962e9cae48b130ebec1d0f564611e/779_0_3516_2814/master/3516.jpg?width=700&quality=85&auto=format&fit=max&s=43716dd2c769d3ab4d58dd24358e01e7",
-    "desc": "Young people ‘still connecting’ despite tightening budgets as more choose low-cost dates over high-end extravagance A walk through the park instead of a trip to a winery, drinks from the corner store instead of lavish me"
-   },
-   {
-    "title": "Jim Cramer says higher interest rates won’t fix America’s inflation problem. Here’s why",
+    "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
     "source": "CNBC",
-    "link": "https://www.cnbc.com/2026/12/08/cramer-says-higher-interest-rates-wont-fix-americas-inflation-problem.html",
-    "at": "2026-12-08T23:51:12.000Z",
-    "image": "https://image.cnbcfm.com/api/v1/image/108363973-1789657700035-108363973-1789585326020-gettyimages-2295045015-WARSH_FOMC.jpg?v=1789657707&w=1920&h=1080",
-    "desc": "CNBC's Jim Cramer warned that the Federal Reserve's expected interest rate hike will do little to tame inflation."
-   },
-   {
-    "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
-    "source": "CNBC",
-    "link": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
-    "at": "2026-12-08T14:32:57.000Z",
-    "image": "https://image.cnbcfm.com/api/v1/image/108239055-1786622268565-108239055-1765291336487-gettyimages-2250242669-ah807476.jpg?v=1786622289&w=1920&h=1080",
-    "desc": "Most of the survey respondents are convinced that the inflation problem facing Kevin Warsh and his Fed colleagues is broader than just energy."
+    "link": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
+    "at": "2026-12-09T21:38:45.000Z",
+    "image": "https://image.cnbcfm.com/api/v1/image/108551000-1796906757782-108551000-1794578001883-gettyimages-2304341925-AFP_D7CL6MQ.jpg?v=1796906765&w=1920&h=1080",
+    "desc": "The monthly look at the consumer price index is expected to show a headline decline of 0.1%."
    }
   ],
   "jobs": [
+   {
+    "title": "AI hurts the economy by taking over entry-level jobs, analysis finds",
+    "source": "CBS News",
+    "link": "https://www.cbsnews.com/news/entry-level-job-losses-ai-economy-implan/",
+    "at": "2026-12-10T20:58:42.000Z",
+    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/10/a75d9da0-2629-44b1-89a8-c3e8a0e169a9/thumbnail/1200x630/010b259f991395599188dcaed470a119/gettyimages-2164743441.jpg",
+    "desc": "For every two entry-level jobs lost in AI-exposed fields, roughly one additional job is lost in other sectors, according to economic forecaster Implan."
+   },
+   {
+    "title": "State Unemployment Benefits Systems Are Hit in Cyberattack",
+    "source": "The New York Times",
+    "link": "https://www.nytimes.com/2026/12/10/business/economy/ai-attack-unemployment-states.html",
+    "at": "2026-12-10T19:37:28.000Z",
+    "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10dc-unemployment-outtage-pfhj/10dc-unemployment-outtage-pfhj-mediumSquareAt3X.jpg",
+    "desc": "Some states experienced outages into Thursday, as the federal government opened an investigation."
+   },
+   {
+    "title": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
+    "source": "CNBC",
+    "link": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html",
+    "at": "2026-12-10T16:51:27.000Z",
+    "image": "https://image.cnbcfm.com/api/v1/image/103696500-RTX2FKQ8.jpg?v=1683655745&w=1920&h=1080",
+    "desc": "Implan estimates fewer entry-level hires in AI-exposed fields could reduce U.S. GDP by about $11 billion a year."
+   },
    {
     "title": "Only half of U.S. workers can cover their basic needs, study finds",
     "source": "CBS News",
@@ -5529,45 +5569,33 @@
     "desc": "An analysis of census data shows how the promise of a good life has waned for more college graduates, turning them into a new political force."
    },
    {
-    "title": "Job Market Treads Water as a Shrinking Work Force Meets Lower Hiring",
-    "source": "The New York Times",
-    "link": "https://www.nytimes.com/2026/12/04/business/economy/november-jobs-report-labor-market.html",
-    "at": "2026-12-07T18:52:37.000Z",
-    "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04biz-jobs-report-lmpg/04biz-jobs-report-lmpg-mediumSquareAt3X.jpg",
-    "desc": "Employers shed jobs in November while the unemployment rate sank, showing a tight supply of workers even with anemic job creation."
-   },
-   {
-    "title": "Unemployment sites in more than a dozen states hit by major cyberattacks",
-    "source": "The Washington Post",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdW85akE2OGNNcGpfcVRzVmtURmk3R1c0RFg3ZVVIZ190YUtZMXp1OGE2OFU5dVoyVGtHNUowQUNMNW40OG1ISy1ja3dmR1NlUXNCSnJkM3VFTTVhdVpWamtycVgwRmVhNXYyTWFKbGhDeUMxRTNjMXpLVjc2d0JqN3hrWGZnbW5MdEw3SkY0cGJzTXZtNXNTZjZmUVZJS1B6T1RpazJyU1poTVIwdEo3Z1A5UV9OZVU?oc=5",
-    "at": "2026-12-10T02:52:27.000Z"
-   },
-   {
-    "title": "AI attacks targeted at least 17 US states’ unemployment systems",
-    "source": "The Guardian",
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcWJSbzFlc1JZRm9Fb1pVYXJtRkxKbndGc2Jqb1h6Mjh1M2lPUi1LLXhfWWE0RUl4TmhUQTlZTzI3WncyRUd2eDBhdUpLRjlXREY1ZmhGMkNad0ZjUFYzRDB2dTBIMUJFV3E2VVJOZmtlNFJ5V2NzQnFRUlpFbXRGa0lLNU90QQ?oc=5",
-    "at": "2026-12-10T02:11:00.000Z"
-   },
-   {
-    "title": "Maryland unemployment portal taken offline in response to cybersecurity incident",
+    "title": "Suspected AI cyberattacks hit multiple state unemployment websites",
     "source": "CBS News",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaG5rckdtM3JJTzBkNGNfYzZGZERINUY5aHhreU1rNXBWbmFBUV90Ylc1b0FRbkxQQzV6OENROWEyaExCZFJ6djJoMURQWnVPZDVPWWc1dzNsSWR6LVRRVUxmczg4REJTd1BvUGYwNVR4VjB5akM1REpqYzJBZUl1cy1oY0R0NXp3c2VxQ0NFLU5QVnJ2Qklob2lWbkFlaXF3emJMVWVEb01takZaZ0JPS0xyY3VMQzZjVFdKWQ?oc=5",
-    "at": "2026-12-10T01:51:50.000Z"
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcjJYZmRNc3lmVk5SWjFMZmJGWnB0SDFmc2R6Z3BlcHM4NTBINTY0UllsajFUd0lQQ01BMUFYS1k5b2JtZ2E3YTdPSXpGOUJlbGFoYkNqTjhoYWN1T0FJNGs3NUp2cmI0T21HSFJFU1l6TFI5bm1VZV9JUE5hb1h1OXR0WE4?oc=5",
+    "at": "2026-12-10T22:22:45.000Z"
    },
    {
-    "title": "Youth unemployment: Can $34,000 buy you a decent job in China? This family thought so",
-    "source": "BBC",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wZjRTbUQxOF8wbWdXOGZoVmxPYWFMRFh3NGVmcEJKSkt2WlN2T3h6b0o1ZDJVU0V0ZDJic2RsS25mV3FIY2p1M0JIY2VjblZWYWVRMjl5aTBFOUE?oc=5",
-    "at": "2026-12-09T23:05:22.000Z"
+    "title": "Suspected cyberattack affecting New Jersey, Pennsylvania unemployment sites raises security concerns",
+    "source": "CBS News",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbUJUZTl3c1pYN0ZtTW5VOW5kSUpla1Z3LV9GRGdrb19zaHJJdW9UcC1wenV2al9iQ0ZTWjF3bmpwY29HVGZpUWNSYXRzdmNjZFJCaFBUeVZGYXUtLUFibURQVHpCYzVEb3RmNUxwcXlIdnlub2c2VkN5VWhLZmkxUGt1emx3aEtjYzJ3REppcWRkZVlSbElGRWRjMEtXeVNuaXFYZUEyTkVuY3ZWbk9xUDlkbHVfVFFjTVBiU1NvRjN5NWVjVGlHRVY1dThtTHFGcEtEeEpSbWdhNHc?oc=5",
+    "at": "2026-12-10T22:13:00.000Z"
    },
    {
-    "title": "Boeing says layoffs will not affect 737 MAX production",
-    "source": "Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOW5rdERNY3pscDdydkhyYWg1V0haLTBEaFJydTNqdjhPZ3FqVng2MjZfbjQzYnA1UjAwcTBzbDFYVi04UjJGRXBES293dGg0MUtYSS04aVg2UW1CMDFob0tnWW5FdFVmNXgyejNHM0N3MmdxbUxzdnVSUlQtLWVhVEhZcW02RlRMcTk4YUs1VHYyWXZFcnlsWC1wNzhBWV90UUJqa1pVM0JBeEw0TnRTLTcwaDlUZzVuZFNJM3AtOXNOdw?oc=5",
-    "at": "2026-12-09T21:42:38.000Z"
+    "title": "Cybersecurity expert explains what cyberattack to unemployment system means for Maryland",
+    "source": "CBS News",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPc1d4a0dNc2paTDNoenU3cXkteVlJUk9KVzJTZ3cxQlVYY1hKRnFMenp3UUN2bElZQXZXNktYbU9aNWVZY3FBWGJiVWJQRFVEZkF0T2VSODVCUmllLWpCcy13RlMzNnpNMHZCZlBRaXRlT3RXRUpMcXJkc0NJMWRhbWNUNnNPSEpPWGFHTHJicEpScmM3Q2dYUFhEZng4TmJoWksyNmVIRDI0ZV9qQlEyRnNUU0Q1WHZPS09VN1RMd3U4WUI5Uk1RUA?oc=5",
+    "at": "2026-12-10T22:04:00.000Z"
    }
   ],
   "debt": [
+   {
+    "title": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
+    "source": "CNBC",
+    "link": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html",
+    "at": "2026-12-10T19:51:51.000Z",
+    "image": "https://image.cnbcfm.com/api/v1/image/108147199-1747634311844-gettyimages-2211973571-20250424-194848.jpeg?v=1760637045&w=1920&h=1080",
+    "desc": "The U.S. budget hole grew deeper in November, putting the deficit at more than half a trillion dollars just two months into the fiscal year."
+   },
    {
     "title": "U.S. Trade Deficit Spikes in October, Defying Trump’s Goals",
     "source": "The New York Times",
@@ -5575,6 +5603,24 @@
     "at": "2026-12-09T04:23:09.000Z",
     "image": null,
     "desc": "The trade deficit continued its recent climb, as the country imports expensive A.I. chips to feed a data center boom"
+   },
+   {
+    "title": "Treasury Yield Curve Flattens as Markets React to Inflation, Fed Hike",
+    "source": "WSJ",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQN0w2Zmg5RlE0Q2lzZlZVaFJ0XzNmVFFZWnM2aFA3dE5nU1pSanpLS1hURGExMGNtbEVRT1oweGlzN3NZVWN3bUlYMFBvZFVpSzZncDRnWW5JZk1SU2RSc3laVTZ6QTZTVHREMnJ5Rl9zU3NiYjhNdXRnaE9aQ0tQYzVMOTVlLVBCZ3U1a19TS1V1Y3pJa2tvelJOVERVMGhpdC1FVkgwZkpLM0FNQlhTWXE4c1VZUVVtYmp3UFYwVmQ?oc=5",
+    "at": "2026-12-10T17:13:00.000Z"
+   },
+   {
+    "title": "U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data",
+    "source": "WSJ",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOellLMjExWUcwZjg1VEVPWWpEVE92VmdaUGFGb2g1OGk3VTdKWWdReE5oV0VteHlyQ2pWSXpDYnljYW1TRXdHWUhBN1FMUjhxMk1nMGp4NTB2LVNLYVZfbi00QkRrcjdkOXM1VGdrX2VRQm03amhncXhyS3BnYmU0dHJ4OGNwdjY1NTJ0YTFHMmU5NHFicWdKS1B5amRsRUdFTmZhRzdHeUFrdTVCUTEyX0R3d08zQlI4dGgteUZWX19QUQ?oc=5",
+    "at": "2026-12-10T16:44:43.000Z"
+   },
+   {
+    "title": "10-year Treasury yield ticks lower as investors move into safe havens amid equity sell-off",
+    "source": "CNBC",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9NRV91YzZfcWZnMDllYkw3Sm15blFYOGRHTThkSENXWFkydDkyV2hYTmNzMWRDb05hQWFjdFlWTE1DWU15cjBqa0FwcERQelhWYWV1MUwtUWhxSWwzR0J5NGx3Vk1RQlJUUkVlNDRCd9IBdEFVX3lxTE5Ua0R0TWtBRXNLVGZNV0s3YXNoVWZGanFuenJVRlJNY0J6WG0zSEZZdnlHVlk4MF9MRG5yMEd5SDV4LTM0RTNKNmtsSUxxMWRkZ0JkT1psblNjVzNRQnNfMG5RSFVUYlFKNFFUMXJ6TUoyNFEt?oc=5",
+    "at": "2026-12-10T09:21:26.000Z"
    },
    {
     "title": "VIEW Fed unanimously raises rates; Treasury yields pull back",
@@ -5593,30 +5639,6 @@
     "source": "Fortune",
     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONWk2VWwwTFY2dXE2VGZZTkhCeFA5RG9FN00ya2ZiXzN0TzFXc0gydHhZWUlXSUhCVTBtUDJpMzY1eXFyb2s2eVJydE1OUmxZNzAwSk1wekx4T0tMNFRqY29OY0g4dGNGaE1IWWlPLUZacXVqMzg5aW5lV0JVemZLYUFDbk4tM05tcUdUVzlwTGdzbW53dmc?oc=5",
     "at": "2026-12-09T11:54:00.000Z"
-   },
-   {
-    "title": "10-year Treasury yield falls as investors bet more hikes from the Fed will knock out inflation",
-    "source": "CNBC",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9fbTRwMFNJLS1nTTNFYndmR0h4eF9PVC1hN0ZjUkR4T2FibUVnYWg0TUF2MUgxVFVLSzZDcmJmZnB2emdtTVRKOGZrT00tOTVKYWszMHB6bFpNNTY3RGRxLTAtRnpwSmlxSW5TSG1PQdIBdEFVX3lxTE9CMDFPZVIweURvTWpRSXBwZ0V0NkRYdnZGeG1SMFh5Wl92NUFHSXphcTg0VXB4MDlwSnBhLWRwZ2tENkhHa2RZLVh2RGcwSU9kdk5fNnJYNVFVRUFvN25wbVNyRjNqOVcyQTFsVzQ4TXRkbHo0?oc=5",
-    "at": "2026-12-09T09:48:57.000Z"
-   },
-   {
-    "title": "U.S. Treasury Yields Rise Ahead of Fed Decision; Eurozone Bond Yields Fall",
-    "source": "WSJ",
-    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNX3lZOE1YMW9MeFZPOVp3QTU2YnE4R1JoUHBGRzU2ZnpQSEMzY084Qkw0NWNCak4tVV9ZVUg0RFYyZGQxV1NhV1dMbThFeDc4RkRIcGhpaE1fY1Y1amlTWVVjQ1NYMXQzZld5Mk5QQW9UUzhSUXJnUEFYdDRjOFFUNjZSTUg3UjhKNkhtRzVEZ3ZtVFJhZEt3dGQwOG5HdlNFN280LVhJd2hHNHJHU1VDMHJKOWJnaEpMMlF0MWhOT19ZMHRTY0lXTUdDR3RJQ0FvMWNGdGdxSlU?oc=5",
-    "at": "2026-12-08T21:53:00.000Z"
-   },
-   {
-    "title": "Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects",
-    "source": "WSJ",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORHhZUFZsVnd4X19SU2tJYnVtUngwMmxfdGY3bFhTM2NXVWwxeEhDMFVINjVjYnRjWG1jcTlSM3l0OE5YRXh3SlB1U291RHhQUXdmNFZTVWNTVFBia0xOcG9XTmVIUWpTcTdNb1UxdjJNZWhEWGwzSXVpWDdSa3dvMkdoVjVFbmNFclhnbXFwX1ZaNWtLYkUwcjdEWFFLSEtRbkg0ZHBiT0IwNXl6UlJ5MWV5Rmk?oc=5",
-    "at": "2026-12-08T08:47:51.000Z"
-   },
-   {
-    "title": "Treasury yields edge higher ahead of Fed’s December meeting",
-    "source": "CNBC",
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSlB6UDRYRHZMQS0ySGhNZGFBXzlhcHlIbTR3ZUJTRkw4T1FTOEJyWEo0Z0tac2RhTW42c0drbjJuaHJyMHFFdEQtdU5KQnk3U1U1ZmVISVEwQ0pjZGZSb0xDSlh5eTk5ZV8zeGJuc1FXNU9rbVZqMU9PNFloYkNUQUhoM3NGZ9IBiwFBVV95cUxPaHpiTlhnUlVna1poU2lzeERRcGJ0OTZZeTYzQXgybFd4bWJNWFNrM2FLTk94ZFdRS1gycmxSMlJULWFzTEZQcFlkaGM4Nm8xRGRxWk83b1luWUk4ZzhmU1VaRHp4MElCYnRoSFJJaThVV0hnNXlfQndobW9EYVVFM2h1UnhsNDZudkRJ?oc=5",
-    "at": "2026-12-08T07:17:47.000Z"
    }
   ]
  }
