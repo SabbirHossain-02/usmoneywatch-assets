@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T15:27:09.386Z",
+ "updated": "2026-12-22T00:38:30.637Z",
  "ticker": [
   {
    "name": "Mortgage, 30-yr",
@@ -31,10 +31,10 @@
   },
   {
    "name": "10-yr Treasury",
-   "value": "4.90%",
-   "dir": "up",
-   "asOf": "2026-12-16",
-   "when": "Dec 16"
+   "value": "4.98%",
+   "dir": "down",
+   "asOf": "2026-12-18",
+   "when": "Dec 18"
   }
  ],
  "videos": [
@@ -4754,114 +4754,114 @@
     },
     {
      "name": "10-year Treasury yield",
-     "value": "4.90%",
-     "when": "Dec 16",
-     "asOf": "2026-12-16",
-     "change": "+0.75 pts vs. a year ago",
+     "value": "4.98%",
+     "when": "Dec 18",
+     "asOf": "2026-12-18",
+     "change": "+0.86 pts vs. a year ago",
      "dir": "up",
      "tone": "bad",
      "spark": [
-      4.39,
-      4.59,
+      4.5,
       4.58,
-      4.67,
-      4.66,
-      4.65,
-      4.52,
-      4.45,
-      4.52,
-      4.42,
-      4.24,
-      4.32,
+      4.6,
+      4.77,
+      4.61,
+      4.53,
+      4.54,
+      4.51,
+      4.55,
+      4.3,
+      4.22,
+      4.28,
+      4.29,
       4.31,
-      4.25,
-      4.27,
-      4.01,
-      4.48,
-      4.42,
-      4.23,
-      4.36,
-      4.45,
-      4.46,
-      4.43,
-      4.46,
-      4.47,
-      4.39,
-      4.29,
-      4.3,
-      4.35,
-      4.47,
-      4.43,
-      4.37,
-      4.23,
-      4.29,
-      4.33,
-      4.22,
-      4.1,
-      4.06,
-      4.14,
-      4.2,
-      4.13,
-      4.05,
-      4,
-      4.01,
-      4.13,
-      4.13,
-      4.12,
-      4.01,
-      4.06,
-      4.13,
-      4.16,
-      4.15,
-      4.19,
-      4.18,
-      4.24,
-      4.22,
-      4.29,
-      4.22,
-      4.05,
-      4.04,
-      4.06,
-      4.15,
-      4.2,
-      4.39,
-      4.3,
-      4.33,
+      4.17,
       4.26,
-      4.3,
-      4.36,
-      4.43,
-      4.46,
-      4.67,
-      4.48,
-      4.49,
-      4.55,
-      4.49,
+      4.35,
       4.4,
-      4.49,
-      4.56,
+      4.17,
+      4.26,
+      4.53,
+      4.58,
+      4.43,
+      4.4,
+      4.36,
+      4.38,
+      4.29,
+      4.4,
+      4.43,
+      4.38,
+      4.42,
+      4.22,
+      4.27,
+      4.34,
+      4.28,
+      4.28,
+      4.08,
+      4.04,
+      4.12,
+      4.16,
+      4.14,
+      4.05,
+      3.97,
+      4.08,
+      4.17,
+      4.11,
+      4.1,
+      4.02,
+      4.14,
+      4.19,
+      4.16,
+      4.12,
+      4.18,
+      4.18,
+      4.26,
+      4.26,
+      4.29,
+      4.18,
+      4.08,
+      4.02,
+      4.13,
+      4.27,
+      4.25,
+      4.42,
+      4.31,
+      4.29,
+      4.32,
+      4.34,
+      4.4,
+      4.41,
+      4.47,
+      4.57,
+      4.45,
       4.55,
-      4.69,
-      4.75,
-      4.65,
-      4.68,
-      4.74,
-      4.73,
-      4.78,
-      4.97,
+      4.48,
+      4.51,
+      4.38,
+      4.55,
+      4.58,
+      4.63,
+      4.61,
+      4.63,
+      4.7,
+      4.71,
+      4.64,
+      4.79,
+      4.83,
+      5.01,
+      5.11,
+      5.29,
+      5.28,
+      5.1,
       4.96,
-      5.24,
-      5.31,
-      5.21,
-      5.12,
-      4.99,
-      4.95,
       4.98,
-      5.07,
-      4.85,
-      5.08,
+      4.84,
+      5.15,
+      4.92,
       4.93,
-      4.9
+      5.01,
+      4.86,
+      4.98
      ],
      "source": "Federal Reserve"
     }
@@ -5307,20 +5307,36 @@
  "news": {
   "top": [
    {
+    "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+    "source": "MarketWatch",
+    "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+    "at": "2026-12-21T23:35:00.000Z",
+    "image": "https://images.mktw.net/im-87755380",
+    "desc": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”"
+   },
+   {
+    "title": "Social Security may become insolvent sooner, researchers warn",
+    "source": "CBS News",
+    "link": "https://www.cbsnews.com/news/social-security-insolvency-2032-penn-wharton-forecast/",
+    "at": "2026-12-21T20:16:10.000Z",
+    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/21/05d1f769-a55f-4a34-803b-8f28aaf70765/thumbnail/1200x630/5649b75c9edb3ff6e6bf085074ea91dc/gettyimages-2215144452-2.jpg",
+    "desc": "The Penn Wharton Budget Model says retirees could face an automatic benefit cut as soon as June 2032, with the typical check slashed by $521 a month."
+   },
+   {
     "title": "A.I. Is Slowing the Hiring of Young Workers",
     "source": "The New York Times",
     "link": "https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.html",
-    "at": "2026-12-21T15:09:13.000Z",
+    "at": "2026-12-21T18:19:04.000Z",
     "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21biz-ai-jobs-03-thfm/21biz-ai-jobs-03-thfm-mediumSquareAt3X.jpg",
     "desc": "Economists once doubted that artificial intelligence was behind the difficult labor market for new graduates. But even skeptics are becoming convinced."
    },
    {
-    "title": "Look past the Santa Claus rally. Here’s where two Wall Street strategists see buying opportunities for 2027.",
-    "source": "MarketWatch",
-    "link": "https://www.marketwatch.com/story/look-past-the-santa-claus-rally-heres-where-two-wall-street-strategists-see-buying-opportunities-for-2027-0101b463?mod=mw_rss_topstories",
-    "at": "2026-12-21T12:24:00.000Z",
-    "image": "https://images.mktw.net/im-59909071",
-    "desc": "A Santa Claus rally may be underway, but investors need to be thinking ahead to the companies they really need for their portfolios to perform."
+    "title": "EU and UK agree to suspend tariffs on each other’s EV exports",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
+    "at": "2026-12-21T15:07:24.000Z",
+    "image": "https://i.guim.co.uk/img/media/718602ea9c3c76fe8e4e943a9d293df813662d7c/657_0_4593_3674/master/4593.jpg?width=700&quality=85&auto=format&fit=max&s=c99ac823e3282d409734f62a27062c4d",
+    "desc": "European car industry hails two-year delay of levies required under Brexit deal as it battles Chinese rivals The EU and the UK have agreed to suspend tariffs on each other’s electric vehicle exports in a change to Brexit"
    },
    {
     "title": "Buy now, pay later loans being used more and more for groceries",
@@ -5331,6 +5347,14 @@
     "desc": "With high food prices and the availability of \"buy now, pay later\" loans, more U.S. consumers are paying their grocery bills in installments."
    },
    {
+    "title": "Is it fair to ask a family member for a loan right before Christmas?",
+    "source": "MarketWatch",
+    "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+    "at": "2026-12-21T23:30:00.000Z",
+    "image": "https://images.mktw.net/im-83833120",
+    "desc": "“I participate in a 12-step program and enabling is something we don’t do.”"
+   },
+   {
     "title": "AI is supposed to replace millions of workers. I still can’t get my printer to work | Gene Marks",
     "source": "The Guardian",
     "link": "https://www.theguardian.com/business/2026/dec/19/ai-workers-job-replacement",
@@ -5339,60 +5363,40 @@
     "desc": "Predictions and forecasts are made by humans and companies looking to get a few clicks or advance their agendas A few weeks ago, a retired professor in Philadelphia was ticketed for interfering with a delivery robot on a"
    },
    {
-    "title": "Missing this year-end retirement deadline can cost you thousands",
-    "source": "CBS News",
-    "link": "https://www.cbsnews.com/news/rmd-deadline-retirees-irs-penalty-vanguard/",
-    "at": "2026-12-18T20:56:13.000Z",
-    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/18/061b15d2-86c7-4ba9-848c-d8b7beca3961/thumbnail/1200x630/d48c0d96f0e8d686ce611d8fe9649896/gettyimages-2235974007.jpg",
-    "desc": "Americans 73 and older have until Dec. 31 to complete a mandatory withdrawal from their 401(k) accounts or risk getting stuck with a hefty fine."
-   },
-   {
-    "title": "U.S. Adds Dozens of Companies to Trade Blacklist",
-    "source": "The New York Times",
-    "link": "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html",
-    "at": "2026-12-18T23:48:01.000Z",
-    "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-entity-list-01-pzgk/18dc-entity-list-01-pzgk-mediumSquareAt3X.jpg",
-    "desc": "The Trump administration, facing criticism for not policing A.I. exports, restricted 47 targets. They included companies related to Megaspeed, a firm involved in the Nvidia scandal."
-   },
-   {
-    "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+    "title": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
     "source": "MarketWatch",
-    "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-    "at": "2026-12-21T12:15:00.000Z",
-    "image": "https://images.mktw.net/im-88436405",
-    "desc": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses."
-   },
-   {
-    "title": "Jobless benefits came \"like clockwork\" until cyberattacks hit",
-    "source": "CBS News",
-    "link": "https://www.cbsnews.com/news/cyberattacks-shut-state-unemployment-systems-benefits/",
-    "at": "2026-12-18T17:36:48.000Z",
-    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/18/c963148f-ab85-46b1-8e97-b32e1666a82f/thumbnail/1200x630/0aa2f7b698e035eb96d99a2dec0bda73/gettyimages-2229245475.jpg",
-    "desc": "A laid-off Connecticut carpenter who didn't receive her $700 weekly jobless benefit says she's in a \"pretty terrifying\" bind."
-   },
-   {
-    "title": "A $1.6 trillion retirement wave is coming for your S&P 500 index fund, Bank of America warns",
-    "source": "MarketWatch",
-    "link": "https://www.marketwatch.com/story/a-1-6-trillion-retirement-wave-is-coming-for-your-s-p-500-index-fund-bank-of-america-warns-a89f812f?mod=mw_rss_topstories",
-    "at": "2026-12-21T11:21:00.000Z",
-    "image": "https://images.mktw.net/im-35824825",
-    "desc": "Slowing U.S. population growth, rising retirements and artificial-intelligence layoffs put a durable and simple investing strategy in peril, a new report warns."
-   },
-   {
-    "title": "After 17 years at $7.25, the federal minimum wage faces a $25 push",
-    "source": "CBS News",
-    "link": "https://www.cbsnews.com/news/federal-minimum-wage-25-dollars-democrats-7-25/",
-    "at": "2026-12-18T16:13:34.000Z",
-    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/17/97bfef91-f345-4347-a95b-e5b60f05534b/thumbnail/1200x630/1fd6942cc5308a46a52d102aaa00c812/gettyimages-2305269612.jpg",
-    "desc": "Democratic lawmakers argue that a higher minimum wage is necessary to keep up with the rising cost of living across the U.S."
+    "link": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
+    "at": "2026-12-21T22:07:00.000Z",
+    "image": "https://images.mktw.net/im-81977171",
+    "desc": "The House approved an export-controls package after the Senate gave its OK over the weekend."
    }
   ],
   "housing": [
    {
-    "title": "Pennsylvania Home Prices Hold Steady, Sales Drop in November",
-    "source": "Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOY21RMzhBcFpwWUhfVm1zX2NkdGZRWlJmZ000eVhOR1dLdmt2UkVQczhPYVNoc1JOZG1QSHFBUVh2TTZmLVhxREczUDlQZ2hRSUthOHhmYXJuSDRMdGhBaE9jQzYwRGpRVDFxMGRxZ25fQjEwYlRoWHM5eW9Va3lwbjQ3MzhxRHVGYkJ0MmpJa2pWYURDV2NDUGtfZXhVemM?oc=5",
-    "at": "2026-12-21T14:27:00.000Z"
+    "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+    "source": "MarketWatch",
+    "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+    "at": "2026-12-21T23:35:00.000Z",
+    "image": "https://images.mktw.net/im-87755380",
+    "desc": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”"
+   },
+   {
+    "title": "Today’s Refinance Mortgage Rates | Rates Chart",
+    "source": "NerdWallet",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWlF1X1h3N25UOUQ2SXphbHpiZXlHb1l4eWdZOFhvT1FkTkNFNXVtc1pOVWhPRGNoYlJzcU1yZVp6NU83VUtoY3kzODItcDFIRWIta241QVFiNUc3dkdwOV9ydDlHWHhBWnBkeTlMQzlJM3YzY3c?oc=5",
+    "at": "2026-12-21T21:31:47.000Z"
+   },
+   {
+    "title": "Mortgage Delinquencies Surge 32% As Housing Market Risks Grow",
+    "source": "Forbes",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYmpNZXNqS0xBQmFHVGZ5bE9YTmxQTlplOVlBQjUzRFc3NUNPaF85NTBXaV9NYkY1aUtMakhQOFRqMzJRM1Vsd3BES3ZRU2syVDE4eFVzWTlkMnI1aWZnb0JVM0hGTVNlRF9vSU9aN0t1YW9sdDA5dXhlYzdiTlFJbVdSZldZYmdRVDFITHZYUklLR2dOT2FaVmZzWkMzN3JLQUdONXdhbkxIdm5BS0FJYg?oc=5",
+    "at": "2026-12-21T21:00:56.000Z"
+   },
+   {
+    "title": "Mortgage Rates Today, Monday, December 21: Solidly Above 7%",
+    "source": "NerdWallet",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdzh6eDZRbGlfRUJLVUp3a0lsWGEyWWVXRlhBOU84NnRDV1JsUGJpc3JWQ0xrU0E1NFdvNExPQkdNbkNYYU9jSnQ2dFdOcW5KTFgwUE9iUVZ3Y2V0YnpmNTlMN0VYLVoxam9Nb3hpNENSS1pUNHlhWmlueV9hXzBaN29mYkJmenZIZFJhTkZzOA?oc=5",
+    "at": "2026-12-21T14:51:05.000Z"
    },
    {
     "title": "Mortgage Rates Today, December 21, 2026: 30-Year Rates Climb to 7.26%",
@@ -5407,37 +5411,27 @@
     "at": "2026-12-21T13:23:59.000Z"
    },
    {
-    "title": "Current Nevada Mortgage And Refinance Rates",
+    "title": "Compare Today's Mortgage Rates",
     "source": "Forbes",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBtR0p1SzlBN3Fkc3VDQUF1RHhRUThVMS1URElkR3Mtd2hVQldRaU1iMEdzZHVXUFRvaS1RODJJMy1oYV95WG5lQVBzVFVFNGh1X01qSHNHcGJlc2l2UzlWTnQwMGo3TVVlNG1WTmJ4Yw?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBZWTRCWTZjV2FtYlpMOFBxWjVNRF9EbGN0QUJYRHVXY1VyMTdSdGc2blVoM2lFYkI0elJNRVY2VER1RTJZNGEwendkNEFGejdfZkNOVTRTa3FWSkdISHNTcmNfYlBTY3M?oc=5",
     "at": "2026-12-21T13:23:00.000Z"
    },
    {
-    "title": "The good and bad news for Tampa Bay homebuyers in 2027",
-    "source": "Axios",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMGU4SmlZTjFjc1ZoWEg0NDYxVkxtbktpaTV1VEFBX0xHMnNWc0JDbW5SVDdPU1FwekpCTXQxSVBqSnQ2SEFJQ0dxcXNEbmlMS3pXSUNvTHhzRVlNS1FfR3lqVi0yQ3hYRlBSR3dyUXUxVFViTU5FRUFBSHIxWjd3NFhROTljSWZaRHRXRi1xQmphNHcwU194cE50TQ?oc=5",
-    "at": "2026-12-21T11:20:34.000Z"
-   },
-   {
-    "title": "Current Oregon Mortgage And Refinance Rates",
+    "title": "Mortgage Rates Forecast For 2027: Experts Predict Whether Interest Rates Will Drop",
     "source": "Forbes",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0wWU5VenhUcnpVc0pXaHNZeG5kMkpVcElVU1EyZnhNWDYxWC1mLXJpdVRFZXpnQ1hQcXFGdGJiLWVCLWNDRVNuR1QwUjBuTTdfd3cwSTdGSmJCZ0NHbzBuaUFwdktlbFltSVdHeE1Dcw?oc=5",
-    "at": "2026-12-21T11:09:00.000Z"
-   },
-   {
-    "title": "Current Ohio Mortgage And Refinance Rates",
-    "source": "Forbes",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ncUVpbUlqZ3VpSWNHVmhUOFFadXg0dWFad2VTQXA0cFRlSVg4dmtwNXBfeWVvVlBPSl9DQjVIb094WklBSW1MR2NyRnZBUGhxaVFZeXFkN1RDQzB2aURIcHJPWk5DWWhjOGdFeg?oc=5",
-    "at": "2026-12-21T11:06:00.000Z"
-   },
-   {
-    "title": "Mortgage and refinance rates today, Monday, December 21, 2026: Purchase mortgage rates higher than refinance rates",
-    "source": "Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNX3JOOUxWV1owQUEyRENacXNhZE1xU1pManFpX09pc2pPbGxtVVNOdFdsc0JjMzI4ZlNGeDdoVHd5bVpPc2JqZmNEa0w4anE0T1ZUcjZha19TRkhPSjUyMXFuUWxvTFRjYmhhTHlSay00YWpNNlNHTHpkdy1vS2IzU3ozV1BrY1BUaTYtZE9PV2FhbzNleno1Wnc1bmN6UXlWMWxLYVJ4dF9oU1FYaVJQVzFjb1JnZGdzWmxqcUdrSlI3Ujd4UVN2Z2tTYkpYbWNNZ0tHSHB6YWFEUlZTY0JISTZvUTBpdDdvdGFNSzNEaVlfYUN1Mlk5Y053NDJ1X0pmUW9GY2ZBODNSU0V4NHI3VkpJQzQ?oc=5",
-    "at": "2026-12-21T11:00:00.000Z"
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kMlJHRWhRY2owbnpsZWhWOHVVZFR1ZmM3NzhqTUVEVnpHR2xlMHp0QnR2eXFwV2wzQ2FMbXZTN3lTLUJ5OHgxdnk0S3Z2Q3hEQ2pEYW9xcWhrRktVS3B0RXB0NkdnM0hPMzBReG5neWZ1TTdvVWs4bWgxdWFNUkk?oc=5",
+    "at": "2026-12-21T13:23:00.000Z"
    }
   ],
   "inflation": [
+   {
+    "title": "EU and UK agree to suspend tariffs on each other’s EV exports",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
+    "at": "2026-12-21T15:07:24.000Z",
+    "image": "https://i.guim.co.uk/img/media/718602ea9c3c76fe8e4e943a9d293df813662d7c/657_0_4593_3674/master/4593.jpg?width=700&quality=85&auto=format&fit=max&s=c99ac823e3282d409734f62a27062c4d",
+    "desc": "European car industry hails two-year delay of levies required under Brexit deal as it battles Chinese rivals The EU and the UK have agreed to suspend tariffs on each other’s electric vehicle exports in a change to Brexit"
+   },
    {
     "title": "Buy now, pay later loans being used more and more for groceries",
     "source": "NPR",
@@ -5447,46 +5441,40 @@
     "desc": "With high food prices and the availability of \"buy now, pay later\" loans, more U.S. consumers are paying their grocery bills in installments."
    },
    {
-    "title": "Gas prices in Michigan dropped 17 cents in the past week, AAA says",
-    "source": "CBS News",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ab1ZJTUVOSXRfQnVOU1NkUWhrSEtSUmo3WC1WczFFTVJGMkZ2MGpYVS1Bdl9qcmVLb3VRRGpkVzhLR2JoZWNsVjJ5VDc1bjVhRms2MktkdlhMcjVjRDhIbm1QdGM5RVh5TGtaVFE1TVFiZldsa29UVkxqMA?oc=5",
-    "at": "2026-12-21T15:10:39.000Z"
+    "title": "European gas prices drop to four-month low on mild weather",
+    "source": "Semafor",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVXNZVXJzVzliMC1ZNU5QeTlYWnFjTF9jWmRVUzlnVldZdGw4YmwxVmppdk9zUmJielBtd3p6YWNnS1d4Z3VyREx3YXppeENXZDA3bWFKY3Q4WDV0QVF4cThrZmtaTi05dnN5TW5kU2lISkoyUWw2V1JvUmNPdkFoRVNWMmNkTFZ6N2p6LS1OcC1iRXpOcmRFRTBIaEVEM2o5eXNr?oc=5",
+    "at": "2026-12-21T22:37:00.000Z"
    },
    {
-    "title": "Gold falls as yields climb on rate-hike bets; US inflation data awaited",
-    "source": "Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5",
-    "at": "2026-12-21T14:46:56.000Z"
-   },
-   {
-    "title": "European gas prices tumble as mild weather eases fears of supply crunch",
-    "source": "Financial Times",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQR05Rc3lqaUpfQmY4RWZmQ3QtLS1XLUF2NW90TzJKZHJRLXp5amZfM0pkeGhldU1sdkZrWUJpUWY0U0JKZU45YVBWOEJ0eXZjX2ZGdFp3bUI2SFpkejU5TVhnZV9CRUVJYmt4YVhKbkdzcUhYSXBpeERtbGpMWUVFT1JxLXE?oc=5",
-    "at": "2026-12-21T13:38:00.000Z"
-   },
-   {
-    "title": "Dollar falls as market awaits inflation data, minutes later this week",
-    "source": "Reuters",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWXJwWVJxVVNTRnB3QXZ0RzN6R1ozR1lDM1pHSGVqQ3dVaGVjLWpKMHEtZktPcEZkWmdtQU1raklhSTFZalRSOC1BRUxvbmJLTWpjSG1keVlRSmE5azg5Nmc1WHRHMW9uRnZaNTFiTzRKdEk5RDlyTUZ0RUphTEtnTGZsanBfVG5MY2xPM0V1Y3RTZDJVLWlfYTNUR1J2U08tT1BKR09jOFFKOVlwZzlqag?oc=5",
-    "at": "2026-12-21T12:54:49.000Z"
-   },
-   {
-    "title": "Nvidia, Anthropic, Stock Market, PCE | December 21 Barron's Daily",
-    "source": "Barron's",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeUdpbnkweGJ1cEV5bjNFYnVYMlVwSjd0U0JZOVprTUFUWURIQ0pIZm9oY25QUE9vWjhqd1VfeW54UHpLQjJTdmZ6U21aMjNmbGxsSXRPVDgyUkpDYlVUQ3BmYW9MVTFXQmZXaTdJWHdSWEVjQmVDeU9DckFqYmwxeQ?oc=5",
-    "at": "2026-12-21T12:44:00.000Z"
-   },
-   {
-    "title": "Companies Are Revising Price Forecasts More Often, Contributing to Inflation’s Stickiness",
+    "title": "U.S. Stocks Up as AI Rebound Resumes",
     "source": "WSJ",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYlBzdDI4eEMtNERQak95a194dGhyY01BbHpJNllMYlNkN1FqVHZ0V2Z2bDlPdl9VY0VXV0h0bDB1OXN4VDZIOC05NFVJOWMtdUsyMGpDNXYxLUZMVUtleGFuRlNNeUlRX090MEJUN3FUZGRUQ3pZQUJxeUNYbmgydUJPY0QxcUNUS3BzdGtQWjM4c1N4OEg4QS14MnBwUTZiSEFLcEctRE5YdWFFaU1PSHlpQnlEcHFaSUZaRnhwTTl6UGFIVFYw?oc=5",
-    "at": "2026-12-21T12:38:45.000Z"
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWHhZdXpRcG1HZGc5YkRkTUpkSlJlT0NSSGpXTWN5aHRmVUptaVFkMkRHd0o0aURZQ1YzajEzQk1RX3htVGxKTENHMG1ldUM4RjBpT01fdktqejZ4RFFudnE2cFEtQXljNG9sLWp3dXgxcDVRY0pVRFlnOUpkTEVoMENxeHBDUQ?oc=5",
+    "at": "2026-12-21T22:27:00.000Z"
    },
    {
-    "title": "Stocks post gains as investors weigh AI, inflation risks",
+    "title": "Millions of holiday travelers and lower gas prices",
+    "source": "CBS News",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSUxabk9jU1NKeUhZRkxmNVNGcW9rdXhQdnVKR2xodmQ5bENUZU40TWJTTFpsVk1GUEczTUxsN1MyVUtrUzZfTGN3UU14OHJDOGZvd0MxSENPd1BkS0hVdTc5SDF5VlZKTGk1OE9Mb1l0WlMxX19fNWpEWmw2R3ZwaldQNHpwVU12VFVzUXNLT0U?oc=5",
+    "at": "2026-12-21T22:06:00.000Z"
+   },
+   {
+    "title": "Wall Street and oil gain as investors eye AI, inflation risks",
     "source": "Reuters",
     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5",
-    "at": "2026-12-21T12:36:19.000Z"
+    "at": "2026-12-21T21:36:03.000Z"
+   },
+   {
+    "title": "Dollar dips as improving risk appetite lifts stocks",
+    "source": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWXJwWVJxVVNTRnB3QXZ0RzN6R1ozR1lDM1pHSGVqQ3dVaGVjLWpKMHEtZktPcEZkWmdtQU1raklhSTFZalRSOC1BRUxvbmJLTWpjSG1keVlRSmE5azg5Nmc1WHRHMW9uRnZaNTFiTzRKdEk5RDlyTUZ0RUphTEtnTGZsanBfVG5MY2xPM0V1Y3RTZDJVLWlfYTNUR1J2U08tT1BKR09jOFFKOVlwZzlqag?oc=5",
+    "at": "2026-12-21T19:56:56.000Z"
+   },
+   {
+    "title": "Gold slips to near three-week low as rate-hike bets lift yields",
+    "source": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5",
+    "at": "2026-12-21T19:18:35.000Z"
    }
   ],
   "jobs": [
@@ -5494,7 +5482,7 @@
     "title": "A.I. Is Slowing the Hiring of Young Workers",
     "source": "The New York Times",
     "link": "https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.html",
-    "at": "2026-12-21T15:09:13.000Z",
+    "at": "2026-12-21T18:19:04.000Z",
     "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21biz-ai-jobs-03-thfm/21biz-ai-jobs-03-thfm-mediumSquareAt3X.jpg",
     "desc": "Economists once doubted that artificial intelligence was behind the difficult labor market for new graduates. But even skeptics are becoming convinced."
    },
@@ -5507,94 +5495,90 @@
     "desc": "Predictions and forecasts are made by humans and companies looking to get a few clicks or advance their agendas A few weeks ago, a retired professor in Philadelphia was ticketed for interfering with a delivery robot on a"
    },
    {
-    "title": "Jobless benefits came \"like clockwork\" until cyberattacks hit",
+    "title": "Georgia unemployment portal down for days after data breach",
     "source": "CBS News",
-    "link": "https://www.cbsnews.com/news/cyberattacks-shut-state-unemployment-systems-benefits/",
-    "at": "2026-12-18T17:36:48.000Z",
-    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/18/c963148f-ab85-46b1-8e97-b32e1666a82f/thumbnail/1200x630/0aa2f7b698e035eb96d99a2dec0bda73/gettyimages-2229245475.jpg",
-    "desc": "A laid-off Connecticut carpenter who didn't receive her $700 weekly jobless benefit says she's in a \"pretty terrifying\" bind."
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaW9XRXNndjZnOXkwcU51OXBtSEhVU3FUbVMwSVBfRVBWdDF1ZGIwZDhKX2xVSE9LVHZTYzV1WjFCSFBaYzdXdFpjWng1U1BfMTBWMFVCRlNDNWtqbF9GcDZSVjl4eXhJYXRfRjdZRFJtR0VjMHFVVF9LOEdLeWtnSzhTNHFFSExnd0dJd2Y3UE05YW9hNTJRZk9qV01Kbms?oc=5",
+    "at": "2026-12-21T22:21:00.000Z"
    },
    {
-    "title": "After 17 years at $7.25, the federal minimum wage faces a $25 push",
+    "title": "Georgia's unemployment insurance portals remain offline as officials investigate security breach",
     "source": "CBS News",
-    "link": "https://www.cbsnews.com/news/federal-minimum-wage-25-dollars-democrats-7-25/",
-    "at": "2026-12-18T16:13:34.000Z",
-    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/17/97bfef91-f345-4347-a95b-e5b60f05534b/thumbnail/1200x630/1fd6942cc5308a46a52d102aaa00c812/gettyimages-2305269612.jpg",
-    "desc": "Democratic lawmakers argue that a higher minimum wage is necessary to keep up with the rising cost of living across the U.S."
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPeFFaLVNzR08tZkdVRGJoNVpEVU9IVUsweTBsOHhQbVd4TVVXc3NXNFA5cUFNSFhvekRPSFczRDI3RFhxRHpvY3RfT0pGNGg1SlFSTUpncDV6Z2NNZjZ0c3dSQ29pSHZLU3ZPWDRTZWJ0Vkc1NjFBUnJ5Y0oyLWdINDB5UjRiSHlwQ2RLSzgzTk1zX2ZJZWV4a0o4WlgyN0ppSl9HVFhEaG1rY0FCWnhSSmpVSnN4ekItVlVrbGE3MXdsV0t3WEdoOTE5M2tKQQ?oc=5",
+    "at": "2026-12-21T19:34:00.000Z"
    },
    {
-    "title": "Layoffs down 15% in TN this year compared to 2025",
-    "source": "SuperTalk 92.9",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWFpqLUFfWnJ2a1BkMnRySEx3dW1ZZHMyRHBLLUlVdlU1Z1NLOU1zNm53eGJUblVreUJYR29MalBlYVNNeW50anpXV0lONER4NUFyQXBqenpMT0ljUVhBa2NobVQ3Y1NfN2VCbC1mMFBpZ2IwTEdXdnNod3N1THZBWld4VzV6M2Z5TTJMXy00TnFZTmc?oc=5",
-    "at": "2026-12-21T15:25:01.000Z"
+    "title": "Are companies 'AI-washing' layoff announcements? These economists think so.",
+    "source": "Business Insider",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeEJFaUlrRVd2TWxadUxkRHhZcEN2NE1adnFXeTZBVmlnTXB2dHI1LVNZcnFPY09qcUtKSlVLWkFoZzBiSW9KWURRWXVlMHFKdEFsT29lc2FhNV9KRm44WjJhV3NtYWRreFlJSzM3eFZDQk5DbkhnaGJyTDhhRE1NcjJhSQ?oc=5",
+    "at": "2026-12-21T17:55:00.000Z"
    },
    {
-    "title": "Is A.I. Affecting the Job Market? More Evidence Points to Yes.",
-    "source": "The New York Times",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcngzSG1BOVhtS05Xb0VCbXVoYUdPam1pU3RORU84VnI2LUtxYUZjM3FRMFJtelU5ZnliRzgwUU1icUFRNHpkb3RJQ2ZkZFhOTGpHWk5aZjZNYkNUY0FNYzhPaW5kN0YxakUzWTgybE5xak9KQkc4X21YeVBiSEF2VXRnU21sLXR0MktMSg?oc=5",
-    "at": "2026-12-21T15:09:13.000Z"
+    "title": "LA’s teachers union is busy with foreign policy while its schools go broke",
+    "source": "The Hill",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBHV2FBOXNIMHNDa1ZFbGxkSnQzMUQ2UFdidU83YkNreGtsZ0QyZUE0RmJMRC16bm1UcmtjMl9KRThDdHJ5Vi1SQjNuSnhucGlTTTdYMC1lNFcxVDlGZWMyTFJqcDlpZFE2aGhCUW9JeFNoZTViSnFxSVY3R3jSAYIBQVVfeXFMTTVLTGdZckxrX0FPdDhSYnZWVDlpamZqazI3dDZLNHgwaTRSdXhld29PZ1NTUmdIMEhxbzN0SW1RTlJvY2FBQXc3bnNzcXBOZF85VnhuMUw1QV9ZUmdVWFZkNUVtc25JZjRlNG9BQmZYMTlWTGNSZkNMZE9Hc2hTQnNCUQ?oc=5",
+    "at": "2026-12-21T17:49:00.000Z"
    },
    {
-    "title": "Beyond Meat Ousts Founder Ethan Brown As CEO, Announces Layoffs Just Before Christmas",
-    "source": "Plant Based News",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOV3lEYVZTeWtxU2p3UGFYdTAyejJNMkRUTDlURmU3RkhvdXZMVGpONjFmOXRFWGR6ZFZlQkpLaG16SFhLWlpoLS1MdTE4Rm9YWHpoRjh4N25tbHZvQzZDQVdabXRIcjRfZE4ybzEyTmt4YnVBV29BTzFzdmRSZF8zWk1MZEl3Ti1GaEE?oc=5",
-    "at": "2026-12-21T15:00:00.000Z"
+    "title": "The White House's new AI jobs hub sees no mass layoffs. Stanford data shows young workers 19% behind",
+    "source": "Fortune",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBtdkpDZ0NoSlNJWGVLa18yTE50c2xXWkpTTmVDbHRVRDI2T3h4NVl3Q04wN0Rqc0NFMFBmdVByV01iRkg2RXdIR01kQzczVjZGZXZRMGJZcHZ6UXlham9ZV3g5Z3dwelFudUpIdjlyb1huLXJoZHlRMEYxYw?oc=5",
+    "at": "2026-12-21T16:27:00.000Z"
    },
    {
-    "title": "Black Women Hit Hardest by Brutal Job Market, AP Reports",
-    "source": "saobserver.com",
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMXp2eXRQMVNwMlc1VFBoYl9oMDJyckY2OV85enAwUDJQQVpQaXdwTDJfOUQ2T0xfNjRsOTN6eVdtNVNTUDlsZjUxc3V6NkNkRkIybEFOOFV3a2VEWjdnakhTUTF0X2tNaEl3TVQ5VXFxMm9HUG13S3dLV1pBNTJHVmMtbGhhdw?oc=5",
-    "at": "2026-12-21T14:40:00.000Z"
+    "title": "New Layoff Data Show Job Cuts Down 41% So Far This Year",
+    "source": "WSJ",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9tRUQ3eGRWZVptRTlGZFB0TlFkS2dtWEZ3Tm4zeDBYeHFOQ1dyUm5nQ2J2TmtNWERob2s5TmlMQVg1aXNFaC1tSk5abVNKOHpsYXQ0bTNRT01ob3Vsb0lqUVNldDJEZWVrMzctdDlhSQ?oc=5",
+    "at": "2026-12-21T02:03:58.000Z"
    }
   ],
   "debt": [
    {
-    "title": "Stock Market Today: S&P 500 Adds 0.45% as AI Lifts Mood",
-    "source": "JournalArta",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVl90THYzMTFsaEpiaTkyekZhbTh3eEdZejRHN0FoRGFtNVVpZXBlNmhzRGVUT1ByRlJZTlV0SjNZX251UlM2aW9jSWstTFVLZVhlYWJfRXhnZEl4aldLZzFveWlSZms4NkhiRDdhVVBSeXJIQTZRZWl2dUFiNFJ1UGNBcVZ3eVRweGo4SjA0d2xQVURMSWc?oc=5",
-    "at": "2026-12-21T15:17:51.000Z"
+    "title": "Copper jumps 2.15% as Treasury yields climb across the curve on Dec. 21",
+    "source": "CEO Economy",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0wZ1ByRUdIckVXVmphb2RyLXdiRG9tamxldHhRTjFJY3Ywc3BieGpOekV6Zzdncnp6ME4tZzByRmpWalEzdW5SS1ZyazZZX3RqT0U2a19wWXhWOFJFWlRoVHhjR3A?oc=5",
+    "at": "2026-12-21T22:45:00.000Z"
    },
    {
-    "title": "Gold's Path to $5,000 Runs Through the Bond Market, Not the Central Banks",
+    "title": "S&P 500 climbs 0.66% to 7,349.16, extends four-session winning streak",
+    "source": "CEO Economy",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBqUGYtVENTMklPNTVtTm5tTnpQcHk1dEtPN21vNEFVLXVmWW0tdURJV3VhenRnOHVucjdvWjZ0ZV93U2tHNjFMYmdqM3hVb1ZYeGJoOXpkcGpHMi1ObmlJTXg0UEpLSWZqMTN3?oc=5",
+    "at": "2026-12-21T22:26:00.000Z"
+   },
+   {
+    "title": "Gold falls toward $3,600, silver loses nearly 2% as Treasury yields breach 5%, Wall Street extends rally – Kitco PM Report",
+    "source": "Kitco",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOckFEM1BGTW9RT20tNTJBVFByQUJZbzRROWFDa2RRLUFMOWl4YlZHUjhibGJQdHhFZVlVaS1iUWZtb0xFUThfMU1CR1NmNmlxN2JOOFhlRXd4eENHZTZENzJaLUliSkZaVkZIekYwaVVfd3FIdTdVaWdsSGhlaFlrbGpjc1diNmY0VnhhMFpnRUFoeXQ1RFFuU1k2ZzFySjN2V0dPUjQtRUYwWUhiOTZPNWt1UmNlX1lOa3l3WQ?oc=5",
+    "at": "2026-12-21T22:12:38.000Z"
+   },
+   {
+    "title": "Gold falls Rs700/tola as global prices slide",
+    "source": "The Express Tribune",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQajZVLXMwT1h6SllXVjJVaWdvY1duRV9xSG9qVlVUNC0yOE03UmNBbWllekNJa0FNVzQ1Qm5iU2p1VmlvWDJ3WTBab0QwSFZ1NER2ZDdWbmdYLXBzTUVRUXBUSHh1V3pmTXBNOHp5SElUNEVCZ2ZzekhLWmo5QXFlU01FcUVwVlXSAY8BQVVfeXFMTldDb2cwc3V3ajVPVlhFOUpBWmdmMHhWdkd6ZHdDeEx1QnUwUHppazZxaUl2SGM1TThQcG12bkNXMHRsaGxnZTBHbmxxemYxOGhwSjhqREZnQndEOFhzQTZnYnZ1azhtZzdaUE83dkdEVWtCOUd5dmlJNmZHYm5iNEh1aDJ5ZkdqbjZjdU91Mzg?oc=5",
+    "at": "2026-12-21T22:09:32.000Z"
+   },
+   {
+    "title": "Gold Sits 35% Below Its January Record as Treasury Yields Top 5%",
+    "source": "PrimeXBT",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVEJvYWdiZHJwSzQteEVNNlJTZkZjVHZmbnFodUZwMmRsWEl4SGhWNjRuU3VwVDNtWks5QmRxM2xfaTkzMnJKek5TakxHWWxZTDZzNVdISGhBckR5SGctVE5iT0JSc094QjVKQzlHa1g2U3dkajExbHNub3pXaW84aG13VVowNWVvLXFIUHFrUG1KakU?oc=5",
+    "at": "2026-12-21T22:02:30.000Z"
+   },
+   {
+    "title": "Russell 2000 Closes 0.32% Higher at 2,695.66 Monday",
     "source": "AD HOC NEWS",
-    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQelhLbWJpeHNLTVMzTll0OHlPMF9LY0pIYUlNYzhXZ1dDV0M4czFqSHNsX0NEUVJfelUwczgweC0zalNETTBLMUdZMFNsZ3ZoZEMxQ1NpREJ4bjZjT2FPNFRneFlWYjZoaVVRR19wcUJGNkpYUnUtM3Y0Q241REsyVWxvejJoaGdHX0Z0bGxvNENTbm9MVnlETURNWk84N0JDcllpTS1NQ3NtOEF5R1NGY1FUUkc0YWg2ZmtmWlgyQjBiYVE0S1pUZGF1b0hQM0FqNWZRS2R3U0hMNzg?oc=5",
-    "at": "2026-12-21T15:12:51.000Z"
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNc0UyME43Mm9NX3ktTVZqNi1UYldobXd5bVRFd2hRcDIwV3oyZ2pfbDhTR3RmX1dxTDNnZktwdEFpc3dhMFNrdVpoOXJkajdsRjBtb1M3NWdyWDBncXZaMUoyUEVIYjBSZi05aC03SkM0bkdhQmZlajhXUWc3UW0xazRKRjVObmMyWGNGd2otdW8zREhMSWpma0o0dHF4WEFfa1lsUm9UUDhjM196ZllfOWt3M29oSnZsZWRYNg?oc=5",
+    "at": "2026-12-21T21:56:29.000Z"
    },
    {
-    "title": "Treasury Yields Near 5% and 83% Odds of a January Fed Hike Put Three Cash-Linked Stocks in Focus",
-    "source": "JournalArta",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOb1g0SlFyanBnUHpxakJBTTdCdUFPTkZFdktvNHZhbURyXy1RRVNoZmNzVTNEUndsVVExX19IVEF1RWc4UnRWZm5CME9IMDFnMTJYaTEwM2FLUXNpWTZUUXl6NnVydXduYmdDOTZFVDEzMV9meFI3VGFRenFETlo3cS1Gd2loaGhWX19KOWZYNDRhWDFjX0U5VFlpZXdUSjJTUEpvTE5tMkJQcVlZYXhzR3gyelpEX2U0ZkFrSVoxRmdPdV9GLVBBWk5sdUZsdw?oc=5",
-    "at": "2026-12-21T15:06:00.000Z"
+    "title": "US Bond market today: 30-year bond, 10-year Treasury note, 2-year US Treasury yield are enjoying record ru",
+    "source": "The Economic Times",
+    "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPZGZBU0h5YU54UkdYLTFJV2RDUTdNVTVJRXFFN3NOOU01MXR4U3JrMTFxTTFmTzhOOVNneDhpNV9ES1Y1SGJNZy11bGRUMU1fQmhWcU5uRVpCZ0NLQTEyeWdHYkJsTVppdGMwdFVyWG5DM2Rra3BiVGlpa2hRV004MWhWSFZKSzZra3BZaThPMkl5SEswb0VfMFRzWi1abFM5X1FoaEJ4RzZLOTQyWHRvcERSVU1PRGlDOXhHMVNqaHRFdFR5aXpfZnhZdGRMVElYZl9JbUZzaGdYc1RoQkN5OHd1dElDb016OGJZYWtZV0R0endLN2lyYW9hcTBEYjVpb3NNSmRoTzB6dWF0bm5BWGxhenlkbGhtYlHSAZ8CQVVfeXFMUEdNUUh0TVR1b0EzM2J4bmFlaUM1THFXTnVwNnJqdzJZVGFxTWRSemdVNl9RX0RxX1NSYmJXeDRGa1MtU2lCRnJDUnRPNUFTS2Rxd3lCbWpDQzloMUEzdkF2dmNpRlR2alZKaURtM3NwNDNTMHhCVU9WeVJ1Z2lNb0lHUDRPNnZtVVJaQXRWc29idF9QbGFxajg1azcydmtYVHFGRXVHOEtIWHVqblhMM3M2LXFITEhLdUtUT1FHc3I0OW1Ca0hiV21vVXVieFA1bWd3Vno5akRIUGk0cmdKOEZ2TkJNbjh0MlFqWHlhVGw2bTcwdmlxLVpjakJlcjk2dmtzRUIzbVV5Vl9Cb0ZWNk51ZEpNNnE5VFA3c0VkOGc?oc=5",
+    "at": "2026-12-21T21:30:43.000Z"
    },
    {
-    "title": "Treasury Yields Steady Ahead of Key PCE Data",
-    "source": "Briefs Finance",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORDhvVHN5RVUwTTQ0Ukdidjc3MjRRRGdzUDJ4R1BqZGpXQmROZFA5WWZTU2hXY2JtYllUWVdEal9ocTlyQ05hOVM0SmdSQnRDS3o2Y3RFRmNGbEh5UmhBZFprMUttR3k5R0pkNlJ0eC1CekVaMjhHTW1ESWdtYmdtMmx4UVFsSzlCT19vV2dsaEE?oc=5",
-    "at": "2026-12-21T15:00:00.000Z"
-   },
-   {
-    "title": "US Treasury yields rise amid shorter trading week",
-    "source": "Breakingthenews.net",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYjNoWHkyWUZnbG9VZkZTMjM3bE80YWRJclZOZUJtakJnc3I4MnRwWW9Hekc1V3oxX3QwZlNTUkhCMFJWTkNPak5jVk1DWFNxaEdXWUdza1dwbldmeUNZNm5hNy1oRHVlYTV6Vl9NZXRiNzBMMWVnVHNxX2RKdEhnUnkzYURmSkozTXVFS3pSRzdlS3ZFZjZIcGx3?oc=5",
-    "at": "2026-12-21T14:42:00.000Z"
-   },
-   {
-    "title": "Gold and silver fell in early U.S. trading as T...",
-    "source": "Pluang",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUGxCR3QzM01jVk1VZXhJcElJTHFPeWpHR2kxWmtPR1hzNER3WXE3cjlFZmdSRERyRWprRUlSaS13cVUyaHBTYnJFMWVWWnByVXA5YXcxdEFVVVRsR3ZrU25SdnhNTkFVdEZkLWtNNHFOdG9PNFR3VHpmR0FROTl4eU1MS2hsYS1hblBjUHMwREpYWUphMThreWhjV3VWOU0?oc=5",
-    "at": "2026-12-21T14:28:23.000Z"
-   },
-   {
-    "title": "2 Signals That Will Determine Whether PFF’s Income Holds Up in 2027",
-    "source": "24/7 Wall St.",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOLWh0S2h3RzQzWk5FRFRRYVpXVFVOMnc4VFlKcEhHYTZZQ0pSZkEyTG9DWVM2TU9NaTIxT3ZrV1Z3TER6ei01VDNJaHdxamZ1STlpeldGNmhhcnNSelJrZ0hDd3ZTR3ZUZFhVWFdleVVIb2JQYXYtWGFQcHpkYkM0OERoeDVTRDkwbS1pRkRWWGNvVk9mWl9EVExORkFGZWpCZzFDejJ3OWVnWWlncTg5QWItdEQ?oc=5",
-    "at": "2026-12-21T14:08:00.000Z"
-   },
-   {
-    "title": "Taxing stupidity",
-    "source": "Daily Tribune",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNThjUFh2MGsyU3RBQll0Y1NUNDEtTjJCZmNHanlWLUpiNXBEbl84MDE0bTFncW8yTWZqSUhaVWNGY0JNV0tqdDNKSFVaZWFBdGFpdGEtd1JQcnRfM2gwOHBjallJNFh3Zk1lQnY4Rk1pRTJUSThVU2JnbTQ2YnpYbDlHSVluNU9nZkZiaE9VaXRYSkc0LTN6RDA5YU84Wm56Y2VvUmhSMzMtVGpLUjhz?oc=5",
-    "at": "2026-12-21T14:07:03.000Z"
+    "title": "Wall Street extends rally to a fourth session despite Hormuz oil spike and near-5% yields",
+    "source": "CEO Economy",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbW41VEg5SHZadlhfNXlfeWtNWk9hNUgxbzhiWHo3ZWEweUtGbW1qMjV3T1dfRnBsUmpaRGdmcWtwOHh1aFI1eTZteXRyMEdxWFBMWXFGeEp1UlZYRFdQZ29EdlFsLUFQWmJKVmNlTG9aNGY0elpCU3VuelplSGVId2x4ZHJ6bmdGQ2FrZDl2WUlUZUdmcHQwS3prRHplTGl0d21Z?oc=5",
+    "at": "2026-12-21T21:29:06.000Z"
    }
   ]
  }
