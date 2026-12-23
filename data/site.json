@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T13:51:35.133Z",
+ "updated": "2026-12-23T22:58:33.734Z",
  "ticker": [
   {
    "name": "Mortgage, 30-yr",
@@ -32,9 +32,9 @@
   {
    "name": "10-yr Treasury",
    "value": "5.02%",
-   "dir": "up",
-   "asOf": "2026-12-21",
-   "when": "Dec 21"
+   "dir": "flat",
+   "asOf": "2026-12-22",
+   "when": "Dec 22"
   }
  ],
  "videos": [
@@ -4693,7 +4693,7 @@
      "value": "121.5%",
      "when": "Q3 2026",
      "asOf": "2026-07-01",
-     "change": "+0.82 pts vs. a year ago",
+     "change": "+0.77 pts vs. a year ago",
      "dir": "up",
      "tone": "bad",
      "spark": [
@@ -4716,7 +4716,7 @@
       122.412,
       122.438,
       121.188,
-      121.526
+      121.483
      ],
      "source": "OMB / FRED"
     },
@@ -4755,112 +4755,112 @@
     {
      "name": "10-year Treasury yield",
      "value": "5.02%",
-     "when": "Dec 21",
-     "asOf": "2026-12-21",
+     "when": "Dec 22",
+     "asOf": "2026-12-22",
      "change": "+0.85 pts vs. a year ago",
      "dir": "up",
      "tone": "bad",
      "spark": [
-      4.57,
-      4.62,
-      4.62,
-      4.79,
-      4.57,
-      4.55,
       4.52,
-      4.54,
-      4.53,
-      4.25,
-      4.28,
-      4.32,
-      4.25,
-      4.35,
-      4.2,
-      4.34,
-      4.29,
-      4.32,
-      4.25,
-      4.37,
-      4.45,
-      4.54,
-      4.41,
-      4.51,
-      4.41,
-      4.34,
-      4.24,
-      4.42,
+      4.55,
+      4.67,
+      4.78,
+      4.6,
+      4.55,
+      4.43,
+      4.62,
       4.5,
-      4.35,
-      4.34,
-      4.22,
       4.29,
+      4.29,
+      4.27,
+      4.24,
+      4.38,
+      4.06,
+      4.4,
+      4.34,
+      4.29,
+      4.33,
+      4.37,
+      4.43,
+      4.51,
+      4.46,
+      4.49,
+      4.46,
       4.3,
+      4.26,
+      4.34,
+      4.46,
+      4.4,
+      4.38,
+      4.22,
+      4.24,
+      4.29,
+      4.24,
+      4.17,
+      4.01,
+      4.11,
+      4.18,
+      4.1,
+      4.14,
+      4.02,
+      4.02,
+      4.11,
+      4.11,
+      4.13,
+      4.04,
+      4.09,
+      4.18,
+      4.15,
+      4.18,
+      4.18,
+      4.19,
+      4.17,
+      4.24,
       4.26,
       4.22,
       4.04,
-      4.06,
-      4.16,
+      4.03,
+      4.05,
       4.12,
-      4.13,
-      3.99,
-      4.01,
-      4.11,
-      4.11,
-      4.14,
-      4.06,
-      4.09,
-      4.17,
-      4.18,
-      4.17,
-      4.14,
-      4.15,
-      4.15,
-      4.26,
-      4.24,
-      4.21,
-      4.09,
-      4.08,
-      3.97,
-      4.15,
-      4.28,
-      4.39,
-      4.44,
+      4.23,
+      4.34,
       4.35,
-      4.31,
+      4.34,
+      4.3,
       4.26,
-      4.31,
-      4.39,
-      4.38,
-      4.59,
-      4.56,
-      4.47,
-      4.56,
-      4.47,
+      4.35,
+      4.45,
+      4.42,
+      4.61,
       4.5,
-      4.44,
-      4.56,
-      4.55,
-      4.67,
-      4.67,
-      4.63,
+      4.46,
+      4.53,
+      4.43,
+      4.41,
+      4.48,
+      4.54,
+      4.57,
+      4.71,
       4.68,
-      4.65,
-      4.66,
-      4.79,
-      4.95,
-      4.94,
-      5.18,
-      5.24,
-      5.22,
-      5.09,
-      5,
-      4.94,
-      4.86,
-      5.12,
-      4.92,
-      5.06,
+      4.69,
+      4.63,
+      4.69,
+      4.67,
+      4.77,
+      4.96,
       5.01,
-      4.84,
+      5.17,
+      5.28,
+      5.24,
+      5.15,
+      5,
+      4.91,
+      4.88,
+      5.1,
+      4.91,
+      5.07,
+      4.92,
+      4.9,
       5.02
      ],
      "source": "Federal Reserve"
@@ -5298,7 +5298,7 @@
      ],
      [
       "2026-07-01",
-      121.526
+      121.483
      ]
     ]
    }
@@ -5307,44 +5307,68 @@
  "news": {
   "top": [
    {
-    "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
-    "source": "CNBC",
-    "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
-    "at": "2026-12-23T13:50:24.000Z",
-    "image": "https://image.cnbcfm.com/api/v1/image/108571366-1797373343281-gettyimages-2309437349-US_RETAIL_SALES.jpeg?v=1797373421&w=1920&h=1080",
-    "desc": "Economists polled by Dow Jones expected November PCE inflation to be flat month over month but rise 3.7% year over year."
-   },
-   {
-    "title": "Prices Remained Elevated in November Despite Falling Energy Costs",
+    "title": "U.S. and China Extend Trade Truce to July",
     "source": "The New York Times",
-    "link": "https://www.nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html",
-    "at": "2026-12-23T13:39:43.000Z",
-    "image": "https://static01.nyt.com/images/2026/12/10/multimedia/23biz-inflation/10biz-inflation-rate-tqjg-mediumSquareAt3X.jpg",
-    "desc": "The Personal Consumption Expenditures index, the Federal Reserve’s preferred inflation gauge, showed a 3.8 percent increase in consumer prices from a year earlier."
+    "link": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html",
+    "at": "2026-12-23T22:40:21.000Z",
+    "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23dc-trade-gbht/23dc-trade-gbht-mediumSquareAt3X.jpg",
+    "desc": "The Trump administration said it had agreed with Beijing to add six months, which could forestall potential Chinese retaliation against new U.S. curbs on chips."
    },
    {
-    "title": "Cheaper gas took the edge off inflation in November, but price pressures still bedevil the economy",
+    "title": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks",
     "source": "MarketWatch",
-    "link": "https://www.marketwatch.com/story/cheaper-gas-took-the-edge-off-inflation-in-november-but-price-pressures-still-bedevil-the-economy-96e96df3?mod=mw_rss_topstories",
-    "at": "2026-12-23T13:36:00.000Z",
-    "image": "https://images.mktw.net/im-85814560",
-    "desc": "The price tracker used by the Federal Reserve to influence interest rates showed sticky inflation in November aside from the cost of oil, putting the U.S. on track to end up with the highest inflation rate in four years."
-   },
-   {
-    "title": "This Christmas, Americans are spending like Santa but feeling like Scrooge",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/23/christmas-shopping-income-inequality",
-    "at": "2026-12-23T12:30:32.000Z",
-    "image": "https://i.guim.co.uk/img/media/33320ae351503101cffd503a65124a2ee75d56e2/6_0_1168_934/master/1168.jpg?width=700&quality=85&auto=format&fit=max&s=aba7827e1541fba11b602b72f4d1d24c",
-    "desc": "Income inequality is rising, but everyone is still shopping – some on luxuries, some on necessities. How long can it last? If there’s any place to escape the gloominess of today’s economy, it would be here: on Madison Av"
+    "link": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories",
+    "at": "2026-12-23T22:13:00.000Z",
+    "image": "https://images.mktw.net/im-06786767",
+    "desc": "A five-year farm bill signed into law by President Donald Trump looks likely to help grocery chains and other food retailers, as it delays a plan to push more of the Supplemental Nutrition Assistance Program’s costs onto"
    },
    {
     "title": "Democrats question legality of Social Security email to retirees",
     "source": "CBS News",
     "link": "https://www.cbsnews.com/news/social-security-email-bisignano-warren-hatch-act/",
-    "at": "2026-12-22T18:24:00.000Z",
+    "at": "2026-12-23T21:10:51.000Z",
     "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/21/5c81f881-d5f1-4fb5-bb98-503264196ccd/thumbnail/1200x630/aea9e2232669c42554cc5a36b4d48b0a/gettyimages-2285520767.jpg",
     "desc": "Democratic lawmakers said the email to Social Security recipients may violate a federal law that prevents partisan activity by federal employees."
+   },
+   {
+    "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+    "source": "CNBC",
+    "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+    "at": "2026-12-23T15:16:06.000Z",
+    "image": "https://image.cnbcfm.com/api/v1/image/108571366-1797373343281-gettyimages-2309437349-US_RETAIL_SALES.jpeg?v=1797373421&w=1920&h=1080",
+    "desc": "Economists polled by Dow Jones expected November PCE inflation to be flat month over month but rise 3.7% year over year."
+   },
+   {
+    "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
+    "at": "2026-12-23T14:22:17.000Z",
+    "image": "https://i.guim.co.uk/img/media/fed1b8509ba0fb5ccdaf8d5a2391fe3ddaf2fb10/164_70_1288_1030/master/1288.jpg?width=700&quality=85&auto=format&fit=max&s=872602ae3d39f5567b6f21af7c80e4fe",
+    "desc": "Brent crude slips about 3% to $91.01 a barrel, bringing five-day run of rising prices to end The price of oil has fallen after Donald Trump said there were no “immediate” plans for US military action against Iran, and th"
+   },
+   {
+    "title": "Price Increases Kept Pressure on U.S. Consumers in November",
+    "source": "The New York Times",
+    "link": "https://www.nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html",
+    "at": "2026-12-23T20:34:12.000Z",
+    "image": "https://static01.nyt.com/images/2026/12/10/multimedia/23biz-inflation/10biz-inflation-rate-tqjg-mediumSquareAt3X.jpg",
+    "desc": "The Personal Consumption Expenditures index, the Federal Reserve’s preferred inflation gauge, showed a 3.8 percent increase in consumer prices from a year earlier."
+   },
+   {
+    "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
+    "source": "MarketWatch",
+    "link": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
+    "at": "2026-12-23T22:03:00.000Z",
+    "image": "https://images.mktw.net/im-19985744",
+    "desc": "China is reportedly threatening to curb its rare-earth sales in the wake of Washington’s move to restrict chip exports."
+   },
+   {
+    "title": "Used Cybertruck prices jump as Tesla prepares to end production",
+    "source": "CBS News",
+    "link": "https://www.cbsnews.com/news/used-cybertruck-prices-jump-tesla-production-end/",
+    "at": "2026-12-23T19:14:27.000Z",
+    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/23/ad580bf5-75dc-44b4-9f89-678ea5bd2ebd/thumbnail/1200x630/7a6e451fd97479e4e53963c7a0d57413/gettyimages-2272405834.jpg",
+    "desc": "Buyers are anteing up for Cybertrucks now that Tesla is pulling the plug on the electric pickup in 2027."
    },
    {
     "title": "States launch home energy rebates after hiatus — some consumers can get $14,000 or more",
@@ -5355,6 +5379,14 @@
     "desc": "The Energy Department has approved home energy rebate programs for many states since July, after a delay when the Trump administration took office."
    },
    {
+    "title": "This Christmas, Americans are spending like Santa but feeling like Scrooge",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/23/christmas-shopping-income-inequality",
+    "at": "2026-12-23T12:30:32.000Z",
+    "image": "https://i.guim.co.uk/img/media/33320ae351503101cffd503a65124a2ee75d56e2/6_0_1168_934/master/1168.jpg?width=700&quality=85&auto=format&fit=max&s=aba7827e1541fba11b602b72f4d1d24c",
+    "desc": "Income inequality is rising, but everyone is still shopping – some on luxuries, some on necessities. How long can it last? If there’s any place to escape the gloominess of today’s economy, it would be here: on Madison Av"
+   },
+   {
     "title": "Chip Export Bills Could Reorder Trade and Risk Retaliation",
     "source": "The New York Times",
     "link": "https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html",
@@ -5363,116 +5395,104 @@
     "desc": "Congressional approval of A.I. chip controls sent global semiconductor stocks sliding and drew criticism from China and some allies."
    },
    {
-    "title": "Retailers are patenting tech that could use your data to set in-store prices — and takes it further online",
+    "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
     "source": "MarketWatch",
-    "link": "https://www.marketwatch.com/story/retailers-are-patenting-tech-that-could-use-your-data-to-set-in-store-prices-and-takes-it-further-online-de179efa?mod=mw_rss_topstories",
-    "at": "2026-12-23T13:30:00.000Z",
-    "image": "https://images.mktw.net/im-22206105",
-    "desc": "Online retailers have used digital cookies to follow shoppers from click to click for years. Now, retail chains are patenting ways to do the exact same thing physically in your local produce aisle."
-   },
-   {
-    "title": "Trump says a shrinking US population is a ‘major win’ – but it’s bad news for jobs",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/23/trump-shrinking-population-immigration-jobs",
-    "at": "2026-12-23T11:00:31.000Z",
-    "image": "https://i.guim.co.uk/img/media/91f36547f296b269fd33d104c0bd27ef66827b23/697_0_3748_2999/master/3748.jpg?width=700&quality=85&auto=format&fit=max&s=f91c0c104ae1f46a2c62fec83514246b",
-    "desc": "The immigration crackdown has stalled population growth but the evidence suggests US-born workers will not benefit In 2016, when Donald Trump launched his first successful run for the presidency, Joseph Chamie, a demogra"
-   },
-   {
-    "title": "Social Security may become insolvent sooner, researchers warn",
-    "source": "CBS News",
-    "link": "https://www.cbsnews.com/news/social-security-insolvency-2032-penn-wharton-forecast/",
-    "at": "2026-12-22T14:13:44.000Z",
-    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/21/05d1f769-a55f-4a34-803b-8f28aaf70765/thumbnail/1200x630/5649b75c9edb3ff6e6bf085074ea91dc/gettyimages-2215144452-2.jpg",
-    "desc": "The Penn Wharton Budget Model says retirees could face an automatic benefit cut as soon as June 2032, with the typical check slashed by $521 a month."
-   },
-   {
-    "title": "Japan’s megabanks are betting billions on India’s credit boom",
-    "source": "CNBC",
-    "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
-    "at": "2026-12-23T05:07:39.000Z",
-    "image": "https://image.cnbcfm.com/api/v1/image/108575376-1797854008958-gettyimages-536044240-mumbai1431.jpeg?v=1797854019&w=1920&h=1080",
-    "desc": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market."
-   },
-   {
-    "title": "A.I. Is Slowing the Hiring of Young Workers",
-    "source": "The New York Times",
-    "link": "https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.html",
-    "at": "2026-12-21T18:19:04.000Z",
-    "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21biz-ai-jobs-03-thfm/21biz-ai-jobs-03-thfm-mediumSquareAt3X.jpg",
-    "desc": "Economists once doubted that artificial intelligence was behind the difficult labor market for new graduates. But even skeptics are becoming convinced."
+    "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+    "at": "2026-12-23T21:30:00.000Z",
+    "image": "https://images.mktw.net/im-88436405",
+    "desc": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses."
    }
   ],
   "housing": [
    {
-    "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-    "source": "MarketWatch",
-    "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-    "at": "2026-12-23T13:00:00.000Z",
-    "image": "https://images.mktw.net/im-81259084",
-    "desc": "“I have no other income beyond Social Security, which I started receiving at 62.”"
-   },
-   {
-    "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
-    "source": "MarketWatch",
-    "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
-    "at": "2026-12-23T12:15:00.000Z",
-    "image": "https://images.mktw.net/im-00924947",
-    "desc": "“We’re both married, and over the decades we’ve raised children.”"
-   },
-   {
-    "title": "Morning Call Sheet: Chip volatility, PCE inflation and housing market outlook",
-    "source": "CNBC",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcFMxVU9FM0dNc2pxRmpiM0pQVlpXbU5YcHpjeXptOW40ZFZodlJGMmx5SGd5bHJEUEVvRm4xc0RhWVNnS0lOTEdxdEQxTlktNHdlV1BZZFhDdlE4eG5vV20zdWFoSFZuNUxKa3VDRlpUR1dzcDVFY2NLRHh6TXpRc3RfMEp1OGw0bExScnoxYVhYd21qSVJqamRBM21Vd2pvZ3p1NVIzaFV6d1dHRzV1eUZnUDg1YVhrdHc?oc=5",
-    "at": "2026-12-23T12:24:23.000Z"
-   },
-   {
-    "title": "Mortgage and refinance interest rates today, Wednesday, December 23, 2026: Mortgage rates move higher week over week",
-    "source": "Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNOTNFYUNkQ1hDS0swWk0tenJvcnhhV0JONGVWYzlyNlFXVXhXanpKWVZmMHlzcUg4OXdyc1JxdkVVeEFVdmVfcE9uX0hkbm53YU5iZElNLXdaWTc1dm5NWVo1LVlLcHRMRmpUUl92dkFETEt1X0hmc1I4MUVENHd0YUFreHFHSzI3V0ptSXR1ZmRISlNIWS1ZalViODlLd2hXbGp2Wnc3ck0yN296UTMyd1p3cnZEaHA3TXQ4QVVQMmlNby1zd3pFY3hXWkFhaHRJTXdobC15VzBwZl9FSDRPeHgxZzhiVVhZcFd2XzNrTEVORXF1LUE0aVJneGhXQUplSm1PWXRfV3lpMjhlM0RWWGc4RWh4VXM?oc=5",
-    "at": "2026-12-23T11:00:00.000Z"
-   },
-   {
     "title": "Today’s Refinance Mortgage Rates | Rates Chart",
     "source": "NerdWallet",
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWlF1X1h3N25UOUQ2SXphbHpiZXlHb1l4eWdZOFhvT1FkTkNFNXVtc1pOVWhPRGNoYlJzcU1yZVp6NU83VUtoY3kzODItcDFIRWIta241QVFiNUc3dkdwOV9ydDlHWHhBWnBkeTlMQzlJM3YzY3c?oc=5",
-    "at": "2026-12-23T10:47:16.000Z"
+    "at": "2026-12-23T21:30:45.000Z"
    },
    {
-    "title": "Today's Mortgage Refinance Rates: December 23, 2026 - Conventional Mortgage Rates Rise, Jumbo Rates Fall",
-    "source": "Forbes",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQXpNaUFUY1JGTHpuLUlpemJzTHBPQ2c5ZnJicmtxcW5Zdl9BVHZsc2VCX1p3eDVjc3dPS2NfTy1oT3JNT3ZPb1NBeFhhRks0RFZTLWJOOWpLaEFqMmpyRWQ5eFN1WlhSSkNPOEVIWW4wbll0WWZ2Q1VhNE4weFBVTmJmbnVHdUw4cXhYZzJ3?oc=5",
-    "at": "2026-12-23T10:01:48.000Z"
+    "title": "New home sales hit 4-year low as Democrats prepare to take over Congress",
+    "source": "The Hill",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5BSjFXY29YMVpad0hZMmdtM0ljYlhzTFZJUENZdXlkelFFV2xOOEYwSHZ2Y1pkUGdPTnNKSFpBdmJQeXU3dzAzNEZPaWV0TDQ1WW1FazNmdFJwQ2c2OGM3cFIxdTBkWGh3Yk52U2dsLUp2cThO0gF6QVVfeXFMTldhaW0yRHdMYy1iSHFQQ05IU1JwZUt0WVNDczBGUlpqNG9xR0xOMGFZUmhESDNsSWFaMGtQV3hnQUhKS3lnSHRGdnRYdWFwd0xsYzBxX0g4cjJoMXVMem5takRkMkl3T3hEM1FIQllJbjNVOHFzTnFoQ2c?oc=5",
+    "at": "2026-12-23T19:00:00.000Z"
    },
    {
-    "title": "Mortgage Rates Today: December 23, 2026 – Rates Climb For 4th Straight Day",
-    "source": "Forbes",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1XYWVfQnUxZ0JJMWdsMUNUUkthVG1qS3VXQ24yd1NEdlpXQ1hLTkN5eUxLMlpTb0RZbmVGZnlfNzZVNkRCWjdHYWZCV3FKRHNfR29yWVo3TUx1a0RwS1B0THB2QzROMkEybGxPcVA0RmoydWM?oc=5",
-    "at": "2026-12-23T10:00:38.000Z"
+    "title": "New Home Sales Hit 4-Year Low as Mortgage Rates Remain High: ‘Excellent Time’ to Buy",
+    "source": "Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPY3NjZXhCQ1VnMEhsOGJmMzhBVmFkUW0tYUZrNGxtQmtJSWN4WXI2UE1jWE05MnBRUzNydV9HV1U4N0txMXdIamVkblFGYkYyLVJkdHA2czI2MjlfeFFhZGdxT3RKcWJ5d3dwTVNaZ05fWXcwTDliODBJTHdCU1NNcVY4cUV1OHRhRnc?oc=5",
+    "at": "2026-12-23T18:31:02.000Z"
    },
    {
-    "title": "Mortgage rates today, Dec. 23, 2026: Rates remain stubborn",
-    "source": "Fortune",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9FLTk1aUxmTHYwQVdQYmZRdHFLdDRjOTNuSm1IX0JJaHhXQi1kQUZBQ2NtNVEzOXFBZWxNRHdoRTk1cnRZb0NfS3M0NHhNSGJsSEo3XzMwN0RPSWRtcUV4ZXJCVGtPdmVZVUtfc1NWZw?oc=5",
-    "at": "2026-12-23T08:01:00.000Z"
+    "title": "Persistence, patience, and creativity: How 4 first-time buyers defied a brutal 2026 housing market",
+    "source": "Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRF9OSTVtOHhNMlBFcERZeG50RWNzamxMWldzRndIMGx0R2dYdl9BbTFqa0lTYzdqUnczaEREaFJfNHFTbHZiZktnNVBLNE1pT3pBN21SeF94MTN0d1E5SjZFU1pmNVJmZTlrOEtDR29adTlYWUl6MEpzb2JTc0ZGaUV2bjczS1V3RXhtV2lqUVFSMFZmMVAtWGVsMzdvX0o2ekFfWDlpMWNjRUp1SXN3VnZ3amJUZFYyc0VjOFlrOGRqSU9mbTA1eWxudDFlcE4xc2hGMFo1UTFFYnZwN2tvYnhTZ2RqTDA?oc=5",
+    "at": "2026-12-23T18:29:43.000Z"
+   },
+   {
+    "title": "U.S. new home sales drop to more than four-year low in November",
+    "source": "CNBC",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTVR4OWtFRjYyQnVYWk9ZaUdEZWdaQVctWTlORjZJNW8yRFRDMFg2ZDBHWVg2elkzZk1seG9vLVQ0NGxOb0tyNjRlMFQzZEFiOG5ZdXJFaFpncU1Ra1BlNm5KQnd3Sy1TVDR4SEt4TmN0dm01M19wT2NkMXpEQ3hQeGlocnplaGxQbUFhTGNNS0s1UTdSeTVaZlFnNGJvZnfSAaQBQVVfeXFMTWM5QXZ2dVpwQkd5SUpiMHhnbzVPR0N0OEIteGVTXzdMbGtsZko0TTBDNVJSVU9wRjNSRHB3VGQ0Z1ZGWHlIOVhJR3dXUnlZQkxfeFEwVVpzWDVUYUZoam80RWVKVzNwUmtJckNyekxqdkhaRHR4VF9BbTlGQkt1QzNISm05bjh5ck9HNnI5dkE4VURUMzBrd3JiWkU3SU1nRENFZ2w?oc=5",
+    "at": "2026-12-23T16:15:06.000Z"
+   },
+   {
+    "title": "Home buyers may be stuck with 7% mortgage rates next year. Blame the AI borrowing spree.",
+    "source": "MarketWatch",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWkdobkgtN0gxZDFiYjl1QUZRVkNyOTltenUzaXNKMTEwaHZZLUx3S3Y2N0dndDZvdFpPWGhNRU1tMENjdjhUNkU3dzVmb0loNVpXS2cxb2VsMlBQcUJlOEJNeVpla1I4RFY3YnppcXJBWnFVbDVSWTFHRWJaSHV5THE5OGN4eEJRaEc1czd2SGxxRlF1UlZBRENyYzVWZzFzVGZ6eWNmSExYYWhtQ0ZHZkg1OE91ZTZDRWlITzlFMjhzSUNYX2t3?oc=5",
+    "at": "2026-12-23T16:00:00.000Z"
+   },
+   {
+    "title": "Mortgage Rates Today, Wednesday, December 23: A Little Higher",
+    "source": "NerdWallet",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdG1FQ3VUekxUQzFIcEE2eVBXZmpKNEdKZlBZNG1rZkxnTEVpUkFUN01Nb1VDQWcya1hYT0h1MERTQ2RpVkp0NTRyR3lSc25NaXlXUkVYVkcyRy1UWE1KRHJ6NHdSUkVWMnpPZnJvN0RGTUxWQXc1YnFTVjgtNFFhY012R2VRMUpjZjl3c1dudE1idk0?oc=5",
+    "at": "2026-12-23T15:33:18.000Z"
+   },
+   {
+    "title": "Mortgage Rates Today, December 23, 2026: 30-Year Rates Drop to 7.28%",
+    "source": "WSJ",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSHZVTGJkOG85a2xBSlJyd3JpQTFRR2pLbkh3akFmXy1sZmFvajhGSGpFVEpFa1FwNlFzTm5lUmR3MUdjUndFdk13M0tQcTF4SGFrMU9BWWxJX3dJYTF0cS1SYjU1ODlvSW5sV0JfdHJVc0tjYVN2Mmo4ODNhYWxCMkViM0RfelhzMUcxa0lB?oc=5",
+    "at": "2026-12-23T14:11:27.000Z"
    }
   ],
   "inflation": [
    {
+    "title": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks",
+    "source": "MarketWatch",
+    "link": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories",
+    "at": "2026-12-23T22:13:00.000Z",
+    "image": "https://images.mktw.net/im-06786767",
+    "desc": "A five-year farm bill signed into law by President Donald Trump looks likely to help grocery chains and other food retailers, as it delays a plan to push more of the Supplemental Nutrition Assistance Program’s costs onto"
+   },
+   {
+    "title": "Price Increases Kept Pressure on U.S. Consumers in November",
+    "source": "The New York Times",
+    "link": "https://www.nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html",
+    "at": "2026-12-23T20:34:12.000Z",
+    "image": "https://static01.nyt.com/images/2026/12/10/multimedia/23biz-inflation/10biz-inflation-rate-tqjg-mediumSquareAt3X.jpg",
+    "desc": "The Personal Consumption Expenditures index, the Federal Reserve’s preferred inflation gauge, showed a 3.8 percent increase in consumer prices from a year earlier."
+   },
+   {
+    "title": "Used Cybertruck prices jump as Tesla prepares to end production",
+    "source": "CBS News",
+    "link": "https://www.cbsnews.com/news/used-cybertruck-prices-jump-tesla-production-end/",
+    "at": "2026-12-23T19:14:27.000Z",
+    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/23/ad580bf5-75dc-44b4-9f89-678ea5bd2ebd/thumbnail/1200x630/7a6e451fd97479e4e53963c7a0d57413/gettyimages-2272405834.jpg",
+    "desc": "Buyers are anteing up for Cybertrucks now that Tesla is pulling the plug on the electric pickup in 2027."
+   },
+   {
     "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
     "source": "CNBC",
     "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
-    "at": "2026-12-23T13:50:24.000Z",
+    "at": "2026-12-23T15:16:06.000Z",
     "image": "https://image.cnbcfm.com/api/v1/image/108571366-1797373343281-gettyimages-2309437349-US_RETAIL_SALES.jpeg?v=1797373421&w=1920&h=1080",
     "desc": "Economists polled by Dow Jones expected November PCE inflation to be flat month over month but rise 3.7% year over year."
    },
    {
-    "title": "Cheaper gas took the edge off inflation in November, but price pressures still bedevil the economy",
-    "source": "MarketWatch",
-    "link": "https://www.marketwatch.com/story/cheaper-gas-took-the-edge-off-inflation-in-november-but-price-pressures-still-bedevil-the-economy-96e96df3?mod=mw_rss_topstories",
-    "at": "2026-12-23T13:36:00.000Z",
-    "image": "https://images.mktw.net/im-85814560",
-    "desc": "The price tracker used by the Federal Reserve to influence interest rates showed sticky inflation in November aside from the cost of oil, putting the U.S. on track to end up with the highest inflation rate in four years."
+    "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
+    "at": "2026-12-23T14:22:17.000Z",
+    "image": "https://i.guim.co.uk/img/media/fed1b8509ba0fb5ccdaf8d5a2391fe3ddaf2fb10/164_70_1288_1030/master/1288.jpg?width=700&quality=85&auto=format&fit=max&s=872602ae3d39f5567b6f21af7c80e4fe",
+    "desc": "Brent crude slips about 3% to $91.01 a barrel, bringing five-day run of rising prices to end The price of oil has fallen after Donald Trump said there were no “immediate” plans for US military action against Iran, and th"
    },
    {
     "title": "EU and UK agree to suspend tariffs on each other’s EV exports",
@@ -5481,36 +5501,6 @@
     "at": "2026-12-21T15:07:24.000Z",
     "image": "https://i.guim.co.uk/img/media/718602ea9c3c76fe8e4e943a9d293df813662d7c/657_0_4593_3674/master/4593.jpg?width=700&quality=85&auto=format&fit=max&s=c99ac823e3282d409734f62a27062c4d",
     "desc": "European car industry hails two-year delay of levies required under Brexit deal as it battles Chinese rivals The EU and the UK have agreed to suspend tariffs on each other’s electric vehicle exports in a change to Brexit"
-   },
-   {
-    "title": "Monthly US inflation slows as expected in November",
-    "source": "Reuters",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHZ4Nmp6YmlIN29faEJFVHN4S2FMMzhiN0Y3YUQyeDUxdU5mNmFndjkzYmFTY1dsUEt6S052WW1LazloY3lsNlp5RzBMZmFQWmRzWG94ZGJiVXN1VkpRMzJrUTdvS1JiYzV6U01JS2dFXzhxTmFFUHBqOWd3RXoySWExZzdybW1kckxzMFpRdGZVdE0?oc=5",
-    "at": "2026-12-23T13:43:27.000Z"
-   },
-   {
-    "title": "PCE inflation: Hotter-than-expected report makes January rate hike likely",
-    "source": "Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMkdycksya1hta0wxOGxXeHdzVHU1eEFaWXg2Ymd2bzd1UWlNek1rbXhicUZwRkNyNEYtYld2UWptRlNZOURxaTJ2clR3eDRKWFJDc1lRNUxEWlFMajVwdVNGczB5aFhrTEIyaVBJanJJcGpnd2pGNDExbndaN01LY0dMTm9ta0tFLW9rN2F3Y2VYYlREX3FRU3lUUS13c0t6SWhvTk80UlhHcEpwQmJDMklHREU5WmVpU2dtNHBwQ0JJX2RFNVh1RlI3ZjBTajJRcEE?oc=5",
-    "at": "2026-12-23T13:42:18.000Z"
-   },
-   {
-    "title": "Fed's favored inflation gauge remained elevated in November",
-    "source": "Fox Business",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBFNF93bUNleVRYYTJIeE1uS21nXzJXUUxBNXVjUldlNWtwa2VMSUd3TzJsUU4yb2VLbHB5Smw4ZHM2a3FlNUJ1a2VsT0dKMmV1MW5fX0FmMTd2dHBuQm9CUk1BalI4Ymt2M2N1dVFSZVQzVzBvV2NZQ2dB0gF_QVVfeXFMT2dHUlB1VmxGZm5rcUlCdzVvNjI4Q1NqS25WNVJXdk9UQzZSYURIQXhvY2hIaFNLVkdNVHFVajhrdHFDVFNsWkV1ZFRBNHR1VjRPZWF2VHcwSnNIMGVxRHFrcWFmM0VCR1FDTWJUc0V1YzcyN3VxMGpJazVkS1R4Zw?oc=5",
-    "at": "2026-12-23T13:41:00.000Z"
-   },
-   {
-    "title": "Fed's preferred inflation gauge was 3.8% in November, higher than expected, adding to pressure on Fed",
-    "source": "CNBC",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBvcnJZY29OZ3RxWlVxR0xuc0hLRDNTSHdoalQ1MDBncVpMX01xcHJ2ZzNkZXdXcmJRTDMzanN3b1R3ZXhDY1hYRVlyMXh1NzdtUE13NVNuYldVLU14OWZEZ3RsVEVwc0JiSC1j0gFwQVVfeXFMUEk2bXd4ZC1ibFplZjlXWWZBUmVrbllCR1NFSHhOVlRRMXZjYUg2bWpQbEVxbUVVZGNCNXZVZjN1blZDVmI5a256U0Zaa3RpQmtDTGlnNXpjTjBGX1ZXSm1JbEpOU3Vsc2hxd3RSdVp4YQ?oc=5",
-    "at": "2026-12-23T13:33:39.000Z"
-   },
-   {
-    "title": "Brazil annual inflation tops 5% in mid-December as food prices climb",
-    "source": "Reuters",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdmlNdnB1UTcyT2hBb2NHXzdTSEo0UUl3SnVQQ0FKTmtWY2ZBNWJWZFdiNEIxSGtPX1JMeWN1Ym0xdjZxNlRyd0ZZMEM5WmdHN21yd25GZklUN3ljOThib2thYWRfMFJmX1hhX29FOFl0Skt2bWJ3TDNaQTVTYjhzbndOUDRmWThrNUlZbzhSYU8tUHI2aEZVc19FV1hCVDlFRm1NS2hBa3VRV3BFb2JqaUNB?oc=5",
-    "at": "2026-12-23T12:52:40.000Z"
    }
   ],
   "jobs": [
@@ -5531,16 +5521,16 @@
     "desc": "Economists once doubted that artificial intelligence was behind the difficult labor market for new graduates. But even skeptics are becoming convinced."
    },
    {
-    "title": "Mansfield's November Employment Data Released, Here's What The Numbers Reveal",
-    "source": "Patch",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRVdQVmQyTjE5bjRrbldwMWhXVjVSM0tLZlloN1pJeEZ2RWxuQkVwanZfeWlBUnBqTmhEMVJfbWYzNU9GaTV5Q2QxN3g3RkI3UnRvZzdVbTRONWpna2JiWGtGYzlTZV9kV2VQUEJiX2hBQjRLNGpyYmZhQVRpakd6R2E3MzBuUlhBbHVkM0FzNkRiSENCQ2pSbWwyMHdjaC1GX0JzZnNveEFiSF9nUTF30gHGAUFVX3lxTE9NUkdjNWZxem9zUzZZbW9JRVg0cldCRlZBeV9qcktvWDh5LUU5YlBjOEVYMVhsTWRnZXRsZHZfOEZQWVp6cXI3SUNWbmt5c0w2WXRUcHJRc1VCSVhVdndrMUE3RDdZamd3TTQybkNCc296N1dmR3FhbmpRejdnYTBQaXhmcE5RVmlBandIRlRjVmxjNkpwTHZnMFpEWDNZQk1EN29VcWJmRk85X2ZHcDVLQVU0VkZxYVNEbWFIV2VvTlpQLWZLZw?oc=5",
-    "at": "2026-12-23T13:43:41.000Z"
+    "title": "Entry-level workers are already feeling AI in the job market",
+    "source": "NBC News",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQk1iZ0lpUm1kTC1tYk1WMkJPU1MtUk1oSTJzbGJOU3Nvc2V0dk9Zajhkbm5EaGNMZE1PeWxJUzlYY2swYUt3ZGFfamo4ZDJMMWZWXzVFODdpV3VHaDdrQ1FFOEhBYkxtckVXWXJIdVUweGNvRHZoaS0xakZnYkNPV0Ezb3hyZw?oc=5",
+    "at": "2026-12-23T17:30:23.000Z"
    },
    {
-    "title": "Cybersecurity expert warns of AI threat to unemployment systems after Kansas cyberattack",
-    "source": "Fox News",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9zXzFXUS1INlVuUVFMbE9oQ0FJM05jQUtmRjQ4b2RzaWFLamxmOS12Q1pqUEtZdm11STl2X2cwZzFUbkFLdFAxaW5VNERyeUFqSm1hQnFR?oc=5",
-    "at": "2026-12-23T13:21:31.000Z"
+    "title": "U.S. Jobless Claims Were Unchanged Last Week",
+    "source": "WSJ",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUU1NQW9zNl8zRHVWYjY0bUdDbVRGWXFtWVgwUWVGZjBVRE1VcnJlUXd2S052WEltWUNDQW5jc1NNTEFvN2JvdUlHMy1kMFU5RVhTb3hQQmFEMnE5QlcwYVFudTV1VnpCZWJ1aXFna1VxS0ZyWllhVjdlUkN2NHVoSnR0NVNNQU5HZ1R0eENB?oc=5",
+    "at": "2026-12-23T14:06:00.000Z"
    },
    {
     "title": "New career plans? How the job market looks for 2027",
@@ -5549,22 +5539,22 @@
     "at": "2026-12-23T13:09:00.000Z"
    },
    {
-    "title": "N.J. employers planned nearly 16,500 layoffs in 2026. See the biggest cuts.",
-    "source": "NJ.com",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOUI0S2ZnLXpNRk5sTUFRVVo4T0l0dW9WQW82TGRQM3NfeG8zNDB1QWRXQm0xTkk2UWdQcHlNODV4b21OQ0J3ZTF6bDlHOFR6QWZZalg3SHBMeGlkZ3ZBbEhKX0d6dk1PclJGa0NCbk1tbHVLTi15SllFVXRzNVp0X1o5M1REQ1lhQkxGdXpYMnJOQVV2VFhkS3UzT1lydFJuamk5cXZEZDNqTTFycnJrVw?oc=5",
-    "at": "2026-12-23T13:00:00.000Z"
+    "title": "New Layoff Data Show Job Cuts Down 41% So Far This Year",
+    "source": "WSJ",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9tRUQ3eGRWZVptRTlGZFB0TlFkS2dtWEZ3Tm4zeDBYeHFOQ1dyUm5nQ2J2TmtNWERob2s5TmlMQVg1aXNFaC1tSk5abVNKOHpsYXQ0bTNRT01ob3Vsb0lqUVNldDJEZWVrMzctdDlhSQ?oc=5",
+    "at": "2026-12-23T12:42:16.000Z"
    },
    {
-    "title": "Obesity pills, layoffs, hair loss and FDA top BioSpace’s stories of 2026",
-    "source": "BioSpace",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ0tNTVJyc0ZqemZYQ01wNjlJRzQ2NS1uTktjZUMwTmhRQ1JsTjZ5LUx3WjAzZ0RHQ09tck4tTUFjc0M3VEhaSGxnVi1GS0J2R2xWVms1Vi1VVm1WMk9ySE1SLXZYRTFHV25RajVEamc5UTNhZGt3WVVkQ000VmtYZzhtV0RoZWJ0bFlkbEZyQXExV1RCanM3ZThNMHE3LUdiWGM5SkZR?oc=5",
-    "at": "2026-12-23T12:50:00.000Z"
+    "title": "How AI's jobs toll is unfolding",
+    "source": "Axios",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tV0ZhOGxvaTk4cTVjd1hONUNkSklmY0hYR2xLd2JXU2tnNUl4X0J1SlBpM01fMjhqcVFFeUV5bmxRRWhsRzRUZ0JFNmNORmoxRklaQkZXcDR1Y0pwTFY0WVZzbzVqNGdLYXlOVjk2TkJfRURfdkE?oc=5",
+    "at": "2026-12-22T16:59:34.000Z"
    },
    {
-    "title": "These Bexar County businesses were affected by layoffs in 2026",
-    "source": "KSAT",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdUQ1cmNrdGZsTEZlR2dYMkhsRjNscGw4R3JNV2ZDdXpXNEk1cTVyMGRtbXlaNTZFNVhWa2ZVaTA2X1lNM005bDFWWTZ6M3g3dXUtdG9pVzhTUWU0THR6OThES19feUwtbU9MT3hFdF9oTVBkNnB5NWYwRUNTTGFla1JtckphMGVseFdyekRUSkV1TUFiMlFBdmwtdTlraEFJV25SMldHRkNYZw?oc=5",
-    "at": "2026-12-23T12:38:00.000Z"
+    "title": "Brutal job market hits Black women hardest as long-term unemployment soars",
+    "source": "PBS",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbFJMVHdxUUhWQVNqRkFkUlVDY0dYOTc5dlNOaDVOMVdJUUhyZVNoWk83MEtLQVRRTF9Jcm1fclNNNm9IbC1Yc3ZkTEJGVGFoMHY0dl94aUZNZTBndzY2WUdRZ2RHbjNHTl9jNmlmTXNBNGpEWFAxSkEtY1ItbkhxckloLW1hMjhLSl9ZMlhkNms0TWRlUHU3MmRVRXVzN01nSjg0V1dSUWlHdUstS1o1NQ?oc=5",
+    "at": "2026-12-21T23:58:07.000Z"
    }
   ],
   "debt": [
@@ -5577,46 +5567,46 @@
     "desc": "With households saving rather than spending and businesses reluctant to borrow, investors are increasingly channeling excess liquidity into government bonds."
    },
    {
-    "title": "Silver Falls As Rising US Treasury Yields And Inflation Concerns Weigh On Prices By Kedia Advisory",
-    "source": "Investing.com India",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNS1VYOXVneFoxc3ZJUExsYnNTZlBUZEsxck5IMlNDVElHbFNPZmpwQ3owSXJnenk2TmYtYm55SWZRU21acm1JbTFkYnUxZ3lscVlGWmtraWxJNjlRcW9zc3VrZ3pfOTM4NDIycEZSckpzYXNMTllSRmdqTGRJUFlIOFNLNXN5cXFlN0lJdkt3SzZWQXZsUXF4Z2xGa0V3UzVHeFFHSkF6WjdIV2tkYUlQY0JCZnRjV1IyY2ppd1lCNTEyN1g2UG5TaUpOX1JKUGVE?oc=5",
-    "at": "2026-12-23T11:18:18.000Z"
+    "title": "Inflation outlook 2027: What treasury yields and financial conditions are signaling",
+    "source": "Silicon Valley Bank",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPY3A2RXlBQlZJUG9xajB0SXNqYzZ3Y2JOTmJwbnM0VGZPeWNoeGNqcElpa1Bia2xhY2ZkTi0wdktNdFRlWmxvRGt5VUZ3dHlSZ0R3dGRCNGVmM0RTTVlRdUN1R1laTWROUFFmRjNCYWJFVC10UTBJTV9DMWhVRWNPekprdkpaSTNjRkU2NzZRcE8zMHFYaXUzZ2N0bnNvU0Y5Mm9zUFVuQ1RlTkx4?oc=5",
+    "at": "2026-12-23T19:44:43.000Z"
    },
    {
-    "title": "Treasury yields hold steady as traders await November PCE inflation data",
-    "source": "PrimeXBT",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQN1JlZ0QwVDlEeFRDbzVBRUJ4eDF5azg0VmlIVWVabi11SXpVVWVSSjZEUzRYTDlFVUowVERBdXVPWTVWTlFDcFZCdGZlTDdxcEU5UV91cjFVSkdjcWV0b2JYLXQ5WVVGMXBtWkd3UEQ3TmhMZDd4bjFMb1RuUFZKbU5jbFQzcm9UOXlIUWt2SVMxUjYyR2NxZ00tYzVyUHFf?oc=5",
-    "at": "2026-12-23T11:02:45.000Z"
+    "title": "TREASURIES-US Treasury yields advance as inflation data keeps hike bets intact",
+    "source": "www.marketscreener.com",
+    "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNcm5SM0xneHlCSWN0ZFRjYy1UYjdkdFFVbi1BR0kzWEFTc1lHbGNuUVBBU2tZbmxzLUJyQXNmLUZ1bzhaZzZXNENzRk92SEJpMmhZUjFnY080aTJ5cEhzVkV4U1hReHlHeGFKLWNWR25jSDVRcTlDV0Y0LXJWQnBKeWhvX2pqQjBtQ3VqR2ZHRXBiMm1ub0E3aWY4M092VTVYeDhXU0p0ckg0YXZRQ29sQTU5Mm9iS09MYlJSTEVmT3NQYWRTcVJpUG5DTDZ3VFFJd0lJUWFOM01TNk8yc05PWUtIYzF3SzNYVlptWTdDSzhONjA2QUVaa0FvOWZMWjhQckdFaWJUZGhYbFJXOEpHVlNGOVRib1pRUFlGQzNuOEU4RkdXdV9Ra2JVTS11MkhyUU12cExsWFlpWWxBZjdmeA?oc=5",
+    "at": "2026-12-23T19:36:13.000Z"
    },
    {
-    "title": "The Debt Ceiling Could Put Real Estate Tax Breaks on the Table in 2027",
-    "source": "Globest",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTTlkclN0bmE5MGJCM2pacjRUYVpuZjV0bElTRlNmMlduR0duQ1FUQlA1NnBGa212RWxmVlhZRFZwVVUzaE1rb3RoaGdaM0Y5X3ZRUDUxcHl3cVdqQkkyRmVKOXBXQnhLdDZDaEFISlB2eXdIdHFYX2VVR2xIeHJkUjY4YmlJUkdLaldXSGZMVWFjcHNmdG9fc2U4RWFnMXVQaEI4Uw?oc=5",
-    "at": "2026-12-23T10:42:17.000Z"
+    "title": "US Treasury yields advance as inflation data keeps hike bets intact",
+    "source": "TradingView",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOY2x3TVBqQ3l1M1FVck0ybkMxWU9ONXNPcFpKUlBlLXJpQlJLaHV5RHlvUHc0Tmdia3ptS2FDMDJ4aWdaenZ3MDM5Y0hYa1BXeEp5RGViM0ZWaDRYOUZ6R21VLUU4SThBQzl1T3BGck9uWW1PMTNPMEw1eV81UWxmMm1VZWdHcnZzOEdJUGNpQ04yR0ttM1NKNkVLSmxxWDBkSDZIUU9nZThrYmFzODhqZXJ6ZkRCNmlLX2xFYlZTa3A3STJQR1dyQk8zVGxtclNiZXVJ?oc=5",
+    "at": "2026-12-23T19:35:04.000Z"
    },
    {
-    "title": "Treasury yields were little changed ahead of No...",
-    "source": "Pluang",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaklUTkhZQnA4T283NGNyR3pidlFMZWRqdENjOWVrMlZDWG5HSFlSelQ3V0hoTW53MkoyaXdKOW14Z3MxSEo5VnZlTTFPVkN5ZmNIM0VqRlBjUktYX0t5a3pEVXllTDdYVHBiMlZzUURJaEFxSV9XT3RveFdVcFlvUXRGVmFwSEk?oc=5",
-    "at": "2026-12-23T10:40:07.000Z"
+    "title": "U.S. Sen.-elect Adam Hamilton says AI, immigration, health care and national debt are priorities for Senate term",
+    "source": "Johnson County Post",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUjdfT2M0RHJQSi1wWW1Wb1hfZjR5dnA5LUVTTVJlYWJnZWRtajNhdnRraV9fd1BvS2xzcy1rUHlNLXlTVE1CTkkwN29SN29sU2I3cVdwWWxCMnRLWW4yNmRNeGk1b1YtRjdpeEtZN05rNWJiRzNXdVpFM2ZGck1WaVNIWVhlUWRnejVpSU5iaFI3ZVV1bE1jMDhkWFpNcVU0?oc=5",
+    "at": "2026-12-23T17:45:25.000Z"
    },
    {
-    "title": "U.S. Treasury yields hold steady ahead of November inflation data",
-    "source": "Traders Union",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMzRCQ3BnekVZUkhnaXRPQWIwdktWWE5RQkFPeWd5SW5GaXVIU2toZVpMRzVIUWtJMENGWGtkaVJjMWNVc1RNU2dZU1lHMnN5bEoteFZscmV6cWFWRnVTVDl6TDFiMEFxY3RPUmpyVkZNNE45endVNkdRUGlLNTFHaW1ZSEQ2Y1JRZ3ZLUGpqZDdqWW50REpwbDNpbUFmQTZwZ3c?oc=5",
-    "at": "2026-12-23T10:33:45.000Z"
+    "title": "Treasury Yields Climb Above 5% As Core Inflation Hits Three-Year Peak",
+    "source": "London Insider",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbW5UUVpuZnJxd01VR2tZWlhOcWU4T21FbmUzVGZ4MmpaZHYtX2R2VzZUc0pEMUo0UmVKMU1rWlpRTFJnZkx2OFNVRGM5R01UaF9LVzd6SVF0UVFTNkVuWHljcjZmUUZhUzhQTFA0SHJPUW43R3lIbWVGSjV0TTdZLUtoUWR6eUE5d1E5bjlmbHBRYVBUNE1LcG4yOTI2dw?oc=5",
+    "at": "2026-12-23T17:08:37.000Z"
    },
    {
-    "title": "Treasury Yields Hold Steady Ahead of November Inflation Data",
-    "source": "TOKENPOST",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Ic1B0T1FQVXJyV2J2WXhkOTFaN3FQaFlUbHNYemxac0czX0M1ZllyMHJETnhYazNyUTJrMTNrUzNTb2xsMnFpRW1jV2VrZXNYTkFUTDVDcGladw?oc=5",
-    "at": "2026-12-23T10:19:35.000Z"
+    "title": "Why 2027 Is the Year to Buy Bonds Again: 5% Treasury Yields and Portfolio Protection",
+    "source": "Barron's",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSUx5dk8yRC1vSmV5NFBQbW9VbUNiNENhODdIdHBhT09KWDRxcXdJRWM5dXpFQkIxdFlMdEZhYlJ1eG5ZWUVrcGFrcUtOUk1TeHJCTlhhS0J3bDlWb01OVnRySjFQSUp2WUFvZlQ2TUhyaTZ2SFhlLUpjS3ItN3BnUWg2Tmc2Zm9JNjZiTw?oc=5",
+    "at": "2026-12-23T16:48:00.000Z"
    },
    {
-    "title": "10-year Treasury yield rises above 5.02% as inflation remains elevated",
-    "source": "CNBC",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBTZmRkWnkydXhJSGlzVzMydEpueU9KZ0E5NUtVcnNvb3FpLTdkbG1yRU8xVE5QNXRKSzhoZThCY2hicUFvNGZnaTBERmV6LUx1Ty1MUmhZVkJPYWRTOGRtRUJCMGF3N19hSnZleGU4UdIBdEFVX3lxTE5KZ2xXSVhfaXhNV05UOWtUSE5lVGJUVzhiZVFkLVBqYXMxeDZwNmlScjZaZ2dFNVNmUDh4Z0tlYU1fM0EzTFFuY3dGX1ZFTW5LR3hDWGdlSlN6bFdDWXJUWEhaZy1TU1k4TmlZNGJrRHNYRFdz?oc=5",
-    "at": "2026-12-23T10:06:04.000Z"
+    "title": "Five-Year US Treasury Yields Climb 20 Basis Points in a Week",
+    "source": "Investorideas.com",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORTlqMkpxVnRxd0dKdmZ4eThYVjFhYXdQdUx4bWt6ZXlIYjZLSHZ1Yk91UHdIWmJlSVhVdmJQbFNqblUtcUl2QnBjLWtKZUNqQjhkRjlVNVNZbUNEYU9HdldFSHM1dHVuZ00yRXEtcHQyYXBXZ0VfbjluNi0zd2M5WUtwb1BwejdoN0M1QnVzc2p3aVRvTUNwVGhROGsxTWF1SG5fZ2hHRHg?oc=5",
+    "at": "2026-12-23T16:15:00.000Z"
    }
   ]
  }
