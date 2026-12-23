@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:09:19.714Z",
+ "updated": "2026-12-23T06:03:10.835Z",
  "ticker": [
   {
    "name": "Mortgage, 30-yr",
@@ -5307,20 +5307,28 @@
  "news": {
   "top": [
    {
-    "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-    "source": "MarketWatch",
-    "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-    "at": "2026-12-22T21:45:00.000Z",
-    "image": "https://images.mktw.net/im-87755380",
-    "desc": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”"
+    "title": "Japan’s megabanks are betting billions on India’s credit boom",
+    "source": "CNBC",
+    "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+    "at": "2026-12-23T05:07:39.000Z",
+    "image": "https://image.cnbcfm.com/api/v1/image/108575376-1797854008958-gettyimages-536044240-mumbai1431.jpeg?v=1797854019&w=1920&h=1080",
+    "desc": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market."
    },
    {
     "title": "Chip Export Bills Could Reorder Trade and Risk Retaliation",
     "source": "The New York Times",
     "link": "https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html",
-    "at": "2026-12-22T21:03:08.000Z",
+    "at": "2026-12-23T01:11:17.000Z",
     "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-trump-chips-01-plzw/22dc-trump-chips-01-plzw-mediumSquareAt3X.jpg",
     "desc": "Congressional approval of A.I. chip controls sent global semiconductor stocks sliding and drew criticism from China and some allies."
+   },
+   {
+    "title": "Is it fair to ask a family member for a loan right before Christmas?",
+    "source": "MarketWatch",
+    "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+    "at": "2026-12-23T01:00:00.000Z",
+    "image": "https://images.mktw.net/im-83833120",
+    "desc": "“I participate in a 12-step program and enabling is something we don’t do.”"
    },
    {
     "title": "Democrats question legality of Social Security email to retirees",
@@ -5331,14 +5339,6 @@
     "desc": "Democratic lawmakers said the email to Social Security recipients may violate a federal law that prevents partisan activity by federal employees."
    },
    {
-    "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
-    "source": "CNBC",
-    "link": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
-    "at": "2026-12-22T02:48:32.000Z",
-    "image": "https://image.cnbcfm.com/api/v1/image/108072563-1733499230878-gettyimages-2188546807-14.jpeg?v=1735836712&w=1920&h=1080",
-    "desc": "With households saving rather than spending and businesses reluctant to borrow, investors are increasingly channeling excess liquidity into government bonds."
-   },
-   {
     "title": "EU and UK agree to suspend tariffs on each other’s EV exports",
     "source": "The Guardian",
     "link": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
@@ -5347,12 +5347,12 @@
     "desc": "European car industry hails two-year delay of levies required under Brexit deal as it battles Chinese rivals The EU and the UK have agreed to suspend tariffs on each other’s electric vehicle exports in a change to Brexit"
    },
    {
-    "title": "Is it fair to ask a family member for a loan right before Christmas?",
-    "source": "MarketWatch",
-    "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-    "at": "2026-12-22T21:30:00.000Z",
-    "image": "https://images.mktw.net/im-83833120",
-    "desc": "“I participate in a 12-step program and enabling is something we don’t do.”"
+    "title": "Why wealthy Asian buyers are spending millions on homes in the Swiss Alps",
+    "source": "CNBC",
+    "link": "https://www.cnbc.com/2026/12/23/swiss-alps-property-asian-buyers.html",
+    "at": "2026-12-22T23:45:21.000Z",
+    "image": "https://image.cnbcfm.com/api/v1/image/108571545-1797397509362-gettyimages-2207175516-img_0713.jpeg?v=1797914056&w=1920&h=1080",
+    "desc": "Switzerland’s stability, low borrowing costs and the appeal of the Swiss franc are drawing wealthy Asian buyers to Andermatt."
    },
    {
     "title": "A.I. Is Slowing the Hiring of Young Workers",
@@ -5363,6 +5363,14 @@
     "desc": "Economists once doubted that artificial intelligence was behind the difficult labor market for new graduates. But even skeptics are becoming convinced."
    },
    {
+    "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+    "source": "MarketWatch",
+    "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+    "at": "2026-12-23T00:30:00.000Z",
+    "image": "https://images.mktw.net/im-38260927",
+    "desc": "“I cannot get my head around spending.”"
+   },
+   {
     "title": "Social Security may become insolvent sooner, researchers warn",
     "source": "CBS News",
     "link": "https://www.cbsnews.com/news/social-security-insolvency-2032-penn-wharton-forecast/",
@@ -5371,39 +5379,47 @@
     "desc": "The Penn Wharton Budget Model says retirees could face an automatic benefit cut as soon as June 2032, with the typical check slashed by $521 a month."
    },
    {
-    "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-    "source": "MarketWatch",
-    "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-    "at": "2026-12-22T21:00:00.000Z",
-    "image": "https://images.mktw.net/im-88436405",
-    "desc": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses."
+    "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+    "source": "CNBC",
+    "link": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+    "at": "2026-12-22T02:48:32.000Z",
+    "image": "https://image.cnbcfm.com/api/v1/image/108072563-1733499230878-gettyimages-2188546807-14.jpeg?v=1735836712&w=1920&h=1080",
+    "desc": "With households saving rather than spending and businesses reluctant to borrow, investors are increasingly channeling excess liquidity into government bonds."
    },
    {
     "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
     "source": "MarketWatch",
     "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
-    "at": "2026-12-22T21:00:00.000Z",
+    "at": "2026-12-23T00:16:00.000Z",
     "image": "https://images.mktw.net/im-00924947",
     "desc": "“We’re both married, and over the decades we’ve raised children.”"
-   },
-   {
-    "title": "SpaceX achieves its ‘holy grail’ — and Wall Street should pay attention",
-    "source": "MarketWatch",
-    "link": "https://www.marketwatch.com/story/spacex-achieves-its-holy-grail-and-wall-street-should-pay-attention-cdfa384f?mod=mw_rss_topstories",
-    "at": "2026-12-22T21:00:00.000Z",
-    "image": "https://images.mktw.net/im-30373098",
-    "desc": "While SpaceX’s valuation is mostly driven by AI pursuits now, an analyst says the company’s latest rocketry accomplishment is important, as it paves the way for more frequent launches."
    },
    {
     "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
     "source": "MarketWatch",
     "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-    "at": "2026-12-22T20:45:00.000Z",
+    "at": "2026-12-23T00:01:00.000Z",
     "image": "https://images.mktw.net/im-85577589",
     "desc": "“Her employer does not offer any retirement plan.”"
    }
   ],
   "housing": [
+   {
+    "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
+    "source": "MarketWatch",
+    "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+    "at": "2026-12-23T00:16:00.000Z",
+    "image": "https://images.mktw.net/im-00924947",
+    "desc": "“We’re both married, and over the decades we’ve raised children.”"
+   },
+   {
+    "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+    "source": "MarketWatch",
+    "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+    "at": "2026-12-23T00:01:00.000Z",
+    "image": "https://images.mktw.net/im-85577589",
+    "desc": "“Her employer does not offer any retirement plan.”"
+   },
    {
     "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
     "source": "MarketWatch",
@@ -5413,50 +5429,34 @@
     "desc": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”"
    },
    {
-    "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
-    "source": "MarketWatch",
-    "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
-    "at": "2026-12-22T21:00:00.000Z",
-    "image": "https://images.mktw.net/im-00924947",
-    "desc": "“We’re both married, and over the decades we’ve raised children.”"
-   },
-   {
-    "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
-    "source": "MarketWatch",
-    "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-    "at": "2026-12-22T20:45:00.000Z",
-    "image": "https://images.mktw.net/im-85577589",
-    "desc": "“Her employer does not offer any retirement plan.”"
-   },
-   {
-    "title": "America’s housing market faces grim 2027 outlook",
-    "source": "Fox Business",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vaWswNDBDRkRVc1hhaWt4M3FfTDRwMDJLQ3Z3a0RnOWdlcFFPSzQ4bXJoZmRjQVV2WFRfQTNkUGhfTGlTeGJ5V1RXdVRUbUZxcG1CUmFTbzNsMm8?oc=5",
-    "at": "2026-12-22T22:36:13.000Z"
-   },
-   {
-    "title": "KB Home Sales Fall as Housing Market Worsens",
-    "source": "WSJ",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSHpNMlR1dldaYWtLRk40eFdYa096RVJGeWNUc0RJa2NfaGhJTzJiN2gzT3hneTVveU1jbzBLTkI4eUtRNml3UnZWdm40cVNMeHVySzVsUVJybHB0R3R5N3FHLTB6RF9ic3pOTFpVMFZZbUZoUUN6QWJ1a3ZqeVA5eE93Tkl3M0xWWXJNVTRBZG1BbURVcWc?oc=5",
-    "at": "2026-12-22T21:40:00.000Z"
+    "title": "KBH Stock Tumbles Overnight: KB Home Q4 Deliveries Decline On ‘Challenging’ Housing Market— CEO Calls For A ‘Leaner Company’",
+    "source": "Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZjd2RWJRVjllMW00bjI5UmhWUjFHQzltaE1mQXZBdHFLNFY2VnpyVGc1VEtYdkRvLW5VbUdYV2xHSTM4SnF4OUw0QUVqYWZaQ3BtWTlwaFlnT1h4Y1ZJRXUydVdNbm9ONXhLUmZ1MXRxcmxmc0JTS29yeHg3MW9BLTExX2d6YTEwZ3NqV1hRZU9jYnZPOGlB?oc=5",
+    "at": "2026-12-23T03:58:00.000Z"
    },
    {
     "title": "Today’s Refinance Mortgage Rates | Rates Chart",
     "source": "NerdWallet",
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWlF1X1h3N25UOUQ2SXphbHpiZXlHb1l4eWdZOFhvT1FkTkNFNXVtc1pOVWhPRGNoYlJzcU1yZVp6NU83VUtoY3kzODItcDFIRWIta241QVFiNUc3dkdwOV9ydDlHWHhBWnBkeTlMQzlJM3YzY3c?oc=5",
-    "at": "2026-12-22T21:06:46.000Z"
+    "at": "2026-12-23T02:59:31.000Z"
+   },
+   {
+    "title": "America’s housing market faces grim 2027 outlook",
+    "source": "Fox Business",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vaWswNDBDRkRVc1hhaWt4M3FfTDRwMDJLQ3Z3a0RnOWdlcFFPSzQ4bXJoZmRjQVV2WFRfQTNkUGhfTGlTeGJ5V1RXdVRUbUZxcG1CUmFTbzNsMm8?oc=5",
+    "at": "2026-12-22T23:06:00.000Z"
+   },
+   {
+    "title": "KB Home Sales Fall as Housing Market Worsens",
+    "source": "WSJ",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSHpNMlR1dldaYWtLRk40eFdYa096RVJGeWNUc0RJa2NfaGhJTzJiN2gzT3hneTVveU1jbzBLTkI4eUtRNml3UnZWdm40cVNMeHVySzVsUVJybHB0R3R5N3FHLTB6RF9ic3pOTFpVMFZZbUZoUUN6QWJ1a3ZqeVA5eE93Tkl3M0xWWXJNVTRBZG1BbURVcWc?oc=5",
+    "at": "2026-12-22T22:00:00.000Z"
    },
    {
     "title": "Home prices are poised for steeper drops in some markets next year as buyer demand falls",
     "source": "Business Insider",
     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbHFrYTlLVXVUMTQxMmlaTVNvTkM4VHA5elNQR0k0UzdIMURjWnZlN2NyOFJnWTVwQkxGU0I4VERTY2Z3MkRoRS1YdEhUTXlYcFpxWUZkdHhYM1hLY2FrZnBHcENBLTIzR2FmUGRtZlJ0c1o3cU9pR1RjTU5LdlJYQUdiclJzd2pzOGUwRXllTjA?oc=5",
     "at": "2026-12-22T18:07:00.000Z"
-   },
-   {
-    "title": "Connecticut homebuyers face a costly squeeze: High prices and mortgage rates",
-    "source": "Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUWRSNTZZbFczN3l2SkU4SlllU1NOV1NGU2Jqc293c3dMRWg3LXZ6UzNPQW5rb2k2b2p1b2pDYTU5aDk4TWs4Y2xMQzRQdkRiTTVzVFdQb0M2S01QMzRMYzB6bUo3VjVERjUwNUNGWG43ZWl4QnFaWEJpenFMZ1dfUGN4clB4anZ6YmtoMndCS0RpN3FUemJjeC1PN293aHZMSjFhbmFjWQ?oc=5",
-    "at": "2026-12-22T17:13:34.000Z"
    }
   ],
   "inflation": [
@@ -5469,22 +5469,22 @@
     "desc": "European car industry hails two-year delay of levies required under Brexit deal as it battles Chinese rivals The EU and the UK have agreed to suspend tariffs on each other’s electric vehicle exports in a change to Brexit"
    },
    {
-    "title": "3 Large Cap Value Stocks For Higher Rates and Sticky Inflation",
-    "source": "Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQR1RFbjEzM2NPa1dEQ01Rckl2WGVvQWp2TElqOW9zbnFndDlqRWZ2SUt2djZCSUZkeFFrMG43ZVpsMXZFLTdGbDFnUHhNZFlPTGdhLWZfQklOR0ZlTG1DdDlXTHpaVmU3a3AtZU94NG1xcWljWGJGN2o2aTY0cC1EWDVxcEhhOGRacW5mSTZUcFBhd2c?oc=5",
-    "at": "2026-12-22T22:12:22.000Z"
+    "title": "Gold holds ground as markets await U.S. inflation data",
+    "source": "CNBC",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTjZOUnU3ZXc5dHNWTTJzMnZvcUJkVms2SXYxb3hPOWhDVG93dF9LT2FoQVBGdk1HeVVNaW1YU3dEUDJUZS1xeW1pT19mUzZnYmlnRndEZTRfRXZtWFhCVks0SkFKYlE1dktxbEdhZVpNb1lNcTUxSndZTDNuYzgwYUhB0gGHAUFVX3lxTE5ycTVWOGFZaHRxUXFoTlNjNjlnUkRuUzVuSW1hbXl2Y1JQQ3Q5YzZYT0R2aGZkWEJsZ09XMG9pU040UmJvVWJTZ1JSWlhodU9YM0xXNEJwRmR5M1hraGpNdDBwaWJiS19XMnhWOTVuU29rWGx6YXJmd3UxZUZncklET2lpSV9kOA?oc=5",
+    "at": "2026-12-23T04:46:00.000Z"
    },
    {
-    "title": "US consumer confidence slumps after post-election bump with anxiety over jobs, inflation persistent",
-    "source": "AP News",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSHJiMmFjYnUzalZXbHR4U1ZsN0tDVUVOYVZkOUJLNXAxTURvdGZ1NzJraVdKbjRQNGJ6ZF9MbDdLQmZXNXFUMDZSZldnZEMyOVBJRjY2V1M2MkhDN3czbHc3TU5fQUU5UV82MUhTRWE3U21qclFzazd6NXZ6VFVzTFE5aXFsVy12cjdnN3llZFpWNEZpbmtqd0trOWVTQW5KSmVJbQ?oc=5",
-    "at": "2026-12-22T21:51:00.000Z"
+    "title": "Gold muted as markets await US inflation data",
+    "source": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5",
+    "at": "2026-12-23T04:12:24.000Z"
    },
    {
-    "title": "Visa reports 5% holiday spending surge as toy inflation hits shoppers",
-    "source": "Fox Business",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wRTNfRF9zdHRxWWhpV3NuaGREXzFWdm83WjgzdlowMG43YzN2OVJCbVcteUpIcjBINEFnZVViMU5wOXZMT3dCanMwa1Q2UnRXT0c4OU5aWkVqa1U?oc=5",
-    "at": "2026-12-22T21:29:08.000Z"
+    "title": "LifeX 2060 Inflation-Protected Longevity Income ETF (LIAU) ETF Price and Holdings",
+    "source": "Business Insider",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOWZQNjZMNm1VUWNKYS1TOFM3ZlBwSVdnVUQzZWxiekl3TG5Qa09oV1pzMWFXa0hka3hILTg4TWFlNjRVODdFSmZ5WHZsOUJHMV9ydW90WEd6MzRUeks1ZW9nNVFSM2NGVlVBN2dmNHNRVjNSU082cXE1cklqak51NDZ1R2NsbUNjOXRtc2l4Z18zcmFUS19UNU9haFJ6UF80dC1pSDRnOERYMmtmcXc?oc=5",
+    "at": "2026-12-23T01:11:52.000Z"
    },
    {
     "title": "Inflation Is Expected to Cool, but Another Fed Rate Hike Looks Likely",
@@ -5499,16 +5499,16 @@
     "at": "2026-12-22T19:42:37.000Z"
    },
    {
-    "title": "Holiday spending is up at a surprising pace despite economic pressures",
-    "source": "PBS",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSktNczdzeTZiS2tUWm02eXBQWEJRMVdyQU1lcllyRTlBZnlQQlV1T1YyZzdSNThpVHVwc1pXXzFMaHBMWG1RLXpUWnh2Snk4UTE0QXV6NXpzTEpOSDJCLVhPNTRIRmVQODVacFNxOGNZazg2dlhDZ1VDTTJFREdnV3J2TW1ROGFFeU5YR1NoNDlzYjZQNm1wdk5GX1lRVnJLd3pQbEZUekZmcGs?oc=5",
-    "at": "2026-12-22T18:24:35.000Z"
+    "title": "Consumer confidence dipped in December after surging a month earlier",
+    "source": "The Hill",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWUZDek1wcFNneDZvX3RYRGpxa09USThqeDA5NmhlMjBLWEd0ZndfOUVUYUhCVEhwZUdwTU91SHBqU3lrTHBtNzV6d2tXWVJ6bDZLZURMaEVlbGpUUFN3bDFCWGxSaDhFVHU0WF9uN0tNdUlxdXI3VFR4a1RJbzliTUt3ek1aZVFm0gGOAUFVX3lxTFBXWFI1eTRPeDJwbkVqeDBnbjhVUzdtNFFkWnphOGlzQjQtLVhRTDI2RDZ1bjRqdm1MUFJJSk96WlVsN0RCQ25fWkM0TnZIb2pmd1h6eDIwZVFJNkpGMXZXWUZFb0MwNndoUlB4SFJDVzVUeElubFVJUlZwNjE3Y0F3cTJIUUx3VmNYTVc5RkE?oc=5",
+    "at": "2026-12-22T16:39:00.000Z"
    },
    {
-    "title": "Driver Says California Gas Prices Are Finally Coming Down... But a Gas Station Sign Reveals They Are Still Very High",
-    "source": "Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWTFzTVpxay10NkFfd1M4NVA3dEZVcXgyT0NyVklBN1R2enl5OUZ6MXpBbnJOdU9QdTlsYnpadU5KZ2dyZzQ0dWFfYjVudG8xelA4UXU3RzBrc1drRlBldHF5LTVKZG1JWXZYaVZCVEpZWk1qLWJkNkZqb25xNkJ4SkdKdFVBRWJybXN0ZGZFZU93YjJS?oc=5",
-    "at": "2026-12-22T17:42:13.000Z"
+    "title": "US consumer confidence slumps after post-election bump with anxiety over jobs, inflation persistent",
+    "source": "AP News",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSHJiMmFjYnUzalZXbHR4U1ZsN0tDVUVOYVZkOUJLNXAxTURvdGZ1NzJraVdKbjRQNGJ6ZF9MbDdLQmZXNXFUMDZSZldnZEMyOVBJRjY2V1M2MkhDN3czbHc3TU5fQUU5UV82MUhTRWE3U21qclFzazd6NXZ6VFVzTFE5aXFsVy12cjdnN3llZFpWNEZpbmtqd0trOWVTQW5KSmVJbQ?oc=5",
+    "at": "2026-12-22T15:35:09.000Z"
    }
   ],
   "jobs": [
@@ -5521,46 +5521,46 @@
     "desc": "Economists once doubted that artificial intelligence was behind the difficult labor market for new graduates. But even skeptics are becoming convinced."
    },
    {
-    "title": "Disaster Unemployment Assistance available for workers impacted by eastern Washington fires",
-    "source": "KREM",
-    "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOZjJBbkNNVG94WVUwVFNyd25BWndlRVJXTUlvMHZONkpTV01fM2JYdWFRMnZiTjExajVMR01BNXZxREIxdkVtT3RDSjhwamNUY2NjTk5YcDlkNHJqREZHQ2xtbTRpN2VGbW1uWjR5bFB1MWtURHhGYWp6YkJyOVZ3dldSa3R4T0JvQ2x3cThXMEc0Z21mVHUxQkRNbkpHeDJ6Z3F4SE53bXFCWWZIRXlJQ09LUmxReGZRaDM0R3pCZkM5dEVnWEtyU21ZOE5ZYnF0eG1hcW9WSURuVlhuM3pHQ0ZXd29tTUt6X2xkeVhjc2x3bDJKMFp2b1Q5Yi0xSzJiQmh3SVo0Tmppb2tjeHc?oc=5",
-    "at": "2026-12-22T23:04:00.000Z"
+    "title": "Jill On Money: Is the job market better than it feels?",
+    "source": "news8000.com",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPM1luMWdTZkIwSG42TUI3Q2E0WUt3M3VwVl96TFpneE12QVdsY2FrM1lVbFFsYk03eHlFenNjU2w5TDk1ejNaNmlRMlJJcGtPSE9uUTh0a3VOVWVyX1hoeXhacDN1S3p0WUVaSGQwTVNscXhIdnVmMmtJdE1nQ2NELTFPOVpHZ3A4ekhva1A3Y1lHQTR0eVk2ZDlPNDZjQmVIQ1hDb0xKZml0NjNnUXdXNjFzZDVmOG1yajdpYkw0NEhYT05MOE4tVUM3TTJkWWYtUFpFcm5pQldFS2M?oc=5",
+    "at": "2026-12-23T05:00:00.000Z"
    },
    {
-    "title": "A new California law will require companies to disclose AI-related layoffs",
-    "source": "KALW",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOb1RGOUo2X2k2U0dqN0swWmQ0RWlLUXdueVdncEYxU2hmUC1kYWNZVFVYZTNSSVdNQUlyM0Q3OWd4Y1RTSno5VUItM29DNDdheVQ1RzYxcjExeFBlZ05XZHc0SDhZbzhKNk50dzVQMjNadFlLLWhlVmRnTnQzeEZkNW9XdlI0SHdIVHo0cVM1WWtYX1lxUWE4ZVhPdUs4VVFSMzhDM1pWdTctSC1aOFdPSjZxN0ZzX3k0WkI3Qw?oc=5",
-    "at": "2026-12-22T22:48:00.000Z"
+    "title": "146 Tennessee workers face layoffs as 2 companies file closure notices",
+    "source": "WZTV",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNVotVDhqNlNKUG9yb2ZnczViTndmZzByRVZkRHJta1FPeDFLSEM2MjhsYllkd3I0Q0ptT2o2RUk4Y0RrNkhrT2R6Rl9DM2tmaUoxMk1PV0x6SHNwRUtYWmpNbVAzSFFjTWQ2eWVhRmM1OG9lSDNkMzdud3J4WlBmanlpcHFUcEpyMU9Eb00yVWppSmVZZkM5M3JsRzRLdFp5?oc=5",
+    "at": "2026-12-23T03:11:52.000Z"
    },
    {
-    "title": "Georgia unemployment insurance system back online after security review",
-    "source": "11Alive.com",
-    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPYkJTWE9JX25XSGpEOWNPT2EwTXVUblJEejdrMk5XXzg3b0JhWV9oek1KeHpCanYyeGpYOXpOZk5Cdk9BWVdUVTlLVWlnTnpQdWw0VXdtcE5maU9yYThDX0ZGWFc4aFVUSk1jSEU5S29IR2N1UDdQWEpkQmpvRV9kYnEydTl3MmV2em1sQmNyemM4TFNzbkVoZ0lwRnNxZ3hkRzFXU3JISU5ZdmtVeE1FWWQzNEg0THQ1RFpYZjZOcUFhTFk2OGVGOGdfcjl0dVRvYW5FSG95c2ZFUVQwSkJLSFpkTFREMlFPWGxYcnJR?oc=5",
-    "at": "2026-12-22T22:30:00.000Z"
+    "title": "Kaiser Says Union Can't Sidestep Arbitration Over Layoffs",
+    "source": "Law360",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUnhzeVJkeHRPcU5ENUREQXhLeHRLUW1GYTU3UmlZX3g3ei1tYVNVMlQ3MmNSSHJGNlJncmFEUVBqMkFBeGhHQmZBMVNablVybVRXNDdCaTFxVFR5VkQ5Q3NGUEt2WFRPN181dVVfN2lwMGlNcHI4TTUyQTd6Z25nbXJCSUdxVms4ODBjSENoaHo2djVwdXZ4NGdsNEVhS0lnV1JnVGNMLXZydG9Nd1Z4Y1I0REl0OGZhTF9SalJVM3lOYkXSAXJBVV95cUxPZnRJODZTa1BycTl2bFVVYkhDRnlLbWhmZGxvMWNSS0I0LTlPZXFNUUR2WHlIYlVqQUdjMG1XdmlzMTB1UFBXYVVRdDNrTGhLWHNCeGdVWDFFMENLRFBHbEdKLWVDNld5VVpRS2ZkMkZicWc?oc=5",
+    "at": "2026-12-23T02:09:40.000Z"
    },
    {
-    "title": "November jobs report puts Mankato at bottom",
-    "source": "Mankato Free Press",
-    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNkxORkJfYUNyejNNX2ZyZUx0MENIRUFPdVk3ZnVTX2E1RHMwM1VZdXIweFVidkduYWVPZFQwVnJIOWFfLVpSeHFyZHltOXpDclhfSDRqcUI0YjNxc0t3RU1RMXVNaWZibXVWWHJQM3FGWnZvbWY4NldGc3lMLXlUZmoyUkhCZUllczhDZHdhbklybTgzVGJwbmpzR0I4bGZ5SUlNYUtZWnZyOEpHenA0Nl9vUGtLYWdHMzVqeDhka3oyR2s5SFc3NVd5cW54SW94bXg3MEhHQ2xWZw?oc=5",
-    "at": "2026-12-22T22:15:00.000Z"
+    "title": "Wildfire unemployment assistance",
+    "source": "KXLY.com",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeVJJMDQtWjNqWnFNaVRYOGFiM25ScThBdVRMcHIyaUk1TkVPUGdMRDZJM3pMYXNPR2YxcS1IOVNzaTVfcjdhbEJWS0VwYWg5VFhwUEdDckFaTXhXeVV2MnJWTE52MWV1bkNvOWdWa0NaMjkwaDhIcDJSUnZ6TWQtX1JYVF9DS05tdHl4SFUwUzVNSTVKVzJYVlVzekVzUXFSUENDSllObGREMGM?oc=5",
+    "at": "2026-12-23T02:08:00.000Z"
    },
    {
-    "title": "Relaunch of state unemployment system delayed by continuing security concerns following cyberattack",
-    "source": "Hartford Courant",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQkV5MWYtQnBGeDZUd01Dend6U3cwdXgwZHFubmhUYlR2ZVJ0aXJwZ003aWhlNHN1dy1IbjV4N2I5eHljWFMzeFdOQzN0YjRGeVlNOUF4SjUtenNoaFozZTNnZW5QYXYyNVV6eWVsTXJpS0FLWW5CM0ZYRkEwWVdIWjdXMmhmT0s4aENiX05qd2l1c3Ffb21rZWM1VE8wbDRETmRnNlB6S3ZTbnhOS2NpWkdWWDdVOWVSZjVnVG80cFpHRUJObWw5VmlTbEtWVzNu?oc=5",
-    "at": "2026-12-22T22:07:30.000Z"
+    "title": "Forecast: Virginia economy faces sluggish job market heading into end of 2026",
+    "source": "cbs19news.com",
+    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxObTM2RnNfNVpqSU0yUXkwbnAyMUkxc2xadzBwWjYzQ2dvMlNtY05NclFON0JVbmRwT0VHOGUtOXQxYmJRdUhBcUhmcW5IWFhtWGNyd0ZVSDJnZkdYaHgxTl9IS0NUMjNsS05RN1UzMEtRM3lyUTZFNWR5RTJEY3RpUU1zSzRtaE9iR09FX0JidW5ZY0JpbTFXRmZWY001YXduTHU0eHpfd3h3N3d5YV9qdVhqZk8xUjJYcVdqYUh0UEYxTmFDbmJYVmYxQjkzZlJ4XzNwRm9weHpneEppVktMRnNJWGpKVVYwVDBNb01B?oc=5",
+    "at": "2026-12-23T02:00:00.000Z"
    },
    {
-    "title": "Issues arise in New York state’s unemployment insurance system",
-    "source": "Spectrum News",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdzBlbVhaT29ITnlmcjNDSm5rSGlHOW9zcFQyNVZsOUJWSnZab1JhbXR1WUhVV0E1elhlYVoxX2MxQ1lRMTBMWjRkTDR1SzlSNDY1VmMyalJUWEJuN0loODdDamVhcjhqdXFIM1lJQVd0bng2WUpUTEpRX1ZKYUFsNFRSNl9pNXRMcG1Pb05xOFExS2dGWVU3Si11am9wVGN2VEVWSmtndkdWN2JWNG92cVBSTGNjcHpUOHFCcWRhQjhRZw?oc=5",
-    "at": "2026-12-22T22:05:00.000Z"
+    "title": "New York’s unemployment hotline won’t take questions about your claim on Fridays: report",
+    "source": "Bushwick Daily",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeDJoMTVyRzI1QldjcXpieDc0UzJ1OEJjZi15U01DWTdGdFMwdks0bXNPNENRR3Y2NHBKMFdadlBMZ2ZIQ0pkM3NFV1BGTzFpNU9MS3M4MFUybUFoNUVFcmN3OEhGM2JkTGxMRDBJMUdxNUhuQ21QRTYxc0JSQmZKSUpDNTlGSi1YbFJ2c3RERU5IZU9WeWsxMzlob1VnSUx3TmdWQTkydjhRd2RsVEpEVE1MUTdzb1lo?oc=5",
+    "at": "2026-12-23T01:55:29.000Z"
    },
    {
-    "title": "State develops patch for unemployment claims",
-    "source": "The Iola Register",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMFRFZzcyUE1IZWY1cG1pMTF3aDRYaHpLaE9Wek5wdFBlTE9ycE14d09uTkNkYi1peUk5VnJVc0NvbGQ5Sm8waktBZWt1WmJfY0hEa2NKeXo2OVMwUHRRY05fLThKZ0tMN2F2VmRJQzRhUmJQbkhaM1VVUDJVc3pLdC1xVjFNb0tBNXVEc2t2eFEyX1E?oc=5",
-    "at": "2026-12-22T22:04:41.000Z"
+    "title": "Kansas declares emergency after AI-driven cyberattack breaches unemployment system",
+    "source": "CEO Economy",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNN1Zxa1dFSjJmcFMyQ0dWWDVQTzJfVEhfUDNNclhpRFZ4X2dfM2RKMDg3LTNnTnBGV3E5TjRINHg3RTlGbXNFdDNyenJqVTRQY1J1eWN2dFliVEl4b0czX2ZmanMwUHpocHZqZTVoaG5aTXltZWZKRVY1TUZMSlpDWWY2Q3FfTVRMWnRfakdxbllLaVRnaHM1dExiak1vNXNqQW5z?oc=5",
+    "at": "2026-12-23T01:37:15.000Z"
    }
   ],
   "debt": [
@@ -5573,6 +5573,36 @@
     "desc": "With households saving rather than spending and businesses reluctant to borrow, investors are increasingly channeling excess liquidity into government bonds."
    },
    {
+    "title": "Silver Falls As Rising US Treasury Yields And Inflation Concerns Weigh On Prices By Kedia Advisory",
+    "source": "Investing.com India",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNS1VYOXVneFoxc3ZJUExsYnNTZlBUZEsxck5IMlNDVElHbFNPZmpwQ3owSXJnenk2TmYtYm55SWZRU21acm1JbTFkYnUxZ3lscVlGWmtraWxJNjlRcW9zc3VrZ3pfOTM4NDIycEZSckpzYXNMTllSRmdqTGRJUFlIOFNLNXN5cXFlN0lJdkt3SzZWQXZsUXF4Z2xGa0V3UzVHeFFHSkF6WjdIV2tkYUlQY0JCZnRjV1IyY2ppd1lCNTEyN1g2UG5TaUpOX1JKUGVE?oc=5",
+    "at": "2026-12-23T05:19:48.000Z"
+   },
+   {
+    "title": "US Treasury Yields Hold Firm as Oil Shock Complicates the Federal Reserve Outlook",
+    "source": "kalkine.co.uk",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVHNIemEwWURwaUk5MnlKbVhXeDBzU1F3c1oxa3dOX3VhcklUbmhNTFE3ZGRQRTc4cUJWVkJRNEh5RUVpcDIzZTVwN2ZuWUp1Q216OHFRVS1mUGliMHQxWnhSemlXaFY1WERQRERlOEtSSlZDV2w4OHlPcnVpamc3a3BCajNDSmJja3ItVHhBVFF5VzlNSWRvTGtNdzZZWWlkTWpGOWRXYWRVV2sySEdjT2MzN2p0VGRGQlMwWGxB?oc=5",
+    "at": "2026-12-23T05:19:00.000Z"
+   },
+   {
+    "title": "Morning briefing: The US treasury yields remain higher but stable",
+    "source": "FXStreet",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaWNFdDhjYzB6Y1FpVTVZbTZTSW9Tb2RzOURVNTJyTUtVQjNUUE9MQ2pzbWpkZzVmY1EyMzE5T3c2QUZMZlFOdm11WHJJNDZrU3NZYjVYQUtTeVZfb00taWZCWmRjZ1FwTGVvZEpFM3hwQlo1ZXZ2SmtkNnNBSk9lcDdVNGM4UWViRHgwWHlXbmwzY3hYVGtMaVdBRzU3UDZuQk1jMGZWZjNPYS1QakRMLQ?oc=5",
+    "at": "2026-12-23T05:00:34.000Z"
+   },
+   {
+    "title": "Dollar and Treasury Yields Double Whammy: Gold Falls for Third Straight Session, Nearing $3,600 Level",
+    "source": "BigGo Finance",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5QdTFQYU1lOHMxTHlFakJlZWRvRkk1SG96SjJIc3FGTWJzV25fMHlGeW5HQVNmWnRnRUlabFVuYWVqYzJQYUdCXzgxU3hlSGZod0ZBUTJjN2tBdUwtOWRzWkVOaUQtbXdxT1FnelU0TnQ0Ti1VUGc?oc=5",
+    "at": "2026-12-23T02:35:00.000Z"
+   },
+   {
+    "title": "Silver slips below $42 as US Treasury yields rise",
+    "source": "JournalArta",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOd3E5cXpxSTRoVmtRc3VJZnduT2pGcURYcVRjY1k3Qnp5TDF1eHcyRWFpV1Utd0xUSTBmcngxNWdKSkZmV04wWjZoQ3hZejM2ZzhwTnk1QjhzX3FrTWpEckVWY05UajBHM2lhSEt5dl9JN184QnVxejFJdmRONkZheGtPTzI5VDJwcV94bDNpTkY?oc=5",
+    "at": "2026-12-22T23:30:00.000Z"
+   },
+   {
     "title": "WTI crude jumps 3.14% to $84.51 as Treasury yields hold steady",
     "source": "CEO Economy",
     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5BajNjSGozcXA5SzBqc3A4RXp1bkVGMWVBSklZRWZYZjRGMm5MMFBJMmxzcFVaejhsODJtTFZMU05fbVR4cDlrM2syRHBjTW5sajl3a2k4M09sNXlwbXF6YkdXMkM?oc=5",
@@ -5583,36 +5613,6 @@
     "source": "CEO Economy",
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUjJkMVRad2VRTzZveGhSX0RQT3ZGT2FfakpVQ2JBbmV3UlhEcmh0aHJjVG9MdjVyVkd4WWdsSmx4MWlBNXpoRWxTcnhGWW5GdkVGUGJnVFRHNVhpVVBHNWE2TDZzY3RSanhuU2lhS245RzFDNXJ5OEZMUFNQc2JiQWRWa0duLTFHZVlPNHNoR2lZcVRMT3pad0xpU25WRWRKV2VJ?oc=5",
     "at": "2026-12-22T21:25:46.000Z"
-   },
-   {
-    "title": "Treasury Yields Steady Before Inflation Data",
-    "source": "Oz Arab Media",
-    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQeS1wS29Ba05oVEJlZzQwMTlyTFIxNXVYVkh6RV9aZEJwYTFvUnpWeFhORl9ITHFqczJ4RDZCWWFxZVg3ZUtsamlhaHB2S25tM0N1bGx0Z3V5Zl92LV9mTW51X2VodkliM0xDWFc2NjY5bkc2empWLXJ0Qnl1LVR6ekszWGIzZFFCZE04UHVPc0dCZm9SVzBBLWhSVWFST01DUld3V1JxbXJSX1dEUDdxZVhEdzVDckI4b2VlVjBtUllkTmhLTFFhNXlTRGR2aVJqajVxQ2l1SkRGck1URUNWOHE2b1hzdTRreWc?oc=5",
-    "at": "2026-12-22T19:30:39.000Z"
-   },
-   {
-    "title": "Gold Treads Water Below $3,600 as 5% Treasury Yields and a Firm Dollar Weigh on Bullion",
-    "source": "AD HOC NEWS",
-    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPb1ZWaE5ObHZZTHZ6bkRQazhHRWo5LTdyb0lGcFVEQ3VtallSX2RUNFVQQWpfcnV3UHRJR25vU0w5aHdnS1FEclNwVGlMZ1NISlhCa1QxdmNuRUdLdjRLVTVGbG1YcW1VTS1DR081LUtLOTdTMHRDRllDN0d6bm5YcDJOR0VCNkM3d09rODNTSW9vSkZXeXBDSTI2YThtbGZwYjEzMk93UjRsRVR2dUZXOFE3UTZVRXE5YnAtQS1SRlBTaDlSX0pRRlVIZUpyemtKbEhkNWtwTlVHeGNxYTNTbGI2YzdqMVVYLWctNnR2ZEhwaHdYUVpQaQ?oc=5",
-    "at": "2026-12-22T19:23:25.000Z"
-   },
-   {
-    "title": "The Biggest U.S. National Debt Milestones in American History",
-    "source": "Forex Factory",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbEhfUmVfUjQyNm85aTUyTHVwcHh1cUpiZW11cWNtRjBfLWQ0bS0xTVRjcW9jVmRQT3Nab1phQWJFU3drMllRUFhkZnd6MUt0UlZscGIwMUl6bUc0LW51YzFEdUVNYjZyWU5keTBZdWotTWhGSU5nSzFSZkJvY0F1RVpodjhHUG5pM25jcXpCODdraFJLc0x5atIBngFBVV95cUxQMkZ3aWtnbG5DQ01sUFBYN3N6VFFxRlNzTGx1TklKTFp0akNJdWFvVFlNVWF4ZXRrc0dyaHcwUUQxTEhJWlVPQk0tRVp3Y3FkSDBzVVpLSU1Xb09sM2J3eVZURWlnR0phUVBhVjBRQmZzY3lPWjlRN3ZMU05iZmptX3lBNGxINFE5b3o1YWZGRGYwb2RHS0lkN0VZNE9QZw?oc=5",
-    "at": "2026-12-22T17:41:26.000Z"
-   },
-   {
-    "title": "Gold, Silver Prices Drop on High Yields and Fed Rate Expectations - News and Statistics",
-    "source": "IndexBox",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVkxNQS03dTY2WjVCdjMyVl82R1B4Uk4yY3B3ejJSRTdQd25zNUFQeXRrb3pKQXZvTndhZGRIQk1YVFNlTHRSaDZYQ2ZRV1plOHFDV2Y0enVtZi15SEVuRU12S1VHeDkxbWpGbmdDWENNZW13bGdacFJYYjFLMHEza0xNRnVGRUpBMXlRdXYwYVlCekZXdTJn?oc=5",
-    "at": "2026-12-22T16:53:55.000Z"
-   },
-   {
-    "title": "With Treasury yields near 5%, investors weighin...",
-    "source": "Pluang",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcGZqU3RydU56bllsWXp3U3dyZVcteW96N0dkTDMySFNwaG9PZFFzREJEaXRBYlVvMXVJVHdqWWpoc3A3MWU4R0M5NVYwX1hWMzNtUjgxSTZWdDBQQnRsR0NQMExORWVlbjkzTUFhVzN3Tks3Z2xYX1hQRUpJOXdOWmt6ZUdlc01rb25hMVNjaWFfZW1DbUxQTkVB?oc=5",
-    "at": "2026-12-22T16:24:34.000Z"
    }
   ]
  }
