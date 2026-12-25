@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T13:50:23.292Z",
+ "updated": "2026-12-25T22:57:43.613Z",
  "ticker": [
   {
    "name": "Mortgage, 30-yr",
@@ -5311,12 +5311,12 @@
  "news": {
   "top": [
    {
-    "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+    "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
     "source": "MarketWatch",
-    "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-    "at": "2026-12-25T13:30:00.000Z",
-    "image": "https://images.mktw.net/im-81259084",
-    "desc": "“I have no other income beyond Social Security, which I started receiving at 62.”"
+    "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+    "at": "2026-12-25T20:30:00.000Z",
+    "image": "https://images.mktw.net/im-88436405",
+    "desc": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses."
    },
    {
     "title": "Diesel prices dip below $5 for the first time since July",
@@ -5359,12 +5359,12 @@
     "desc": "Economists polled by Dow Jones expected November PCE inflation to be flat month over month but rise 3.7% year over year."
    },
    {
-    "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+    "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
     "source": "MarketWatch",
-    "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-    "at": "2026-12-24T19:30:00.000Z",
-    "image": "https://images.mktw.net/im-87755380",
-    "desc": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”"
+    "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+    "at": "2026-12-25T20:12:00.000Z",
+    "image": "https://images.mktw.net/im-85577589",
+    "desc": "“Her employer does not offer any retirement plan.”"
    },
    {
     "title": "Democrats question legality of Social Security email to retirees",
@@ -5409,6 +5409,14 @@
   ],
   "housing": [
    {
+    "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+    "source": "MarketWatch",
+    "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+    "at": "2026-12-25T20:12:00.000Z",
+    "image": "https://images.mktw.net/im-85577589",
+    "desc": "“Her employer does not offer any retirement plan.”"
+   },
+   {
     "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
     "source": "MarketWatch",
     "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
@@ -5417,12 +5425,16 @@
     "desc": "“I have no other income beyond Social Security, which I started receiving at 62.”"
    },
    {
-    "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-    "source": "MarketWatch",
-    "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-    "at": "2026-12-24T19:30:00.000Z",
-    "image": "https://images.mktw.net/im-87755380",
-    "desc": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”"
+    "title": "Today’s Refinance Mortgage Rates | Rates Chart",
+    "source": "NerdWallet",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWlF1X1h3N25UOUQ2SXphbHpiZXlHb1l4eWdZOFhvT1FkTkNFNXVtc1pOVWhPRGNoYlJzcU1yZVp6NU83VUtoY3kzODItcDFIRWIta241QVFiNUc3dkdwOV9ydDlHWHhBWnBkeTlMQzlJM3YzY3c?oc=5",
+    "at": "2026-12-25T19:17:46.000Z"
+   },
+   {
+    "title": "Millennials are leapfrogging Gen X in the housing market — the score is 921,666 to 214,458",
+    "source": "Fortune",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONUtGV05MVmF2bUFwUElPUm9HNzJHZFlwRTJVUXJYOENEZmp1ZUM4dTk4V0hQcHlTTFFYSWdQeEZQZlFNcDNlV0ZLNl80MC1hZU85YU4tWHQ2VFF6Z1B0V1BvN0tRMU1jVlBIaU9WakNucnQxS3AycFBTUW8yWG5VUUtYVzE3NW56MEdnUGZyakotSkdsNXMtSTBB?oc=5",
+    "at": "2026-12-25T15:16:00.000Z"
    },
    {
     "title": "Opinion: Mortgage Rates Will “Stay Above 7% in 2027.” Home Depot’s Housing Rebound Will Have to Wait",
@@ -5447,18 +5459,6 @@
     "source": "MarketWatch",
     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNN1o4SnRfZUZxYm5nVVBUWEVEbWUxWXp2YTFhUEhtQmtEWmxfd3JwTXMyYnF4S1l4S1BkWjhndGNOb3pNbWhiUVYwZ1FBNmlaWnVKYjFpdTJoUjRjaXg3al94ckZOS1o1VWF2NUxxRkFWUkRfS3g1VEkwdjhVOTVJclNBMG5NQWpucFRST1VpZ0g5NjFEWVNwY19aUjNEYkNhMXJKaGN3dzJNbm5NdHdzWFZBX2FTMU1iOVkyaQ?oc=5",
     "at": "2026-12-24T17:53:00.000Z"
-   },
-   {
-    "title": "Mortgage rates inch higher, offering no help for home buyers limping into 2027",
-    "source": "MarketWatch",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUVhVZVFxTnRXYWo1WFlITkpCcGRCSk9ibWozUUhpajRuZzEtekhwNFF2eHQwb2ptUHBGbkh0UUpaMXpWbU5PSV9BOTR6VG1heV9rMmVpa1FaUWRtLTZPQlhvbW5McUJ0b3VrWDZ6N0daU0F2OFRBV29kOFdUVExvTF9DQjMxblVZb1F1SV84RU1oWFhXZHYxS1RvSER1T1o1SUhCNWprWEg5aDJhZGNXVWFOYWd2SnVHUjB1bmpCelRhc0h0c0RCQnJfcDhPYndLaFh6RGNB?oc=5",
-    "at": "2026-12-24T17:53:00.000Z"
-   },
-   {
-    "title": "When will mortgage rates go down? Why 7% could be the new normal.",
-    "source": "Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQX2I3ZXZjZGZCN1lmZXhCSW8tdFBoUlFDWEFHakJzQjlCM2Ixc0JjblNraVNSM2pYb01ZRVN0T2VwcVRQNm9DU3JkRnVEaTV5RjNpY2x5eDlLOVlETXFaajlhZGJ3LWxJaWV0cFJ5UGhzLUFZdzZSSGN6YkM5X084blBsbjdqdkJNMFZvMmEzZzU4N3o5Ym81bzlNUnhrejVDSk5STFpCYmotV0E1bzl2YUhzRDVzT0FiU21makhySXYwV3FMQVRKMmFpcWR0c2xHczdFVw?oc=5",
-    "at": "2026-12-24T17:48:40.000Z"
    }
   ],
   "inflation": [
@@ -5531,54 +5531,72 @@
     "desc": "The immigration crackdown has stalled population growth but the evidence suggests US-born workers will not benefit In 2016, when Donald Trump launched his first successful run for the presidency, Joseph Chamie, a demogra"
    },
    {
-    "title": "From AI to unlimited PTO, why some tech workers are thinking twice about taking a vacation",
-    "source": "Business Insider",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPc3owb0w0U2hzTWZnWnc4TGpyQ3VGektVenpvX3N2X2doOFVWOXZnVFlIZzlTQUxORHRrTzBTM2hoNjdxMDc2Mmxrbm9zcl9OUjVvS2FFS1ZFSjVEekw1b09SZXpnajVYb0ZVdHMtT1NyZ21NWlRqd3RaYlRvaUMyUTRiWS1MNnhPUnc?oc=5",
-    "at": "2026-12-25T10:34:00.000Z"
+    "title": "Dade County Records 3.4 Percent Unemployment Rate in November",
+    "source": "Discover Dade",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcU9mWnMxN1BYUDdYUTZGbkNGaXVyS3g0VkZnWEp4TlBnZmMtekxURXJyOGlYX0tSNUs3bHVjX2htVURTc0Q3dDBkNmxPeUE4b1YwaE5HdENfMjEzUDljMDVaMzlQRzVnVl9Zck9yNk54TmlWdjlsVm9CVFFrdUxWcG9YM0F3eERGNkVXV2wxeUFOSDFYXzNxOE1zUWpxZw?oc=5",
+    "at": "2026-12-25T22:36:05.000Z"
    },
    {
-    "title": "Cyber attacks delay critical unemployment checks",
-    "source": "NBC News",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTHVmdmlzMC1XTDFSWW1xWkNmQzdSa2tiVERTWGJhbVpkMDgzcDc3ZWpxMnpTb3VrVlpfbTlPWjI5YThCR0VOOW5DSHJveW9KVjdGcTFBcnpwY05NMllITzN2T2tMaUtnQTNFOHFWeTZHNWE2R3ZtQ0lyZVlhSXJCTU1FN25rWmJNaG9BS19FQ04wYVNUSnV4X05OUEstVWJsX1FYTnJSbw?oc=5",
-    "at": "2026-12-24T23:54:48.000Z"
+    "title": "Behind Every Unemployment Claim is a Human Being",
+    "source": "CT Examiner",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRlM2LTJiY1hndTRhR0xKLXpkaW42Nkx3S0kzRXpUa2xySzRoeUNTVXZ1Q200ZWZjZGU4cnNpNXdkRDc4Q1pmOHpoR25tVUlnV2pDNmxpa2F1aUc4TDFSR2xVNHRVcE5yTHIyQzc4cG01MDNCZnFZZ0tNXzFuQzRZTmZVVTg0bjNac0lJ?oc=5",
+    "at": "2026-12-25T22:36:01.000Z"
    },
    {
-    "title": "Florida Officials Prepare for Mass Layoffs After Property Tax Cuts",
-    "source": "Newsweek",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNTNGd05KbFBCNGxRc1E4S1RSU1hOaFRGWFB1ek9RbFhJUmVmN1JkVVNwcnlud1JkOXp1a2duejJlV2ZqMFV4SzdFdHlJTXVySTJwTFUyRkFCSm1WM2NfR05wMzh1eVdPdXhXVWk0UUc5YmpZSC1Hd2V4ZW0tUmNDWUZnVzBKS2tHWm5TZ2JPclFLQzZrdjdta0FyS0tPZHA4YXc?oc=5",
-    "at": "2026-12-24T10:00:00.000Z"
+    "title": "NY Unemployment: 10-Day Rule to Count Recent Wages",
+    "source": "Bushwick Daily",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeWo2SC1QMXI5R3FYUVV0d29JUkdhZU1adzU5NDRqZTY0Q1FDTTRvME9sZ0l5V2N2YzJ6TTJMOXhtaEtDQU1qcHFxanZqeFNzSTY0MzRUblZDN0lRbEowQy1KWVlxZmR3WFViM2h6S1U1ZFVUOGs3eEFjaG9QeDdtNlJNdFhZcjBnTFlNV0VRLTdNRTZnTUJjd2xWdm5YV3VWdUZIU1NwUzZLMmYyRnJsaEJjTFhUY0swX3Iw?oc=5",
+    "at": "2026-12-25T22:00:00.000Z"
    },
    {
-    "title": "Baltimore steps in to help families facing delayed unemployment benefits",
-    "source": "CBS News",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcXdfeU9kZU84eFpOWVF0OVd5U1I2LWhGQnpneHFNTENVbzhnckpQSFgybTVNWF8yTUJTaVJoQ3QzLWNISVlPZDlxaVR4azJZSy0waWF1b3NzMkNybE91X0JiS3hzbEdIQ0R2UzloRVR4WWVBZEI0b0owb1lmX3k0ZHByWFVESUlOVlYzUkxzaVJpbjJRa2JqQXFpYlFycUhMQURBbXluSVFXQQ?oc=5",
-    "at": "2026-12-24T03:00:15.000Z"
+    "title": "UPS Layoffs: 94 in a California Notice vs 30,000 Planned",
+    "source": "FourWeekMBA",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdUpFakM5OEZFUndMM3FFNEkyLXZRbENENUJuX0F0d2dSeGdfQldrbkQxZWZnbDZlT3BUZi04X2tXYmVMNURSOGVpVE1MQktHQkJ4Mmxfc2tDR1UxR0NDZ0tyZkVBeUhhT0NUS3VieVFKRFVEbGttLTNGSW1NaWR4dVJhM0Z3QmkyZy1CbTZDdlptaHM?oc=5",
+    "at": "2026-12-25T21:50:30.000Z"
    },
    {
-    "title": "US weekly jobless claims unchanged at historically low levels",
-    "source": "Reuters",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdWk2a3h6T2FfLUVOMlVrOGpqY0VRSWVQMkFINXBaZm54bFFmUzZsc0JtOVV0Qi1PNXBocVVxOERIVjVpang4NlNYRDhqMWhmdGh1N0IwWkl3eWlOdjl4Mm9mUDB4bkY1bXpKdlRLam9BVURtZHVEeWJIbGtwcHk3alQzd0dCR2d5X0NlSjR5dEFhSVRMUTUwNEhBOG9Md21YWV9MOC1R?oc=5",
-    "at": "2026-12-23T19:28:34.000Z"
+    "title": "Amazon Layoffs January 2027: 189 Jobs in Official Notices",
+    "source": "FourWeekMBA",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPb0pQb294T2JnNGI5aFVacHRqMW1saC01UmpCX0Y4TWJ5aXZPUDZnT1BjdklvRjZ5STFEcEpiSllRSVNEZkJtaFpWRHJyeHR0ZmFHc2xGTy1KWUVDUkROaGtLOVF3VUMwNFV4SHlhdDBtNkwwbDN2MjB3N2J4TVM5eklwYWdHbWhqczBDd2hFMXZYZHZFdENxVlJHOTRMQzdUb3FsV084OVpnbEU?oc=5",
+    "at": "2026-12-25T20:34:18.000Z"
    },
    {
-    "title": "Entry-level workers are already feeling AI in the job market",
-    "source": "NBC News",
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQk1iZ0lpUm1kTC1tYk1WMkJPU1MtUk1oSTJzbGJOU3Nvc2V0dk9Zajhkbm5EaGNMZE1PeWxJUzlYY2swYUt3ZGFfamo4ZDJMMWZWXzVFODdpV3VHaDdrQ1FFOEhBYkxtckVXWXJIdVUweGNvRHZoaS0xakZnYkNPV0Ezb3hyZw?oc=5",
-    "at": "2026-12-23T17:30:23.000Z"
+    "title": "Why Amazon, Microsoft and Meta workers are reluctant to take time off this holiday season",
+    "source": "The American Bazaar",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSXVfVDhRQmZUSmNqcWF2dEFYQVZwdkJseUhpRmcydEdEWWxhMGZmR1drd2w3eUpIS2JvWVY3alpUalp4V2RHc1d0OVdRMGdmTjVxa2xwUHJJRFZ1emprUUxhaGd2dlVqR09jQU9GZG51TDJCTnhyQ2phNUxrTklrdUdfOWJTdXVvVU0xOEFOZjZFdmRLd092NTF0UQ?oc=5",
+    "at": "2026-12-25T20:07:53.000Z"
    },
    {
-    "title": "U.S. Jobless Claims Were Unchanged Last Week",
-    "source": "WSJ",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUU1NQW9zNl8zRHVWYjY0bUdDbVRGWXFtWVgwUWVGZjBVRE1VcnJlUXd2S052WEltWUNDQW5jc1NNTEFvN2JvdUlHMy1kMFU5RVhTb3hQQmFEMnE5QlcwYVFudTV1VnpCZWJ1aXFna1VxS0ZyWllhVjdlUkN2NHVoSnR0NVNNQU5HZ1R0eENB?oc=5",
-    "at": "2026-12-23T14:06:00.000Z"
+    "title": "Microsoft Layoffs January 2027: None Confirmed So Far",
+    "source": "FourWeekMBA",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZUg4MjdsVzloeTFjaFIxMG52MW5zalJKS3UyY0otTjJRTEdIazRzSzR3TEtUajEtZ0ZBdXVqdVk5LUlxV3JVRmdyeU0xZzcxZWI2UFNQVE9KdlhsMVFxX3pBRVE2WkZJeDVqNkRBMGs1ZDdSNUNZYW5GNy1QOUI2RURhU3FMNEQ3cHpqY0d1TzNRelBkWUNTM3JMNXhSOHFpZVE?oc=5",
+    "at": "2026-12-25T19:47:29.000Z"
    }
   ],
   "debt": [
+   {
+    "title": "Trump vs. the Fed: How Much Could America Save on Its $40.8T Debt?",
+    "source": "Coinpaper",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWl9CaWRuVDl6S3VnSm1fbnJONXBscGh0akJkOGl3czB4MnBJTXR1LTNiSjhPQlVyXzZ5dzhXYWV0Ql84U2FTV2VYa3pSR3QwUVU3cGZOcUZCY2s0OUhRalE4S0ZDZXRSZG9lTjNNQkJuTTBnUTA0MEg2ZWVWbWxuZi1WQkFod01kSXJleVpTLWJFcVhFY3c?oc=5",
+    "at": "2026-12-25T20:33:42.000Z"
+   },
+   {
+    "title": "Canada’s Federal Deficit Narrows to $11.0 Billion as Income Tax Haul Climbs",
+    "source": "the deep dive",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbFRpUWFXQXFfdUoyWDRRX0Nmb1lOdlVmUmNMcmJoX0lMbzhxRnFLckJCQ0p2TG4wWjRDOUppMjhIT3BZeE9XTlVWYU04SnJiMVc2MGFYTlp3c01lY2xFNjhWd3pkMEkxekdqZU1TUTlQbnpDSEM4VUNabjVGMzRDTGthNjhOcDBoeUd3VmQ0YVR6MWtFVzV2MnZxZTJSZw?oc=5",
+    "at": "2026-12-25T14:18:08.000Z"
+   },
    {
     "title": "US Treasury Yields Hold Near 5% as Bond Investors Reprice the Inflation Outlook",
     "source": "kalkine.co.uk",
     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOV3R1WmZER2tYbmNKX3JZSU9XVGF5TlUxVVh0c1RJQXdlcjgtVUxOZ2ZGN25SY0RLenozNmRnZV83YzVoU21mMVNrdmp5U0l2LUhydjBGeVJXOXRXWGZOdUpEMUlLUUc4Q0tQX1lpNmtRSE5yV2Zkbnk4UGl2b3ZyNFBjT0NhZjIzbnNveXVxU0tXU1V3NzNscE9HczQyWTZONV9jYXRIdFNGaXp6UHY5bXZOV1BlYWs2NlE?oc=5",
     "at": "2026-12-25T10:00:00.000Z"
+   },
+   {
+    "title": "2 DOGE staffers say 'no' regrets for people losing income, didn't reduce the deficit: Depositions",
+    "source": "ABC News - Breaking News, Latest News and Videos",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdVlrbU1wbmdHUFpJNkpCekVVV1d1cUUxLTVsajdHOGh1QnNKRlhUWUhrczdkWWgteW1zMDJPcTdkY1JNZlpyVEVQbVJ6dzJPTmJXVzM4OGlXS1loN29zSms4NXFEZmNaZGVGdmpwM2dTb0RCa08tdVlZWnRXb193QjVkMmppOWQ0MjRHZWdFOG5uN2FxNzk5cnk4bnBYSkwt0gGmAUFVX3lxTE55bXNXTmUxbEFndGYxVkRiUzVXRzIzUmdCczJpSkhIbEVxTEJSbVlmb0tiNTV6VWlleGE0LXhQbWM3YUJQY0dpbWhDaVh3RnMwOHhQQzBKaExsQTJQR0Y4ZGFpaHhPQjRZMVFJckNUNDJZZHFxTS1LU3d0dDJHVXpkdDFwRFgyX1p4eW5WcDRkVHhFS1FEczkzSGluSmY0bUZxSDVPaUE?oc=5",
+    "at": "2026-12-25T09:51:44.000Z"
    },
    {
     "title": "'Do you even have a treasury?' Iran mocks US over $41tn debt, questions superpower status",
@@ -5599,28 +5617,10 @@
     "at": "2026-12-24T22:43:02.000Z"
    },
    {
-    "title": "Treasury Yields and Equity Valuations: Three Signals Investors Should Track Into 2027 (TLT)",
-    "source": "AlphaStreet",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxON2Q0NTVQeUpsU1kwYVpUUVNsZmZsZm5UOTVVRHhjMk5XZjV3b210aHAyN2EzSloyUkdHYUpVU0MtWG84Q3dCQThxVDZ3VGtRYUh4aXpzOUNFdGMzT3ZnQTRNUHc1bmpITVNjY1J2RnJqVmQwYnhFM09KdkpkRG9TMHdOUjVsbE9YeUtoMU9fbEgwWURvSWdSQVdNUlpnYzhuODhyWERTaDFmaTRNU0dJWG4zM1NmZlBQQ2fSAb8BQVVfeXFMUDZ6ZTBST04wT3VVbUxOVm85T01ET0lzdUo4WTd6d0pUS19VZFp0aUFmdkViNXNmTmFqUC1Xc0gySkdkd2tsUHpLbUlrRGhNTThpSGpzcWRDdDFFSnVvX1Zlekw5U3czQkRzRFltTWlCQzB0Rk1yT0lpdkU5RE5xRnEyTFVnMkZiOUNVUWMzUTJVZzBaU3cxeGVZQ1NWMkdXUDh0OHNIbTFGTGJMRVdVaFhfZUk0dnotanZwQV9lOHM?oc=5",
-    "at": "2026-12-24T22:17:09.000Z"
-   },
-   {
-    "title": "U.S. Treasury Yields Decline Following Mixed Wholesale Price Data",
-    "source": "WSJ",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV3lGU1JPY1JHd3JVc2Q4dDM0RXJ1UUR5WmYxS0VkNWlJaVVscXpCUy1ZTXFQczJEZnBkTEhtUF9Yc2R4S3VaRWFocFhBcDI3ZE9OSTByVUl5TmcydVRKcXdGUUFIdU9fOXRPRUtDdlN3aEtIY3ctNjMyem1MWXhtSGFNUlRFVTdCc0JUeUhHU3VoSHA3c25MTjV1TXlJa0pwOE1tbjVvWjBDb3lYN2hiUEV6NUg?oc=5",
-    "at": "2026-12-24T21:58:46.000Z"
-   },
-   {
-    "title": "S&P 500 Closes 0.71% Higher at 7,430.93 on Christmas Eve",
-    "source": "AD HOC NEWS",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTjlWUUdxX3EzcnZGRUVwTnU0Sm42MXNNUjJveG13aTFVbFhNVDlxU0h3Mi1tUzZ2MHFIdl90VlIyZm5PaEdmV0tlX2lDaWpWWDU0X1YyQ2JVcHlLcUt5cS1lTms4RVk4al9YN1k0VW1jQkpFcU9oeWp3ZWQ0SkZyUzg3cm1RM1JnVDFYN3RWc3JnRERVUXhoR2JOaDEwWW5ZYVl0RmN2X3oyeDhiaXRlOWhYQWlwRjIxdnZsemhuOGU3TW14TTN4Sw?oc=5",
-    "at": "2026-12-24T21:43:19.000Z"
-   },
-   {
-    "title": "Rupee Falls to 93.01 Against US Dollar Amid Market Weakness",
-    "source": "Rediff Money",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQ0VmenpVU2oxalFkd0ZmcXZkWU5faGwzWVlmUW0wNV9SUE5YMTRpUWdsWWZNZHF3cVZNNFNRQkJINkVGelU2V3padFAwRzNHanBQa2duTVdCRDI3YmNJTGp1QTI4T3hKMWIwbkQ5cnNUU21YTTlCQi1yRkpFQ0ZHRU5RX3V0NW1udE9FRzdlNTdGSm9iNlhsUnVGX1VCN05PbnAtd3ZjREdabU82Vk96TdIBtgFBVV95cUxOSk0ycThYdmJmZjBtN1YybUU2a01mWUE5U0pMM1BiWjR6TTVxWFQ2aFI4T3dQdGtwaVVaQ01kR0xzb3pXYXBOaEs3U0h3QlJPMDhRZVBLQkNzSlo4VUlxMHk0TnZreGlfekJTUjQ4QkFlR19pRVdxTEJnSkN1a0JaM1RJV3diY3FJZjBqYTdhenpiWEJMNjd0R3IxQTk2SDlucTZtU0RaNE5OckhoZkFudlkyR0owUQ?oc=5",
-    "at": "2026-12-24T17:03:45.000Z"
+    "title": "S&P 500 climbs 0.71% to 7,430.93 as Nasdaq and Dow extend two-session winning streak",
+    "source": "CEO Economy",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1IX0Y5QzgzSXhVNGhMajE4TVd4bWNwSnBBbVN6eUY2Sm14Uzh0SWoxN1NwZUg2ODJMeHRGN0ZUVlQyUXB0MXBtZWEyMnlRRlBKR3phUzRHZlY5b2hSVVZpYmpncWhZTWphNC1z?oc=5",
+    "at": "2026-12-24T22:30:00.000Z"
    }
   ]
  }
