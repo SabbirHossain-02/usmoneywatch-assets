@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T22:57:27.823Z",
+ "updated": "2026-12-25T06:03:14.105Z",
  "ticker": [
   {
    "name": "Mortgage, 30-yr",
@@ -5330,7 +5330,7 @@
     "title": "U.S. and China Extend Trade Truce to July",
     "source": "The New York Times",
     "link": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html",
-    "at": "2026-12-24T19:32:54.000Z",
+    "at": "2026-12-24T19:32:55.000Z",
     "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23dc-trade-gbht/23dc-trade-gbht-mediumSquareAt3X.jpg",
     "desc": "Both countries agreed to add six months, easing fears of potential Chinese retaliation against new U.S. curbs on chips."
    },
@@ -5425,16 +5425,22 @@
     "desc": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”"
    },
    {
+    "title": "Today’s Refinance Mortgage Rates | Rates Chart",
+    "source": "NerdWallet",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWlF1X1h3N25UOUQ2SXphbHpiZXlHb1l4eWdZOFhvT1FkTkNFNXVtc1pOVWhPRGNoYlJzcU1yZVp6NU83VUtoY3kzODItcDFIRWIta241QVFiNUc3dkdwOV9ydDlHWHhBWnBkeTlMQzlJM3YzY3c?oc=5",
+    "at": "2026-12-25T02:03:19.000Z"
+   },
+   {
+    "title": "Lennar Fourth-Quarter Profit, Revenue Fall on Weak Housing Market",
+    "source": "WSJ",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbGxtLXFKOHBRNmxTUTRiMmoyNDE1d1ZoYkc0MWIzZDY0SWl1Y0xNU0pscENUU1Y4aHlkNHQ3Y3UyS1djdktTV2pIUnRMZWNLbWY1bm16U1FORWhwVUx2V2c4WHExSTlwZVJmdHg5VVJwbDA5S3dLdTRrV203YnVZSmhBMXdod3VjUE1TSk9RWXA0NDRMUjVLbWtIdTk3T2tLS0YwRzZndy1GUEwtOVluWQ?oc=5",
+    "at": "2026-12-25T00:09:33.000Z"
+   },
+   {
     "title": "Mortgage rates edge up to 7.21%, staying above 7% for several months",
     "source": "Quartz",
     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5tWHlfRkktdGxEaEc3WHphNXhyMnp6am9WZXJFZ2tXRktXbnZzSkNKSW5DU1BjTXJGamVIUXRseDJIMDZxT1dORk1uNmpoRHp3S3NDZWw0N3Vnd3FvVUxzcU5IQlNVUktOZTNTMEJn?oc=5",
     "at": "2026-12-24T21:31:34.000Z"
-   },
-   {
-    "title": "Today’s Refinance Mortgage Rates | Rates Chart",
-    "source": "NerdWallet",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWlF1X1h3N25UOUQ2SXphbHpiZXlHb1l4eWdZOFhvT1FkTkNFNXVtc1pOVWhPRGNoYlJzcU1yZVp6NU83VUtoY3kzODItcDFIRWIta241QVFiNUc3dkdwOV9ydDlHWHhBWnBkeTlMQzlJM3YzY3c?oc=5",
-    "at": "2026-12-24T19:52:32.000Z"
    },
    {
     "title": "Mortgage rates inch higher above 7%, offering no help for home buyers limping into 2027",
@@ -5453,12 +5459,6 @@
     "source": "Realtor.com",
     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYzRuY2VYcE5WQTJFX2hmZ09kZmpaR0JhdllSRXZ0N0xaUHlCSTVLSTJ4VjBHZkJxSEZaOFpiWEFaQU81SXJKUGZROENCYkRHX1cxRWFuVWcxQ29UVjJGd2JVVlVaUVN6aG93NjVRUjFMSkdLY2hQTjk2X1ppQlVfN041ZVQ?oc=5",
     "at": "2026-12-24T17:02:19.000Z"
-   },
-   {
-    "title": "Mortgage Rates Today, December 24, 2026: 30-Year Rates Rise to 7.35%",
-    "source": "WSJ",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPN2pkWnFnNHVCN1N2SlFkQlZ6SDhJc21NMTFaOWtJalRJM3I1bEhWN280bDlQVU02QVNwQ19RRTdjMElpbF9QQkxfNlp0YXVSc0VnWWdGVDU1ZVpTaVZKVzhhYUpyX21teHdrX3p2RnQ0Sl9xeVJobWZOaGZrVHkydU9hcy1fRE94STdxY0Nn?oc=5",
-    "at": "2026-12-24T14:25:15.000Z"
    }
   ],
   "inflation": [
@@ -5503,6 +5503,12 @@
     "desc": "Brent crude slips about 3% to $91.01 a barrel, bringing five-day run of rising prices to end The price of oil has fallen after Donald Trump said there were no “immediate” plans for US military action against Iran, and th"
    },
    {
+    "title": "Core inflation in Japan's capital hits 1-1/2 year high, cements case for more BOJ hikes",
+    "source": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSEJJOVlfaHZPS0tDRkdlWGp1a3NITDVWRGtrUFVJUEhhNVRNUHlpclNvalF4WkdySzdrWDVScjg2M3V1RlVYSlAxSUNkeFZZSFJfOGpLanY5NTltd2FaRlJkOS1Mc29xTjc3WS02VlVPTmx3VVJkWDZqVW9hMnV2eVdCTlhLUVk0REpNSW03NUpTbHZRc2lSd2NxdGlRc01wSGh1dU5nUUlfNDFLNUlvWmF0SjJYRWhQZ3c?oc=5",
+    "at": "2026-12-25T00:42:55.000Z"
+   },
+   {
     "title": "Inflation hits the humble Christmas tamale. But lines remain long despite higher prices",
     "source": "Los Angeles Times",
     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUUFNMVNmNzdmaWpvWnQ4YWdJTW9Vbjc4TThseFVfV01pc195azVGcDRjbFdQTHhQQkdHSEJaQ1NKZTBrR2NXZWNEaFFwaU93UXp4Sk5PZjh2VmpvdmdJTzZxUnRpQUFWVzRpZzV0RFZycUdQQjdOVkNLNWl0SmdDSmVWaHFaRmJEUldhTldWRml4VDBpNWt4YnVrVDdQTHlvclZrRjQ2RURoR1lqMFAzVmItZzBEcGtvSUk0YW1OWXZfV3VrZEhpdVk1X1NXZTQ?oc=5",
@@ -5512,13 +5518,7 @@
     "title": "Diesel prices dip below $5 for the first time since July",
     "source": "CBS News",
     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA5U1k3bGpGcUpfQW1qN2lVOXl2OE05U0k5RXUyZW9ZMVplRjI3OE8wWDlJTlJQa1VzMWNPdHRZNDFqNXA4RHZHQW5vSHFSRUJ6eXF5cjM1U3h0YWRRNXFqRTVmSHNBSmp5VFFJWm96SFJxS2dnNTVZ?oc=5",
-    "at": "2026-12-24T22:02:11.000Z"
-   },
-   {
-    "title": "No precious metals market report on Friday, Dec 25",
-    "source": "Reuters",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z?oc=5",
-    "at": "2026-12-24T20:36:58.000Z"
+    "at": "2026-12-24T20:46:00.000Z"
    }
   ],
   "jobs": [
@@ -5531,68 +5531,72 @@
     "desc": "The immigration crackdown has stalled population growth but the evidence suggests US-born workers will not benefit In 2016, when Donald Trump launched his first successful run for the presidency, Joseph Chamie, a demogra"
    },
    {
-    "title": "Unemployment Rates Down Over-the-Year Across All 12 Metros in November",
-    "source": "MyRadioLink.com",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNamFqSTZRNk1kLUhkTmtTUV9qT09SVURZQ1hNZXpaT2JKdVE0dW8zU0JzaENHVVVhQ2tWbTlleTR3S19uempSSTZ4eF9KamxtUGhOWHR0VUtTdzVxSjY0XzRTNHl0X28xQXVMdE44U1lUMGJJZjRHd2JETHUzU1IxclB3WURCVEFzYVNINy1HQ29zdUlQRnNWZzZRVExRMERTQzFRQl94bGJQal9fMjFN?oc=5",
-    "at": "2026-12-24T22:36:48.000Z"
+    "title": "Cyber attacks delay critical unemployment checks",
+    "source": "NBC News",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTHVmdmlzMC1XTDFSWW1xWkNmQzdSa2tiVERTWGJhbVpkMDgzcDc3ZWpxMnpTb3VrVlpfbTlPWjI5YThCR0VOOW5DSHJveW9KVjdGcTFBcnpwY05NMllITzN2T2tMaUtnQTNFOHFWeTZHNWE2R3ZtQ0lyZVlhSXJCTU1FN25rWmJNaG9BS19FQ04wYVNUSnV4X05OUEstVWJsX1FYTnJSbw?oc=5",
+    "at": "2026-12-24T23:54:48.000Z"
    },
    {
-    "title": "November Unemployment Numbers are Out – City of Sheboygan is Exceptional",
-    "source": "WHBL News",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWUNwWjRkZzlrZE5VRkFER0E3cG1MM3Q5emxrTFRiQUQ0QU4tRWItakxpNUphX0ltSkxLSWZJaWkyRHNERHQyNnQxX09pRm9Va2Nac1BFRzh5SWlwa3Bnay1lTEJfUmJtNUd0c2ptLWRVNUtad05oV3ZvYy1lb1RTRHl4VXJtN240UEJ6dWx3YjE4ejcyUjVyQ1RxUHJRQ0pl?oc=5",
-    "at": "2026-12-24T21:31:43.000Z"
+    "title": "New Layoff Data Show Job Cuts Down 41% So Far This Year",
+    "source": "WSJ",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9tRUQ3eGRWZVptRTlGZFB0TlFkS2dtWEZ3Tm4zeDBYeHFOQ1dyUm5nQ2J2TmtNWERob2s5TmlMQVg1aXNFaC1tSk5abVNKOHpsYXQ0bTNRT01ob3Vsb0lqUVNldDJEZWVrMzctdDlhSQ?oc=5",
+    "at": "2026-12-24T18:39:16.000Z"
    },
    {
-    "title": "Alabama’s unemployment rate increases to 3.6% in November",
-    "source": "1819 News",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWE1ZNzRZXzRLS29vNFFMd1owbXNsal8xbm9IWjFqZkluZnU4Ukt0MWlKQ2tvYjN0SmN5N1QxUVBpWk5BQWtGbjE3WGlWbkFNYnRPUXpJV1F0bHVZTF9CS3dkdDlqSGEzSjJyeWJpelFEMV9WZm1mYTUtVzMxZW1NTGNQaWU3X0Vkd09qckcySQ?oc=5",
-    "at": "2026-12-24T20:15:00.000Z"
+    "title": "China has 16 million one-person companies. A Stanford economist says the U.S. office is safe, for now",
+    "source": "Fortune",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSlZaNTVkTUxrdFNlSGlvcWR1T3hRS3l3QkVzRURIdkM0ZEZMcU04VzAtZWx4YThvTmdWdGRJOU8wZUJXNVhCUklXcXphZjFhQTk3ckMtak8zQ3BnZHpBejh6cFc4d1I0bDZNMjVLWUs5dnBVYmpMVGl4N2pSZXJwNHpacUQwWHA2dklr?oc=5",
+    "at": "2026-12-24T13:00:00.000Z"
    },
    {
-    "title": "CT Labor Dept. Says Payments To Be In Bank Accounts Monday, For Some",
-    "source": "CT News Junkie",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOX3piZUk3ZjlfOThXcDhCNk5EZ19Bd2Fmbm1MeWNtWkh1dUwtTm0tOEdQNjJVT013dkNRTnVrNVYxS25PR25RZGU3S1JPdF8wTGpVZ0h1YTIwRVNoVkJRY2M4cnZYTHhTV2Y0aHBEaTBWLVpDcENTSHVkZXNCVXJTb202em1qdEhXOTNJRGxFZ1V3RFBzaFdubjF3ci1jcWN6dWMxdWZB?oc=5",
-    "at": "2026-12-24T20:04:10.000Z"
+    "title": "Florida Officials Prepare for Mass Layoffs After Property Tax Cuts",
+    "source": "Newsweek",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNTNGd05KbFBCNGxRc1E4S1RSU1hOaFRGWFB1ek9RbFhJUmVmN1JkVVNwcnlud1JkOXp1a2duejJlV2ZqMFV4SzdFdHlJTXVySTJwTFUyRkFCSm1WM2NfR05wMzh1eVdPdXhXVWk0UUc5YmpZSC1Hd2V4ZW0tUmNDWUZnVzBKS2tHWm5TZ2JPclFLQzZrdjdta0FyS0tPZHA4YXc?oc=5",
+    "at": "2026-12-24T10:00:00.000Z"
    },
    {
-    "title": "MD Launches New Unemployment Portal After Cyberattack: What To Know",
-    "source": "Patch",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZGh3NTN1RTd2Z3VVcmFFcXVzNkZaYmx3eWVNYWU3dWp6NDJobHJPRE1Hc2w4TXFKUTdtWXlPN3FtMHotR1RXLVN4bUtHS29JU29uWDdlM25VTXZOb3M2TTlyWkZlVW9haHl6OGFUTzFaSmZULXg3eTYyeGdOaElUQzFHZFUyZ3JmODF6ZGFKUTF6U2VZMWoyWkZaUEtTczROQ3fSAbcBQVVfeXFMUEFySF81VXpRMEpBeXdIV0hoSkdreG44NTlKNWRIWGJ6VTE0RjlWcEtPSnhwNlBOZkNvNklYb05SRHM3c0NpdXRKWTBjV2tVWTZOUHFkNmFtWFpIcy1lQnlTb090OUdqSEpEX2E0RTZsaG5xWDRNMVBhMG9vTzNzc1BpSjVRd0xiNTMwMXRkVFU0ODJ5NEszOVBZTk5neUlrMmdmdzdRTEpuUHp4enFBMGNKaEdMSXNr?oc=5",
-    "at": "2026-12-24T19:39:07.000Z"
+    "title": "Baltimore steps in to help families facing delayed unemployment benefits",
+    "source": "CBS News",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcXdfeU9kZU84eFpOWVF0OVd5U1I2LWhGQnpneHFNTENVbzhnckpQSFgybTVNWF8yTUJTaVJoQ3QzLWNISVlPZDlxaVR4azJZSy0waWF1b3NzMkNybE91X0JiS3hzbEdIQ0R2UzloRVR4WWVBZEI0b0owb1lmX3k0ZHByWFVESUlOVlYzUkxzaVJpbjJRa2JqQXFpYlFycUhMQURBbXluSVFXQQ?oc=5",
+    "at": "2026-12-24T03:00:15.000Z"
    },
    {
-    "title": "Maryland unemployment outage enters third week with new claims still blocked",
-    "source": "Baltimore Sun",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbHpYbThadHBYRXdyYVRRTi1jOENjcElyZ2dkRjNHaTFFZzRMM2R5VDg5SGtSQlBZVEZhWENWSnNwTy1URy1IQlRXYVVTb3V1Rkx0dGZTSjdSSlhFdU9tQ2FvZlpZREI3S2ItSGhVNDdtSUFnREFJaC1sU2t3TEltenM0UkQ?oc=5",
-    "at": "2026-12-24T19:28:35.000Z"
-   },
-   {
-    "title": "Most Georgia regions see unemployment drop, Labor Dept. says",
-    "source": "WSB-TV",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTWFTYTVzTi1QOWdlUUlKWmFjU0tHRERHc2REaGNZa01HMWdVdDRTN1Z3SkF1clNTME5IQVVYNUNZeXRWNWZGUXE2VXk3Qkt1QVMtSzk3ZElENUpOUUt0RVpHNGhIQS1zZEp6bUFXdHNWUWFGbXZvVzlzT0RVNVJHM2lONHEwZGdwOERTaHZ6X1FWUzdPVHJscVJhUUxENnBERTZwQU53QVBENHNWOWRPTUtOU3BoaDB6ZUJR0gHPAUFVX3lxTE9Ic1hIVlpnLThheUd1OThLa210NDNNVy1UcHBuNlNtc1c3MnZhT2hCMTRJdDZKZy1QbE1acHFlTlZzY0xjRXI1VEJDeW9wRkRJQ3lYNS1YdEZITDBaUmhnclZpRnNtaFpFX0NWT1VFaW5aOFNhejNpSE5oaUZ0eE1ua1BQTGI1YURYcndISElDNU0yQzg1aWMxdDFWWU1vZzM0THFYdGEtamtDY3BpU2hkdlV5aWlfbWFIS1otTUx6aGhySFo0OFctdW93bmNVQQ?oc=5",
-    "at": "2026-12-24T18:55:06.000Z"
+    "title": "Entry-level workers are already feeling AI in the job market",
+    "source": "NBC News",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQk1iZ0lpUm1kTC1tYk1WMkJPU1MtUk1oSTJzbGJOU3Nvc2V0dk9Zajhkbm5EaGNMZE1PeWxJUzlYY2swYUt3ZGFfamo4ZDJMMWZWXzVFODdpV3VHaDdrQ1FFOEhBYkxtckVXWXJIdVUweGNvRHZoaS0xakZnYkNPV0Ezb3hyZw?oc=5",
+    "at": "2026-12-23T17:30:23.000Z"
    }
   ],
   "debt": [
    {
-    "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
-    "source": "CNBC",
-    "link": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
-    "at": "2026-12-22T02:48:32.000Z",
-    "image": "https://image.cnbcfm.com/api/v1/image/108072563-1733499230878-gettyimages-2188546807-14.jpeg?v=1735836712&w=1920&h=1080",
-    "desc": "With households saving rather than spending and businesses reluctant to borrow, investors are increasingly channeling excess liquidity into government bonds."
-   },
-   {
     "title": "Treasury Yields and Equity Valuations: Three Signals Investors Should Track Into 2027 (TLT)",
     "source": "AlphaStreet",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNnplMFJPTjBPdVVtTE5WbzlPTURPSXN1SjhZN3p3SlRLX1VkWnRpQWZ2RWI1c2ZOYWpQLVdzSDJKR2R3a2xQekttSWtEaE1NOGlIanNxZEN0MUVKdW9fVmV6TDlTdzNCRHNEWW1NaUJDMHRGTXJPSWl2RTlETnFGcTJMVWcyRmI5Q1VRYzNRMlVnMFpTdzF4ZVlDU1YyR1dQOHQ4c0htMUZMYkxFV1VoWF9lSTR2ei1qdnBBX2U4c9IBvwFBVV95cUxQNnplMFJPTjBPdVVtTE5WbzlPTURPSXN1SjhZN3p3SlRLX1VkWnRpQWZ2RWI1c2ZOYWpQLVdzSDJKR2R3a2xQekttSWtEaE1NOGlIanNxZEN0MUVKdW9fVmV6TDlTdzNCRHNEWW1NaUJDMHRGTXJPSWl2RTlETnFGcTJMVWcyRmI5Q1VRYzNRMlVnMFpTdzF4ZVlDU1YyR1dQOHQ4c0htMUZMYkxFV1VoWF9lSTR2ei1qdnBBX2U4cw?oc=5",
-    "at": "2026-12-24T21:25:56.000Z"
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxON2Q0NTVQeUpsU1kwYVpUUVNsZmZsZm5UOTVVRHhjMk5XZjV3b210aHAyN2EzSloyUkdHYUpVU0MtWG84Q3dCQThxVDZ3VGtRYUh4aXpzOUNFdGMzT3ZnQTRNUHc1bmpITVNjY1J2RnJqVmQwYnhFM09KdkpkRG9TMHdOUjVsbE9YeUtoMU9fbEgwWURvSWdSQVdNUlpnYzhuODhyWERTaDFmaTRNU0dJWG4zM1NmZlBQQ2fSAb8BQVVfeXFMUDZ6ZTBST04wT3VVbUxOVm85T01ET0lzdUo4WTd6d0pUS19VZFp0aUFmdkViNXNmTmFqUC1Xc0gySkdkd2tsUHpLbUlrRGhNTThpSGpzcWRDdDFFSnVvX1Zlekw5U3czQkRzRFltTWlCQzB0Rk1yT0lpdkU5RE5xRnEyTFVnMkZiOUNVUWMzUTJVZzBaU3cxeGVZQ1NWMkdXUDh0OHNIbTFGTGJMRVdVaFhfZUk0dnotanZwQV9lOHM?oc=5",
+    "at": "2026-12-24T22:17:09.000Z"
+   },
+   {
+    "title": "U.S. Treasury Yields Decline Following Mixed Wholesale Price Data",
+    "source": "WSJ",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV3lGU1JPY1JHd3JVc2Q4dDM0RXJ1UUR5WmYxS0VkNWlJaVVscXpCUy1ZTXFQczJEZnBkTEhtUF9Yc2R4S3VaRWFocFhBcDI3ZE9OSTByVUl5TmcydVRKcXdGUUFIdU9fOXRPRUtDdlN3aEtIY3ctNjMyem1MWXhtSGFNUlRFVTdCc0JUeUhHU3VoSHA3c25MTjV1TXlJa0pwOE1tbjVvWjBDb3lYN2hiUEV6NUg?oc=5",
+    "at": "2026-12-24T21:58:46.000Z"
+   },
+   {
+    "title": "Canada’s federal deficit narrows to $11 billion through October",
+    "source": "Rich Picks Daily",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQR0hrOWlvVEtSRVk4UmFMQXJMWDItNEdfN05aaEUtM3pQSDdoMUtqT2d6YW1QOXBXbndRcEltbGd6b3NPNFByQW5jdzBNN3BQd2tUSWZsZXJEMWsyQ3BBODc1dk9GcFpZQzRVMHlYSFhqV0ppMEZXTktUVlFhNzl6NXFjc0ltOEt1Q2NZSw?oc=5",
+    "at": "2026-12-24T17:00:00.000Z"
    },
    {
     "title": "Federal deficit down to $11-billion for April-to-October period, Ottawa says",
     "source": "The Globe and Mail",
     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQWtiUFVlVFRDS0gyM3RwRFFiLWZRVE9Ba0NTTzVwSGdhd2l4LVpXWHo2LUg1TUZfUDlPa1R6dlE2dHA5TkJ6Y1N5ODhqb1hfYlVLWHVOdmd1S3V5dUhrdlBFbEN5V21NZ0NSUjlCdURTbXQ3ZGpRZDB6XzYzZXIzTVVmTFdPVEllYk9mZzAwMW8?oc=5",
     "at": "2026-12-24T16:28:55.000Z"
+   },
+   {
+    "title": "U.S. Treasury yields little changed as inflation remains firm",
+    "source": "Rich Picks Daily",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZ09POUtIamNPbHhQdmpVWG5xdzhQZ2U4S2tUeXJrQ1FrV2Y2b2FRZklxRVdvY24zS1hQV1BHbnZnSGZSVDJVZVBQMDVHM0pXSDhqQ0hYbmJ3NXhKUklhLXlxUGUyQTY5SUg0TWhaZFRVc1pJUFBHbDAyMnQweHFCdUhBVUlwdTNjc1E?oc=5",
+    "at": "2026-12-24T16:00:00.000Z"
    },
    {
     "title": "Interactive Spend the US National Debt",
@@ -5611,18 +5615,6 @@
     "source": "Moomoo",
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNHlncF9mNUxiWTdMNmVyaVdKa05XLWozZHg4dy1zblhVMXJodVVfLTZnYXZydEVZX0U5WDQtcjMxS1ZjWThJdkt2anYxRGtBMkpINUtPVy02N2V2Y0pMWjVjak1YTVNvalI5bWhQemM2Rmlkb0p1cTZpTmtwNmQxOHNveUhWakRXR190UnI5djJHVFBHWG1iaVRZWEJMQVJjSzVQWXVrVGQyZw?oc=5",
     "at": "2026-12-24T15:07:04.000Z"
-   },
-   {
-    "title": "Treasury Yields Hold Steady With Rate Hikes In View",
-    "source": "Finimize",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQ3VrTFBfV0R6ODhGMUM5Z19lTGdFNE1WU1lGZUc0QTRhUks4MWJRVjZpMjZpd1M5d1UwdFBEaTROdXpwdHhEclhUU1hoTTNCYkRvczZnR3hUX3JMREgtVE5pTTZKcVpZWG1WLUNLODdlMDNPM3dWVlhfVm5nalJ1bF93Skl6ekE?oc=5",
-    "at": "2026-12-24T14:53:19.000Z"
-   },
-   {
-    "title": "US Treasury Yields Remain Elevated as Bond Investors Demand an Inflation Premium",
-    "source": "kalkine.ca",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaDlQY0xqRlo3WDFCMlhJMXZEbEI3NDV1U3M3Tm9pVWJ0UUhrTWRTOG9RTTZFSFRpYXVTV3BEcWs5YVRjbXpTU1FwcGg5dWpIMnduOXNZVjNFMV9HRFdRUmE5cTdVZVhLMzVVaXJ3Snl1MTRkenhEOEJDalJoelVONXNPNENxWEFzeGxJMG1VVnQyOWgyVTQ2aERqbl9xZjM5eFBkajdwZHp3ZFNrUTJheTdIN3VPY3dt?oc=5",
-    "at": "2026-12-24T14:20:00.000Z"
    }
   ]
  }
