@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T05:55:42.884Z",
+ "updated": "2026-12-26T13:07:32.262Z",
  "ticker": [
   {
    "name": "Mortgage, 30-yr",
@@ -5311,12 +5311,20 @@
  "news": {
   "top": [
    {
-    "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+    "title": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
     "source": "MarketWatch",
-    "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-    "at": "2026-12-25T20:30:00.000Z",
-    "image": "https://images.mktw.net/im-88436405",
-    "desc": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses."
+    "link": "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories",
+    "at": "2026-12-26T13:01:00.000Z",
+    "image": "https://images.mktw.net/im-54187033",
+    "desc": "Nvidia and Micron are poised to lift S&P 500 profit growth for one more year. Then come the tough questions."
+   },
+   {
+    "title": "From AI crash to El Niño: five threats to the global economy in 2027",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
+    "at": "2026-12-26T08:00:16.000Z",
+    "image": "https://i.guim.co.uk/img/media/e304922b1742f8abb9512b6c85d484878c2dd647/667_0_3333_2668/master/3333.jpg?width=700&quality=85&auto=format&fit=max&s=d8e04dedb33129ac1e19fc9de5c3880f",
+    "desc": "The world showed more resilience than expected in 2026, but a range of forces could upset its stability The global economy weathered a tumultuous 2026 better than feared, buoyed up by the AI investment boom. Here, we loo"
    },
    {
     "title": "Diesel prices dip below $5 for the first time since July",
@@ -5343,14 +5351,6 @@
     "desc": "As holiday spending wraps up for the holidays how does this year match up to recent years and what does it say about the months ahead?"
    },
    {
-    "title": "Western oil firms’ profits likely to top $200bn this year amid Iran war",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/24/western-oil-firms-profits-iran-war-oil-gas-prices",
-    "at": "2026-12-24T07:00:55.000Z",
-    "image": "https://i.guim.co.uk/img/media/ae268c045247b0d1c7040c9df0ee085080baf8aa/909_196_4499_3601/master/4499.jpg?width=700&quality=85&auto=format&fit=max&s=d7b51c27f5478eb34b6f5b1041852ab4",
-    "desc": "Eight big companies expected to make more than double last year’s total after huge rises in oil and gas prices Western oil companies are expected to amass profits of more than $200bn (£155bn) this year as a result of soa"
-   },
-   {
     "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
     "source": "CNBC",
     "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
@@ -5359,12 +5359,20 @@
     "desc": "Economists polled by Dow Jones expected November PCE inflation to be flat month over month but rise 3.7% year over year."
    },
    {
-    "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+    "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
     "source": "MarketWatch",
-    "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-    "at": "2026-12-25T20:12:00.000Z",
-    "image": "https://images.mktw.net/im-85577589",
-    "desc": "“Her employer does not offer any retirement plan.”"
+    "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+    "at": "2026-12-25T20:30:00.000Z",
+    "image": "https://images.mktw.net/im-88436405",
+    "desc": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses."
+   },
+   {
+    "title": "From world-first teen social media ban to AI-fuelled cyber-attacks, Australia faces 2027 in tech turmoil",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil",
+    "at": "2026-12-25T14:00:54.000Z",
+    "image": "https://i.guim.co.uk/img/media/ec5ab098a009cfc494078bde569d8390feed7a99/332_0_4343_3475/master/4343.jpg?width=700&quality=85&auto=format&fit=max&s=3b74ca7afe1061cf17a905ae93b20ff6",
+    "desc": "Datacentres, smartglasses and teens dodging the social media ban have kept the government on its digital toes this year Get our breaking news email , free app or daily news podcast Australia earned a reputation globally "
    },
    {
     "title": "Democrats question legality of Social Security email to retirees",
@@ -5389,14 +5397,6 @@
     "at": "2026-12-24T09:46:41.000Z",
     "image": null,
     "desc": "NPR's Leila Fadel speaks with economist Fergus McCormick of The Conference Board about the increase in holiday retail spending at a time when consumer confidence is low."
-   },
-   {
-    "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
-    "at": "2026-12-23T14:22:17.000Z",
-    "image": "https://i.guim.co.uk/img/media/fed1b8509ba0fb5ccdaf8d5a2391fe3ddaf2fb10/164_70_1288_1030/master/1288.jpg?width=700&quality=85&auto=format&fit=max&s=872602ae3d39f5567b6f21af7c80e4fe",
-    "desc": "Brent crude slips about 3% to $91.01 a barrel, bringing five-day run of rising prices to end The price of oil has fallen after Donald Trump said there were no “immediate” plans for US military action against Iran, and th"
    },
    {
     "title": "States launch home energy rebates after hiatus — some consumers can get $14,000 or more",
@@ -5425,10 +5425,22 @@
     "desc": "“I have no other income beyond Social Security, which I started receiving at 62.”"
    },
    {
-    "title": "Today’s Refinance Mortgage Rates | Rates Chart",
-    "source": "NerdWallet",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWlF1X1h3N25UOUQ2SXphbHpiZXlHb1l4eWdZOFhvT1FkTkNFNXVtc1pOVWhPRGNoYlJzcU1yZVp6NU83VUtoY3kzODItcDFIRWIta241QVFiNUc3dkdwOV9ydDlHWHhBWnBkeTlMQzlJM3YzY3c?oc=5",
-    "at": "2026-12-26T03:22:16.000Z"
+    "title": "Comeback Kings: 9 Cities That Felt a Housing Market Rebound in 2026",
+    "source": "Realtor.com",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE50UVZ2d1BYcWpMb0FsNXo0eXR4OWJ2RUhnU095ZGxnVVlFQS1OUkJncXA3U2h3WW9RUXpUdVFGdkh4aTBKaUNmZlBaT0tmZ2xHRktVZExPd1k2b1dhbC1TS29JaFZzSkQ0NGwyekVZb2NBNndEdzZzNDdhZ0lrUQ?oc=5",
+    "at": "2026-12-26T12:34:00.000Z"
+   },
+   {
+    "title": "Adjustable-rate mortgages return. Some owners could see payments jump by $1,066 a month in 2027",
+    "source": "Fortune",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMHd0bEVrSDVHd0VrVXFBMXNSck9QRzdKZjgxbmhaT1ZGZHR1aDJTNWU5UllXSGZ4ZERGRlI3NDBRekYzZkVQdmtzMUR2T0YxM1p2aElfNG5KZFhFSUJmaG9aYXZLcmp0eXF5RzY3UGx6NnhTS2lNSFBtSy02RVJiU3FPU3oxanBVWVZLRA?oc=5",
+    "at": "2026-12-26T10:32:00.000Z"
+   },
+   {
+    "title": "Will House Prices Fall in 2027?",
+    "source": "Newsweek",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9IYWFXUFVJQmVTUDZOd1Z0UGk5WFBza056b1lMSDR6RndIZnVxOHllYlZZSDV0bWdYLUlmTWZRdWdINVVRRWNfaEh6NHpKY1RlZVk4REtrN0V5TmFRTlRlOFVleW43aHd3ZkNFdjVOLWh3Zw?oc=5",
+    "at": "2026-12-26T10:00:00.000Z"
    },
    {
     "title": "Millennials are leapfrogging Gen X in the housing market — the score is 921,666 to 214,458",
@@ -5447,18 +5459,6 @@
     "source": "Quartz",
     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5tWHlfRkktdGxEaEc3WHphNXhyMnp6am9WZXJFZ2tXRktXbnZzSkNKSW5DU1BjTXJGamVIUXRseDJIMDZxT1dORk1uNmpoRHp3S3NDZWw0N3Vnd3FvVUxzcU5IQlNVUktOZTNTMEJn?oc=5",
     "at": "2026-12-24T21:31:34.000Z"
-   },
-   {
-    "title": "Mortgage rates inch higher above 7%, offering no help for home buyers limping into 2027",
-    "source": "MarketWatch",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNN1o4SnRfZUZxYm5nVVBUWEVEbWUxWXp2YTFhUEhtQmtEWmxfd3JwTXMyYnF4S1l4S1BkWjhndGNOb3pNbWhiUVYwZ1FBNmlaWnVKYjFpdTJoUjRjaXg3al94ckZOS1o1VWF2NUxxRkFWUkRfS3g1VEkwdjhVOTVJclNBMG5NQWpucFRST1VpZ0g5NjFEWVNwY19aUjNEYkNhMXJKaGN3dzJNbm5NdHdzWFZBX2FTMU1iOVkyaQ?oc=5",
-    "at": "2026-12-24T17:53:00.000Z"
-   },
-   {
-    "title": "Mortgage rates inch higher, offering no help for home buyers limping into 2027",
-    "source": "MarketWatch",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUVhVZVFxTnRXYWo1WFlITkpCcGRCSk9ibWozUUhpajRuZzEtekhwNFF2eHQwb2ptUHBGbkh0UUpaMXpWbU5PSV9BOTR6VG1heV9rMmVpa1FaUWRtLTZPQlhvbW5McUJ0b3VrWDZ6N0daU0F2OFRBV29kOFdUVExvTF9DQjMxblVZb1F1SV84RU1oWFhXZHYxS1RvSER1T1o1SUhCNWprWEg5aDJhZGNXVWFOYWd2SnVHUjB1bmpCelRhc0h0c0RCQnJfcDhPYndLaFh6RGNB?oc=5",
-    "at": "2026-12-24T17:53:00.000Z"
    }
   ],
   "inflation": [
@@ -5503,71 +5503,99 @@
     "desc": "Brent crude slips about 3% to $91.01 a barrel, bringing five-day run of rising prices to end The price of oil has fallen after Donald Trump said there were no “immediate” plans for US military action against Iran, and th"
    },
    {
+    "title": "Food Inflation Stocks Investors Are Watching Before Crop Costs Rise",
+    "source": "Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUVpTNjJRb1N2ZkRJb25fS0ZLd3ZlblJRSDVsX25YS2F2TnJrT2lOOEtGYW5YcFhBOVA2d09KdGxGQ1N0V3FXRlF6X0ZEaGRYRl95QjZRcmt5RGZMcWFMTXpxTmJmTGtial95UXRoRVJIei1VWHBwY1Ntb1RGbEV3ZVd6UWhkMzNlbnJVRzFrR1VNZm9qVmF4MVZ3YmY3VUFIWF9TNEhRWjI?oc=5",
+    "at": "2026-12-26T10:07:04.000Z"
+   },
+   {
+    "title": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight",
+    "source": "AP News",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWTltYVpidEhHVVVlSkFIZTdIRktDSkxBbUxnaFRfTWtabjVJTUxqX1hxMmNhcjM4QzJNQjVRMmpRVlBENEd0X0dVU1dfWTJMLWplMFF0bWVveUlHYk90NFlxNEJYemF4YXF1VHZuM1R2OVNreHdiVUpfSDNDT1FCX0VTenNMbndhX3pQRnFJQlFXMm9XNU94bUczQ0FpbnY5MEZTNUxoczM?oc=5",
+    "at": "2026-12-26T09:00:00.000Z"
+   },
+   {
     "title": "Donald Trump Just Told the Fed, \"There Is No Inflation,\" but Economists Have Linked 2 of the 3 Biggest Inflation Drivers to the President",
     "source": "Yahoo Finance",
     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTEFfcTd2Nk1nTlJITHRCS01lWk4zVEo5b0JVOXJMcll6T3MxNjRDc3RHU2c5cFQ2NzJ6WDg1LXZIZ3dzTGlHZ2VfaWIyNG1HT0Z0SHJjRGFiV2poY1ZwQ1ljSzMtUVBtZUJ3VWxOOVBGTmI2cjhGS1h5SG9oNDN2V0dVMXNXdE9mdXdCMmFiR3dJMFhCcEE?oc=5",
     "at": "2026-12-25T09:26:02.000Z"
-   },
-   {
-    "title": "Will America beat inflation?",
-    "source": "The Economist",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWUt5cm9PbHpKMFR6RUJUZ0syTmJnUGd1cDlXOF94cklkUXBZRjZJTmNjQlloSkFjaUFReG1wSlhUV2w3c0M2UFdUZHFRZHM5elJobW53ZmpDUWpVblNycFNtWHNqVVRJQnhyMzVSRVFMaWtVOUVLOGF5RkthUzlkUHl3VjhkcGptYWhsRTNveTQtY2I0Yzlv?oc=5",
-    "at": "2026-12-25T00:00:00.000Z"
-   },
-   {
-    "title": "Core inflation in Japan's capital hits 1-1/2 year high, cements case for more BOJ hikes",
-    "source": "Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSEJJOVlfaHZPS0tDRkdlWGp1a3NITDVWRGtrUFVJUEhhNVRNUHlpclNvalF4WkdySzdrWDVScjg2M3V1RlVYSlAxSUNkeFZZSFJfOGpLanY5NTltd2FaRlJkOS1Mc29xTjc3WS02VlVPTmx3VVJkWDZqVW9hMnV2eVdCTlhLUVk0REpNSW03NUpTbHZRc2lSd2NxdGlRc01wSGh1dU5nUUlfNDFLNUlvWmF0SjJYRWhQZ3c?oc=5",
-    "at": "2026-12-24T23:40:00.000Z"
    }
   ],
   "jobs": [
    {
-    "title": "Trump says a shrinking US population is a ‘major win’ – but it’s bad news for jobs",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/23/trump-shrinking-population-immigration-jobs",
-    "at": "2026-12-23T11:00:31.000Z",
-    "image": "https://i.guim.co.uk/img/media/91f36547f296b269fd33d104c0bd27ef66827b23/697_0_3748_2999/master/3748.jpg?width=700&quality=85&auto=format&fit=max&s=f91c0c104ae1f46a2c62fec83514246b",
-    "desc": "The immigration crackdown has stalled population growth but the evidence suggests US-born workers will not benefit In 2016, when Donald Trump launched his first successful run for the presidency, Joseph Chamie, a demogra"
+    "title": "State unemployment falls in 2026",
+    "source": "AdVantageNews.com",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYVhubHdRMk9YWG9oREpEUGhqem9MVXBPOWlqMW1hU29WZXh2MUZZTUZyR0w2Q1pHcFNkdWlaS1g2MURMV1ZsS3h2aFRPWUxON0p2N1BNbzN5Mm5YZ0hFWXVmSHdfYnVCUnMtOW1TV2E1bzlCUnhUaG03d2Rlek5hb2gwbHVzakRhYWdmRjA1MEMtZkVsdWNwY1FDdks1aVA1eUpJeEtUTzlqSHdqZVpVVUs2N192SGE2TVlfTm4ySk8?oc=5",
+    "at": "2026-12-26T12:00:00.000Z"
    },
    {
-    "title": "From AI to unlimited PTO, why some tech workers are thinking twice about taking a vacation",
-    "source": "Business Insider",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPc3owb0w0U2hzTWZnWnc4TGpyQ3VGektVenpvX3N2X2doOFVWOXZnVFlIZzlTQUxORHRrTzBTM2hoNjdxMDc2Mmxrbm9zcl9OUjVvS2FFS1ZFSjVEekw1b09SZXpnajVYb0ZVdHMtT1NyZ21NWlRqd3RaYlRvaUMyUTRiWS1MNnhPUnc?oc=5",
-    "at": "2026-12-25T10:34:00.000Z"
+    "title": "India’s Unemployment Rate Drops to 6.57% in January 2022, Lowest Since March 2021",
+    "source": "Tatsat Chronicle",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcWNKYmFsU053MW9hUTRYalptN2RnSjRQTnl5T0JUZloyX2ZSbVZRSDJvWWdoY0Z0NUlZRFBMU0RKR1hBdHdlYklJeGh0OUNHdVdFbEdFZmFvMFlET2dCQnN3ZHh1MlFKXzVOM0lNOTd1b1BsOElsQ2huUkNkcXk5ci1keUFRWjNndXFpOWdmbm5iNUJwa3ZLTG55LVdkdjdVckZtZzZrSHNSVXRvMmRObEw0OWs?oc=5",
+    "at": "2026-12-26T11:21:39.000Z"
    },
    {
-    "title": "Cyber attacks delay critical unemployment checks",
-    "source": "NBC News",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTHVmdmlzMC1XTDFSWW1xWkNmQzdSa2tiVERTWGJhbVpkMDgzcDc3ZWpxMnpTb3VrVlpfbTlPWjI5YThCR0VOOW5DSHJveW9KVjdGcTFBcnpwY05NMllITzN2T2tMaUtnQTNFOHFWeTZHNWE2R3ZtQ0lyZVlhSXJCTU1FN25rWmJNaG9BS19FQ04wYVNUSnV4X05OUEstVWJsX1FYTnJSbw?oc=5",
-    "at": "2026-12-24T23:54:48.000Z"
+    "title": "Oracle Layoffs: 41,000 Employees Could Be Affected as Tech Giant Plans Workforce Reduction",
+    "source": "Sakshi Education",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQR1U3R0hXMFpsenhVVXdOOENkbFFyU2VWMlB3VEVKT2NBMU1iQnowdkJLMHNOdTdaRzI3TnR3ck9PTnFzb2stOGRHOXYzWTJudFJtZlNkejlreERaSXQ4aWJWR1Fnam5xczk2OXB4VUhmTE8xSmhFVUJlU3ZMVW56V2dvbGhCUGd6R0loaXJvSDg4REpaRndubW8xQnBIb3ZocTlMaGZTbXlnRnQ1LTk5blVBNVY3TDJaeVdEZ3k0dElFX2tlRlNsV2h5V0paM1ZOZms2U2lxX3RKa3VY?oc=5",
+    "at": "2026-12-26T11:03:40.000Z"
    },
    {
-    "title": "Economic Update: Population growth’s impact on unemployment levels",
-    "source": "Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNUs4bTNpTFN6SDBqNklmSWlhN3NtYmFscTRuMERSRURsMWtIZ2gtdTZIZEgwSHE1UE4xM1R4Y2xicW4yTF9PWEhTN3FwMmlncXk2Mkc5OFA5QTFLUXVFZ1dDMUFhRWZ3SjZwdkhBSHJrSGYyU0lBellpMWFLV3JoSTlIWjNrY0dMc3NfcEhSM282Wm9MUk9MZGNsSDEyWnh1WVJRN2tYbw?oc=5",
-    "at": "2026-12-24T17:30:40.000Z"
+    "title": "Gaming Industry Suffered Nearly 14,000 Layoffs In 2026, 211 Studios Closed Since 2022",
+    "source": "Tech4Gamers",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8zMGljUVctWDRYWWtiSVRoNEpCdnRHS3pvNnJQT1NOX0hMVl9SUWQ1UGUtWVQtckx3N09Pc2hwcnJCbjI4Rm9lWUtId3lreG0tY01waUNGMmRmNzVlYXdxTmpGZURmTXJ1aVNoOHBfQQ?oc=5",
+    "at": "2026-12-26T11:00:23.000Z"
    },
    {
-    "title": "China has 16 million one-person companies. A Stanford economist says the U.S. office is safe, for now",
-    "source": "Fortune",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSlZaNTVkTUxrdFNlSGlvcWR1T3hRS3l3QkVzRURIdkM0ZEZMcU04VzAtZWx4YThvTmdWdGRJOU8wZUJXNVhCUklXcXphZjFhQTk3ckMtak8zQ3BnZHpBejh6cFc4d1I0bDZNMjVLWUs5dnBVYmpMVGl4N2pSZXJwNHpacUQwWHA2dklr?oc=5",
-    "at": "2026-12-24T13:00:00.000Z"
+    "title": "Mass layoffs and emotional goodbyes: Texas media's wild year in review",
+    "source": "Chron",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdFlNbk10SHFVcXBza0ZHeFNfUG8xMi1OLVk4S3cySXkyLWZFMkNXQVlDVlFaVVBwMWNPRURxQ0xrcDB2dTY3MlJFX1Y0NTBvYlM0a3BTYWJicWZiWjdLTHloMWJvQzNrUVl2WEVVWWFmc1pyc014VW9iRFVmNlhMcTFUZlJRUHBlWWJybTEyMTc?oc=5",
+    "at": "2026-12-26T10:03:53.000Z"
    },
    {
-    "title": "What to Look Out for in Economic Data This Week (December 28-January 1)",
-    "source": "Kiplinger",
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1MeVNwMVVnVmhvRWo4b0N4WkhCRXQxTVRtb2ZmTWhCSmd4eERsN3Nfdllwejg0eG5ueFFCRUdPTzVUaXh4dEFZaWJqN3FFZnlFWTBlZ2ZvVkFFRzVScTR3TXRhZGl6MHp2RUF1clppVDRvR1lveC1FaXNCeXQ?oc=5",
-    "at": "2026-12-24T12:11:17.000Z"
+    "title": "37% Layoffs, India Expansion, Frozen PERM: Why US job offshoring memo singles out Kroger",
+    "source": "The Financial Express",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRGxBVnJFUzFTVVpKR3pyaVBWQWszam82UzdUVWhVQUJFUmktRnljWDVGTDlvbkctblVDeFdhTW9MUkxVV3YzY0xKSTkwWkJmTnZYcXpuUUxtTkFZQlpEOHV0Z1F4aEIyOWllTlo4SGx0M0d0RURKOGJlZ1JHTlNGSUw4UlA4VU1QS1lsWnVBcmNyZXdYMGJLcmtOYXJhbWZUdnVPLVA3aFBiNENjSEh5OG9kVzNoeERyY1A1b2thRHM5bWlGTG12Y08zcEdlSUV2Z1A0MdIB2wFBVV95cUxQNTBPTzU4RXBha0hmYU53ZDBsLU1KVHpHYnNuSjlwc0k0YkpmWHJQSlc3ZXc2dWpWNndNOUM2Wmo2dWxsWTc0X3VJMUFoUnpCZFdDWWczek9takREYTJ0bDVOZzY0MU03aUtqS2tNRzUzYmZLeW9IWldDVDZnbmNQYkhpREx1QWxmY0xmZWhBNEliMHJxTjUtT01MNXFmMHpzcGlNbW9DU0FzQ3ZBY1RPYUxyMFBibktiVTExRG9saHZxekNyT3cwWWM0TGk3cjR2UVBrOENnN2RzSk0?oc=5",
+    "at": "2026-12-26T09:19:39.000Z"
    },
    {
-    "title": "Florida Officials Prepare for Mass Layoffs After Property Tax Cuts",
-    "source": "Newsweek",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNTNGd05KbFBCNGxRc1E4S1RSU1hOaFRGWFB1ek9RbFhJUmVmN1JkVVNwcnlud1JkOXp1a2duejJlV2ZqMFV4SzdFdHlJTXVySTJwTFUyRkFCSm1WM2NfR05wMzh1eVdPdXhXVWk0UUc5YmpZSC1Hd2V4ZW0tUmNDWUZnVzBKS2tHWm5TZ2JPclFLQzZrdjdta0FyS0tPZHA4YXc?oc=5",
-    "at": "2026-12-24T10:00:00.000Z"
+    "title": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight",
+    "source": "WRAL",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZWoyeHNJN2pHT3FKeXBjdWFydHhSeEpncjZ4NkhDTlNPTkY4V205OHVVZmxsVmdsb3hOWXN5dFNfVWVaN3dia2JQLTRiZVpLN1hYZmdMM0tFMWhHNG1GdDhXVTlhUjEyVlFsSXhTLXhCbzVaTzdZQ2c4X3RZMzdhSDV0eEFYbjFDd05HaXBJdkotMVhGdWJZS1MyWFUwbUZGYkNyMjg4ZXNDY2MtV1pNY1FEbklidTFQLWNVM2duckV4RzNFMDRGclF1dDU?oc=5",
+    "at": "2026-12-26T09:05:21.000Z"
+   },
+   {
+    "title": "AbbVie Layoffs: 159 in California Notices, 74 From Feb. 2",
+    "source": "FourWeekMBA",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPODRjbFFzeDJXZ3hQODNmbEtyQUdBcS1uN0NDeVZ3aE1mdXh3dXVSYk9CelY3V0hJNldSYjlNVzliNjhhdlpncnYwN1BkYnNCSlJja1VOLWJrQ1czajdiUE5wblRuUTVnMWtlZUNNbE8xZWl0Y0xsQnBhcXdCeWRJQzBRNTVGRjJRVTUxN0NRNkt4ZUVxRmFRSklB?oc=5",
+    "at": "2026-12-26T08:25:35.000Z"
    }
   ],
   "debt": [
+   {
+    "title": "America’s inflation alphabet soup is coming to the boil",
+    "source": "The Times",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPT1pwOUphRnFlZFljUmhhb1FiVnF2YllKX21Hb0gyUDJfYzFsSlVBTkVibU45QkdPUHBLRVhWOFhxZmozQ3dtS1VLOGtwZjNicDhTamlSLUZvTTVMX3pxT1lScEFnQjNOejdQWU1PckVMVDk5aWdBWjlWVGhYR1plbmFhWHpYN1Z1UENOTUlqWE9HZnJPUHdXQ2RKWWE2N0p0WGtYUVk4Zw?oc=5",
+    "at": "2026-12-26T12:00:00.000Z"
+   },
+   {
+    "title": "‘BEAR TRAP IN THE BEDROOM!’: Sheldon Whitehouse Delivers Blunt Warning On US Debt",
+    "source": "Oneindia",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSTFDd1JlN2ZVcFA4X1Y5cVE5cU1GMW11Y1liWU9LaDJfTFBqckdNeG9hNEp0SVk0RkJRZE9kZGllcmw3enVhQnV6YzJEcFBwT0JFSVh2X01FYkFRRUFwcnhkWFhMWVoyc0gxNzVwUmt2cGh5WUg3MkNTbXc2SEQ3MnRpaFhteThwYlk5Um9sMjlWaHB5aGh4UE9JRWx5bVlzTmN6ak5adFlGQi1KdEc3em0zTVI2U3VSSlpEcGtqZw?oc=5",
+    "at": "2026-12-26T11:04:01.000Z"
+   },
+   {
+    "title": "Gold Price Weekly: MCX Gold Falls 0.37%, Spot Gold Drops",
+    "source": "HDFC Sky",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbklhNlo2LVJ2NWw3c0JCSVNKaTNsVlE2enJmZ1A2Qmg3V3FJXzNrME5qeHBGSVdMVXRCcjNPeXpTOHgxMnZCQ29XSTBUOXk1TzU4TUdPVmlCMk16ZGllQlB3ZFlTT3NhaHRxbjQ2ZzhKMm9KekU5VDBMNzliQm9sTHZkX3hBeDZKUUppTGxBczRJRm5WTm5BcG85SF94emJFVDRhbFFfMTNTYzhQOWlmUGxJZkxuS1E1QlJOTlRfd0U4Q2ZIbEhwU0M5N3l5V0dfanV2alh4VFduZnM?oc=5",
+    "at": "2026-12-26T10:30:57.000Z"
+   },
+   {
+    "title": "U.S. Treasury Yield Spread Narrows to Two-Year Low on Prospect of More Fed Hikes",
+    "source": "WSJ",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdFpLSko1elFWcGx0Z2FKazVaWl9ad1FuMWhwaE9oclFaQzUtSkdudXhSUXR1eGl5SlkyUHRESzlBcFhaY0VicWViX09oLVlGNWVjQmpNNnA4Vk5qWGFuc2FyZ0lHSjRwQ0FGbGVTWWdYMEx2UzRwTkNVMHVoUHBQUk8yZERZNGhEZHgzV2RTbTVxWDVLSEhkQUhJQ3NHWVY2aDUxaTc0bkJ4eEdwN1p1WXU4emNBWWNLQVR4SjNwOA?oc=5",
+    "at": "2026-12-26T06:07:17.000Z"
+   },
    {
     "title": "Malaysian Bond Yields Rise Amid Political Uncertainty, Lighter Auction Calendar Expected In 2027",
     "source": "BusinessToday Malaysia",
@@ -5591,30 +5619,6 @@
     "source": "TradingView",
     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZnlmMmk5M2YtbXAzSDNXSnZ3R0tDNVpHNkRiY2lxbFYtaENuaVI4Q19QNGgzdHk5cUZVYkVNT0oxbzNoQ1h4MV83WnVsZGNBenNxN0hDUVdERTlBMzU3d01TQkJSclNoM3FNYW1URU9YcmVGTnlaT3pfT0x3M2Q0UzZyQTc5VHlYMGQ2UHN6LU9pc2Q1MGJpcGJFbmg0SmtwaXVDUDJ4MnZxTkdNTEZQcExzdnFudC04TmFZYmFhOWw4UHpCUl9RdTV5OXAwTmlhM19NQThVVFdKT28?oc=5",
     "at": "2026-12-25T15:18:26.000Z"
-   },
-   {
-    "title": "Canada’s Federal Deficit Narrows to $11.0 Billion as Income Tax Haul Climbs",
-    "source": "the deep dive",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbFRpUWFXQXFfdUoyWDRRX0Nmb1lOdlVmUmNMcmJoX0lMbzhxRnFLckJCQ0p2TG4wWjRDOUppMjhIT3BZeE9XTlVWYU04SnJiMVc2MGFYTlp3c01lY2xFNjhWd3pkMEkxekdqZU1TUTlQbnpDSEM4VUNabjVGMzRDTGthNjhOcDBoeUd3VmQ0YVR6MWtFVzV2MnZxZTJSZw?oc=5",
-    "at": "2026-12-25T14:18:08.000Z"
-   },
-   {
-    "title": "12 months of Labor blunders that got under our skin",
-    "source": "Townsville Bulletin",
-    "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNdi1IY0V4eXdnSEZTbUVCTll1TVh0MWx1b2c4Zk0wdUJQVDZJN3JIZk0wYjlnbXRxTXhyM2FjTVQzV3V3Mk00MGtIb2NMcWNHMldNMllrbktRRDlKRUwySGlhRkMyb1ZGUnU0NXhaZVdQMUNTX1cxa2JMSUtrM0ktZnhieFFLVFZPWngtUmNsdTlBOGFoX0JsV2dxa1pKbkxRaW1WbXhHcHhOYS12OEVPRWFsbzgybGVhWWI1UnItaDVMcUxIQnJNVUtZV3o0TW9sMHdXU0hNVzQ2cnVTLWEtM1dfQUJzTm0wbjZocEJrSGtoWXh0Unc3ak5uOERuWWNfMVlzWEE2bUgwM3dGUUZreUU4OA?oc=5",
-    "at": "2026-12-25T12:02:22.000Z"
-   },
-   {
-    "title": "US Treasury Yields Hold Near 5% as Bond Investors Reprice the Inflation Outlook",
-    "source": "kalkine.co.uk",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOV3R1WmZER2tYbmNKX3JZSU9XVGF5TlUxVVh0c1RJQXdlcjgtVUxOZ2ZGN25SY0RLenozNmRnZV83YzVoU21mMVNrdmp5U0l2LUhydjBGeVJXOXRXWGZOdUpEMUlLUUc4Q0tQX1lpNmtRSE5yV2Zkbnk4UGl2b3ZyNFBjT0NhZjIzbnNveXVxU0tXU1V3NzNscE9HczQyWTZONV9jYXRIdFNGaXp6UHY5bXZOV1BlYWs2NlE?oc=5",
-    "at": "2026-12-25T10:00:00.000Z"
-   },
-   {
-    "title": "2 DOGE staffers say 'no' regrets for people losing income, didn't reduce the deficit: Depositions",
-    "source": "ABC News - Breaking News, Latest News and Videos",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdVlrbU1wbmdHUFpJNkpCekVVV1d1cUUxLTVsajdHOGh1QnNKRlhUWUhrczdkWWgteW1zMDJPcTdkY1JNZlpyVEVQbVJ6dzJPTmJXVzM4OGlXS1loN29zSms4NXFEZmNaZGVGdmpwM2dTb0RCa08tdVlZWnRXb193QjVkMmppOWQ0MjRHZWdFOG5uN2FxNzk5cnk4bnBYSkwt0gGmAUFVX3lxTE55bXNXTmUxbEFndGYxVkRiUzVXRzIzUmdCczJpSkhIbEVxTEJSbVlmb0tiNTV6VWlleGE0LXhQbWM3YUJQY0dpbWhDaVh3RnMwOHhQQzBKaExsQTJQR0Y4ZGFpaHhPQjRZMVFJckNUNDJZZHFxTS1LU3d0dDJHVXpkdDFwRFgyX1p4eW5WcDRkVHhFS1FEczkzSGluSmY0bUZxSDVPaUE?oc=5",
-    "at": "2026-12-25T09:51:44.000Z"
    }
   ]
  }
