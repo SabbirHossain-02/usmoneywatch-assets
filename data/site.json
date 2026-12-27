@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T05:48:27.213Z",
+ "updated": "2026-12-27T13:21:11.702Z",
  "ticker": [
   {
    "name": "Mortgage, 30-yr",
@@ -5311,12 +5311,20 @@
  "news": {
   "top": [
    {
-    "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+    "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
     "source": "MarketWatch",
-    "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
-    "at": "2026-12-26T19:58:00.000Z",
-    "image": "https://images.mktw.net/im-55163284",
-    "desc": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it."
+    "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+    "at": "2026-12-27T13:15:00.000Z",
+    "image": "https://images.mktw.net/im-85577589",
+    "desc": "“Her employer does not offer any retirement plan.”"
+   },
+   {
+    "title": "The price of oil and gas saw wild fluctuations in 2026",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/27/nx-s1-6078224/the-price-of-oil-and-gas-saw-wild-fluctuations-in-2026",
+    "at": "2026-12-27T13:09:44.000Z",
+    "image": null,
+    "desc": "The price of oil was one of the biggest stories of the year when gas prices shot up after the U.S. and Israel attacked Iran. We recap the consequences of this in 2026, both political and economic."
    },
    {
     "title": "From AI crash to El Niño: five threats to the global economy in 2027",
@@ -5343,20 +5351,12 @@
     "desc": "Both countries agreed to add six months, easing fears of potential Chinese retaliation against new U.S. curbs on chips."
    },
    {
-    "title": "How this year's spending compares to previous years and predictions for the future",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/24/nx-s1-6088930/how-this-years-spending-compares-to-previous-years-and-predictions-for-the-future",
-    "at": "2026-12-24T09:46:52.000Z",
-    "image": null,
-    "desc": "As holiday spending wraps up for the holidays how does this year match up to recent years and what does it say about the months ahead?"
-   },
-   {
-    "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+    "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
     "source": "MarketWatch",
-    "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-    "at": "2026-12-26T19:30:00.000Z",
-    "image": "https://images.mktw.net/im-85577589",
-    "desc": "“Her employer does not offer any retirement plan.”"
+    "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+    "at": "2026-12-27T06:27:00.000Z",
+    "image": "https://images.mktw.net/im-81259084",
+    "desc": "“I have no other income beyond Social Security, which I started receiving at 62.”"
    },
    {
     "title": "From world-first teen social media ban to AI-fuelled cyber-attacks, Australia faces 2027 in tech turmoil",
@@ -5375,20 +5375,12 @@
     "desc": "The Personal Consumption Expenditures index, the Federal Reserve’s preferred inflation gauge, showed a 3.8 percent increase in consumer prices from a year earlier."
    },
    {
-    "title": "Economist discusses the record spending expected this holiday season",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/24/nx-s1-6089972/economist-discusses-the-record-spending-expected-this-holiday-season",
-    "at": "2026-12-24T09:46:41.000Z",
-    "image": null,
-    "desc": "NPR's Leila Fadel speaks with economist Fergus McCormick of The Conference Board about the increase in holiday retail spending at a time when consumer confidence is low."
-   },
-   {
-    "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+    "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
     "source": "MarketWatch",
-    "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-    "at": "2026-12-26T19:15:00.000Z",
-    "image": "https://images.mktw.net/im-38260927",
-    "desc": "“I cannot get my head around spending.”"
+    "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+    "at": "2026-12-26T19:58:00.000Z",
+    "image": "https://images.mktw.net/im-55163284",
+    "desc": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it."
    },
    {
     "title": "Could an exit tax end Italy’s position as a haven for the super-rich?",
@@ -5397,6 +5389,14 @@
     "at": "2026-12-25T08:00:47.000Z",
     "image": "https://i.guim.co.uk/img/media/f57e1e41a68ab545ea7eb5f040d2104f1694f8ed/510_0_4529_3625/master/4529.jpg?width=700&quality=85&auto=format&fit=max&s=d83d9e85d48338bf6e6ca00e414673f7",
     "desc": "Giorgia Meloni, who fights an election in 2027, is preparing a levy on wealthy individuals but has faced a backlash Calls to tax the rich have grown louder this year, and Europe in particular has led the charge. Hundreds"
+   },
+   {
+    "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+    "source": "MarketWatch",
+    "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+    "at": "2026-12-26T19:15:00.000Z",
+    "image": "https://images.mktw.net/im-38260927",
+    "desc": "“I cannot get my head around spending.”"
    },
    {
     "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
@@ -5412,9 +5412,17 @@
     "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
     "source": "MarketWatch",
     "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-    "at": "2026-12-26T19:30:00.000Z",
+    "at": "2026-12-27T13:15:00.000Z",
     "image": "https://images.mktw.net/im-85577589",
     "desc": "“Her employer does not offer any retirement plan.”"
+   },
+   {
+    "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+    "source": "MarketWatch",
+    "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+    "at": "2026-12-27T06:27:00.000Z",
+    "image": "https://images.mktw.net/im-81259084",
+    "desc": "“I have no other income beyond Social Security, which I started receiving at 62.”"
    },
    {
     "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
@@ -5425,40 +5433,34 @@
     "desc": "“We’re both married, and over the decades we’ve raised children.”"
    },
    {
-    "title": "Today’s Refinance Mortgage Rates | Rates Chart",
-    "source": "NerdWallet",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWlF1X1h3N25UOUQ2SXphbHpiZXlHb1l4eWdZOFhvT1FkTkNFNXVtc1pOVWhPRGNoYlJzcU1yZVp6NU83VUtoY3kzODItcDFIRWIta241QVFiNUc3dkdwOV9ydDlHWHhBWnBkeTlMQzlJM3YzY3c?oc=5",
-    "at": "2026-12-27T03:35:05.000Z"
+    "title": "Luxury home prices in Antigua and Barbuda rise 10% in 2026, report finds",
+    "source": "Antigua News Room",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOV1lsN2xQVHZsejd2dHF0a0duaV9Ia1Y2cndtdGxKZklHZ3NXRldKdWJ1SXQwdC1aemo0bnAyQkJSNkd2bkdxLVplSTBBRDBCOThxMzEycUpJb2trRE1Zb2VTSGZNd1RHeXhLSEJVVUV3VFFabmVCb3h3X1JoRDFSVy1tRDVDV214d2lEUjBtWU5yZEpsRXp3N3ladWtuTGpF?oc=5",
+    "at": "2026-12-27T11:47:05.000Z"
    },
    {
-    "title": "Comeback Kings: 9 Cities That Felt a Housing Market Rebound in 2026",
-    "source": "Realtor.com",
-    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE50UVZ2d1BYcWpMb0FsNXo0eXR4OWJ2RUhnU095ZGxnVVlFQS1OUkJncXA3U2h3WW9RUXpUdVFGdkh4aTBKaUNmZlBaT0tmZ2xHRktVZExPd1k2b1dhbC1TS29JaFZzSkQ0NGwyekVZb2NBNndEdzZzNDdhZ0lrUQ?oc=5",
-    "at": "2026-12-26T12:34:00.000Z"
+    "title": "Cities with the fastest-growing home prices in the Pittsburgh metro area | State | wfmz.com",
+    "source": "Howl.link",
+    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE8yYXkxUk9iLWxwenpyUHZfRXZSdGpnbEh1OEc1d285Q0pFS3FQM09CTjJtRkhvUDFpRUow?oc=5",
+    "at": "2026-12-27T11:41:16.000Z"
    },
    {
-    "title": "Adjustable-rate mortgages return. Some owners could see payments jump by $1,066 a month in 2027",
-    "source": "Fortune",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMHd0bEVrSDVHd0VrVXFBMXNSck9QRzdKZjgxbmhaT1ZGZHR1aDJTNWU5UllXSGZ4ZERGRlI3NDBRekYzZkVQdmtzMUR2T0YxM1p2aElfNG5KZFhFSUJmaG9aYXZLcmp0eXF5RzY3UGx6NnhTS2lNSFBtSy02RVJiU3FPU3oxanBVWVZLRA?oc=5",
-    "at": "2026-12-26T10:32:00.000Z"
+    "title": "Lee: \"Government Will Not Intervene Even if Home Prices Fall Sharply... Speculation Must Be Curbed\"",
+    "source": "국민일보",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9JRHpNMW1ud2dYUnJjbFNsTE9FMWZqMkpsWDItV1ljRGJ3N0VuWnlRMjhVSzNBZUs0aU1pRV9RaHpIMTN0SVI4VmVtQkJyaDZxTlVaV3lLdExfTEc4?oc=5",
+    "at": "2026-12-27T11:26:57.000Z"
    },
    {
-    "title": "Will House Prices Fall in 2027?",
-    "source": "Newsweek",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9IYWFXUFVJQmVTUDZOd1Z0UGk5WFBza056b1lMSDR6RndIZnVxOHllYlZZSDV0bWdYLUlmTWZRdWdINVVRRWNfaEh6NHpKY1RlZVk4REtrN0V5TmFRTlRlOFVleW43aHd3ZkNFdjVOLWh3Zw?oc=5",
-    "at": "2026-12-26T10:00:00.000Z"
+    "title": "More homebuyers looking for low mortgage rates used this search term on Zillow this year",
+    "source": "Inquirer.com",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcG5IbHcxRlRKMkdwU216bjZIQUJyTGdPcGN0dlhQWGhPcTlNVFRsMm1SQjg5UWRpaVJLbmlWd3JjS0hDeU4teXN5QVJ5a3lpX0M4Mk9RWDVfaGhEeHd3dUZfMDlULUVOeHI1M2ltV052bXFXYXBsUVg2OHhRSHlqNU9SNkJWRUxPZXl4MENfOXhheURZcFRfOXludVpvQkFmcXEzcU5lZGRGOXRJYUE?oc=5",
+    "at": "2026-12-27T11:01:00.000Z"
    },
    {
-    "title": "Houston-area new home prices dip, but financing a $400,000 home now costs hundreds more a month",
-    "source": "Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOb05nMEE5Tms1bkc2ZFhpSVBwdXVUQ1REWXJIMGlCOVFrN3BRTDJlVS1iUmJaR2ticHB6Z1NES2VBNHQyS3diVHRuRXFuejM0dV9JU1E2VGVIMGlzVlAxeVNqZmxtWjdxSHgtdWttNXRpTHMzYjNqQm1pbzNHYXgta3VvUkR2YUlHTF9Sdk43TXExYk5R?oc=5",
-    "at": "2026-12-25T15:41:00.000Z"
-   },
-   {
-    "title": "Millennials are leapfrogging Gen X in the housing market — the score is 921,666 to 214,458",
-    "source": "Fortune",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONUtGV05MVmF2bUFwUElPUm9HNzJHZFlwRTJVUXJYOENEZmp1ZUM4dTk4V0hQcHlTTFFYSWdQeEZQZlFNcDNlV0ZLNl80MC1hZU85YU4tWHQ2VFF6Z1B0V1BvN0tRMU1jVlBIaU9WakNucnQxS3AycFBTUW8yWG5VUUtYVzE3NW56MEdnUGZyakotSkdsNXMtSTBB?oc=5",
-    "at": "2026-12-25T15:16:00.000Z"
+    "title": "President Lee: \"We Won't Intervene Even if Home Prices Make a Hard Landing, Until They Fall Below Intrinsic Value\"",
+    "source": "아시아경제",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8yM3kwbG8tLUZETFdoZFd4allXekUzRjlfUF9PWkhjaWJMTFlINnNua21YMEVKYlM0N1oxMFp3VzBBNXk0VGJmTzlhbUdld3R5Vm5RWEZCLXV4dHREQndvbHYxZUc?oc=5",
+    "at": "2026-12-27T09:22:00.000Z"
    }
   ],
   "inflation": [
@@ -5471,146 +5473,146 @@
     "desc": "The Personal Consumption Expenditures index, the Federal Reserve’s preferred inflation gauge, showed a 3.8 percent increase in consumer prices from a year earlier."
    },
    {
-    "title": "Food inflation rises to 8.6 percent in September",
-    "source": "Edition.mv",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5nMUlDTkRqTzlKMFdHNHhHUXduOHFsa0tlN2VwTXpsLWU4RUJiNXNHRlFpRE1GQnozTmxPOWp6RGw2RHV3c3F6QnRNQ2l3TUFwa0ZqSFZFVnVBUQ?oc=5",
-    "at": "2026-12-27T05:21:07.000Z"
+    "title": "Isabella Weber, from 'the most hated woman in economics' to vindicated on 'greedflation'",
+    "source": "Fortune",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOd0hIN29RZzhTWHBKelpsbVB4eWdMS2c3RHJfUXZFRXVJMXhvM1IwcFFPRk1FR09JWkwyZEh5S2JLcjVqcnItZFJiQTYtX3JiMnFHRmV5SWdzX1BWUTZxTC1iMHRnYkpjNjRBUENobF9COUp6TFdMRUhUWVlhQllaM3RKQlJ3S1lpdmVXRV82UjRybklLSXZJTGtoaFUyWF9sUDRB?oc=5",
+    "at": "2026-12-27T12:00:00.000Z"
    },
    {
-    "title": "BOK: Base Rate for Next Year to Be Decided Considering Inflation, Growth, and Financial Stability",
-    "source": "news.sbs.co.kr",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5KZDRqaTVYQW1sSHdrNlJaNjd0RXpkeldxd0VzX2ZEWVVsd2RHMllLOXdSUy1OQWhaeWt3amp6WDZxOVBjeDc5aHFzQWtpUXBfS1V3ZlBaT2pyLTNJRDFHTm5hRHlaMEFmMkNVSU93?oc=5",
-    "at": "2026-12-27T05:08:17.000Z"
+    "title": "3 Defensive Stocks for Sticky Inflation Including Costco Stock",
+    "source": "Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQTN0WmhSVWx1UV90RUpmcFAyQ19HZTJNcC1Sck9KS3VpbWd4ZUdYM0lwelBFMlRjRE9tMFVZNDk4WXJEbk9lYzF4TjFva2IwcGdQekUtdnlmVFp4Vk5mb01TTEoxbWx6SXNyYXN0YWZpaV9LdjdfdzhIU0UwMjE1R1ZQenFzVlBjTHQ2UWIyU3JNMERzc1lEVFVtUGF2NUpyR3c?oc=5",
+    "at": "2026-12-27T07:07:00.000Z"
    },
    {
     "title": "New ECB president faces ‘baptism of fire’ over public debt and inflation",
     "source": "Financial Times",
     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWUpLdnJCbm5kWEJpWnJzTGkzcHR5eERZclVhYndhc2NNSmxzOVRqYnFyQ2IzYnFVcHN1RlA1MzRteVR4SUcyZlpUd3BaMVZDWnlrRl95X1NTTUJYSjREbGVxU0lPZThoeVFWSnYyRGV0UFIwdGR5eHlJbjkyUkJMU29VVzY?oc=5",
-    "at": "2026-12-27T05:00:20.000Z"
+    "at": "2026-12-27T05:01:47.000Z"
    },
    {
-    "title": "Pump relief: Gas prices tumble in Jackson",
-    "source": "WLBT",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQllIUTVfUkZGWDZDLXNYNllEVXpvdjBib1c1V0xweDFBOEJZTWxlZVl6LXl4bExVWldjN3BFZGtCczBNLUpjWncxdFVkYzdZbC1FSFZlcTllS3d2WmVPTWpLZFVJRHF4ZTVxNXp2T1pac1U2dGowdmhQVm12MTItRGNB?oc=5",
-    "at": "2026-12-27T04:46:01.000Z"
+    "title": "Holiday sales up despite inflation worries",
+    "source": "CBS News",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBUbW44LWRoTlhrd01MVjZmVWpTaU9vVElHdGdVWmVvQ0VPbGJFaEpTcWY0emp1WWdJdkNuOWVhcWZYWHFiVVFUVjJJS3I1Ri1lSUh4ZFlxeFc0dlNFSEdnYkZkYndCa1BLcVl5U2VvSC1ibUVsVExtOC1UZU0ydw?oc=5",
+    "at": "2026-12-27T02:08:00.000Z"
    },
    {
-    "title": "sticky inflation — Why Companies Keep Raising Prices Despite Rate Hikes",
-    "source": "The Korea Daily",
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNGxqcEg0ckRkZ0NRRWF0UDhXVGJJc3VIWm83aE12anlHeUxQOUVyV20zT3MtZUllMkxPQUdHVzNkZVJJMnBtM0RzVkNRQmc1RTRicHNIU2lsaFRBdjFlUHdNUEZyWFdPNkJiekN0NTVCTkxCTU9Ub3oyWFhHRmJYdXAyYTdYUQ?oc=5",
-    "at": "2026-12-27T04:41:26.000Z"
+    "title": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight",
+    "source": "The Washington Post",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONkJnZnZUMU9jRHdXODBUbWhoY2liNE12U3Via29VczNWNFNTVjFVeXRwM1AyU3dFUWs1Y2FmVm5YVF9nekhXY0hnMnhOQk4xdHpoYnpGWkUteDdlcDVRLUM3SE1Oa1RpSXZGZEt6N1hjSC1GZU1CVjRsS2V6NFdJdm1fY1RUdU45ZWJoQWxRT2ZzSmNIazdBNDg2QzduY3JIZXIxVmNIcl9nUzZDUk1OUllMLVpIaEVMcXpXMmVUM2tISjhVbHB2dEhLOEZxX29jYTNUWnRNNzNnSENx?oc=5",
+    "at": "2026-12-26T16:53:12.000Z"
    },
    {
-    "title": "Bank of Korea sees inflation above target, weighs growth and stability",
-    "source": "Chosunbiz",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5V292eGpoaGZhNzZ3MkpvUlNIQTVPZkpKRlBVVmtQdXJYY1k5TjlpLUxyQ0MzZFp0Q2pkZ0xLTlBIZXBIcFR4a0NDSTRVUldJTkRhQWNFMThLSEpNYTZfTkZldk9yN2tMOWJVVW1WYjFhX3d5QzNBdUVuWFZ5ZlnSAZMBQVVfeXFMTWJFX1o5SWNhQU9neDNWbU01NXpjYzNZQ0tWTUx5d0dtM2JNT1NMZ282ZkN3WlpMLTNVeWM4ZVJnbG5GWElsZk14TlFiSkxHeFE2OEtGZnpXLUxiZHVPbS1pQkFLZlZPOFRVLWJLeExBNU5IZFl1V2t2Q2J6MWRTOG40bnlFWHFZYWZXOGg3U1E0WFpJ?oc=5",
-    "at": "2026-12-27T04:30:00.000Z"
+    "title": "Most Russians expect faster inflation in 2027 as central bank weighs rate rise",
+    "source": "Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVGtXTDNPVUtjdXFLbFJEd1pGSVhzZlI4dUp5QjBuVWhfOEtpYXFid0pMN3JhTUNjMkJ4VXhaRm91cXF3XzA0QWRJc2l4Q0dyQWNiUUtiSFQ2UmJXRnNtc3I4M01NNkNFbVo1eWNqUmVUMEt6YzJoWFpqN3U2RjVJRGZid1p2TGc3Z3BtSS03YWFFeE5QTHVrY1IyQktVUDNuZ3V2dg?oc=5",
+    "at": "2026-12-26T13:06:34.000Z"
    },
    {
-    "title": "BOK to weigh inflation, growth, stability in 2027 rate decisions",
-    "source": "Aju Press",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NNlluY1VEUHNfZ1R0OWlQWWJhaEhaYlhVYU03eU8xTnZsazJfYmdma0FoN280TGZSN3o0enJWRXlVQ0dvUnVkZ3V3aDJyelZGeENCbTdheDhfdDA?oc=5",
-    "at": "2026-12-27T04:12:33.000Z"
+    "title": "Food Inflation Stocks Investors Are Watching Before Crop Costs Rise",
+    "source": "Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUVpTNjJRb1N2ZkRJb25fS0ZLd3ZlblJRSDVsX25YS2F2TnJrT2lOOEtGYW5YcFhBOVA2d09KdGxGQ1N0V3FXRlF6X0ZEaGRYRl95QjZRcmt5RGZMcWFMTXpxTmJmTGtial95UXRoRVJIei1VWHBwY1Ntb1RGbEV3ZVd6UWhkMzNlbnJVRzFrR1VNZm9qVmF4MVZ3YmY3VUFIWF9TNEhRWjI?oc=5",
+    "at": "2026-12-26T10:07:04.000Z"
    }
   ],
   "jobs": [
    {
-    "title": "Update for people in Connecticut waiting for unemployment benefits following CTDOL cyberattack",
-    "source": "fox61.com",
-    "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNQVRLTmZzdjRVRXRPR1dUeXRMWm90aGRxM2tTREtLOV8wS1J4WjFIQjM1bmlPZ0JEVU96NUs2RHNMbXNoSmo1ODladW5qWjJYOEJPN0oyTXpVcWI5ZXp6VElwLVpnUjJ0RzdaNVZKMkN6QWpkTkJIN2owMWRFTGhpWWN6NW9pMU1wbHg5XzgwbGhBTF9PVlY2STdIWXh5VGVELVJCemR1SEhYRElPejA1akhrWUhiczBCenl5dkVDQ3JiY2QyOUFmVVgxLTNLYUt6TE41UXNiYU9TYlZ4Rml4TjJyYUo3ZUZmNjU0VTlRN0lOOVYwd2JSeHJoSl85VGdrdnQwcXg5eHFjUQ?oc=5",
-    "at": "2026-12-27T03:33:00.000Z"
+    "title": "Month-To-Month Unemployment In Eastern Wisconsin Up In November",
+    "source": "Seehafer News",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOajJwSEtNY1RMeENjUlE0aVV5VWE2emRNdzVZVTJWUkpSQXJFc1p1TkFBV0ZweWhHNzZPakV2d2NJdDRXRnhuRWp3TnBVWXZUZnhvSG9yZ3FObERLUTNtNWxtc2JUUG44UlhmZFl0bzgweVhHQ0hqYmR3Ym0wTTdFdjZVYlFrTV84aDRMWnZYTU8yNEdSdkEtN3IzZVF6UWFLNWhmQzlUOA?oc=5",
+    "at": "2026-12-27T13:02:16.000Z"
    },
    {
-    "title": "Social insurance and unemployment insurance contribution rates when the regional minimum wage increases from January 1, 2027.",
-    "source": "Vietnam.vn",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYjlLNGlic19ZQmdVWHdLanFILUx3c3Z5bnY1QUN3Zzc3VFdwOGQtTzZtcTMtVWkxaFU3R053Y2dBWjk0amVNVzRMTzE2ZkR0MHc0cldwelRCRjdyMERCVUk0OWJkYXVfaDBlRVlxb3NjeWlSWnIzQzRsb3AxSGdSZExVTU8tTmF4SWRrY0Vtd2MtaDBxNlRZZk5MWmNJTlNQODlIVUkybDBXeTlBeVlhcGNhTQ?oc=5",
-    "at": "2026-12-27T03:01:29.000Z"
+    "title": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight",
+    "source": "WRAL",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZWoyeHNJN2pHT3FKeXBjdWFydHhSeEpncjZ4NkhDTlNPTkY4V205OHVVZmxsVmdsb3hOWXN5dFNfVWVaN3dia2JQLTRiZVpLN1hYZmdMM0tFMWhHNG1GdDhXVTlhUjEyVlFsSXhTLXhCbzVaTzdZQ2c4X3RZMzdhSDV0eEFYbjFDd05HaXBJdkotMVhGdWJZS1MyWFUwbUZGYkNyMjg4ZXNDY2MtV1pNY1FEbklidTFQLWNVM2duckV4RzNFMDRGclF1dDU?oc=5",
+    "at": "2026-12-27T12:31:58.000Z"
    },
    {
-    "title": "Maia Mindel (@maiamindel): \"Job market so ass celebrities get MFAs now\"",
-    "source": "Substack",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA5ZmtzU1JMUmNCTldLRmJvWWJ4T3dTTDVwajNuZWhDejhFclFoSjJlVHE2RjY2NzlZZjUyQl9CTGg5YXRmWVI0TGlCblZyOUF2cE9la1ZYUEMyZVlFZVE?oc=5",
-    "at": "2026-12-27T01:39:16.000Z"
+    "title": "Unemployment exceeds 40% among Iranians with disabilities",
+    "source": "Iran International",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1NazZjMjNFb2xtSGhxdEFmd1Rqbm93ZS1JdEpRSFFQaXF2ckkwcVpJekgtQ2JxcUF3UHNYMUM4SnAxRmd5WmxFRG8tZlh1M180YkE?oc=5",
+    "at": "2026-12-27T12:04:50.000Z"
    },
    {
-    "title": "Tippah County Unemployment Rate Falls to 2.9% in November",
-    "source": "Tippah News",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaVJsV3I0aFIxTE1zMW9yQkVqNTJnNWh3eUlTaFdIdzZ5ZGhXVTY1UFQ3QmpuZ0JBZF9keWxwZWtjZU1vYVJuZGlTOEJZSDZHRl9JeUVzMDFxT0dQcF8yNHFrSzR5eks0SEM2ZzdqWll1bGVFMU14VUtHenB3QnktY0hVaktmTXFISnBz?oc=5",
-    "at": "2026-12-26T23:35:58.000Z"
+    "title": "State unemployment falls in 2026",
+    "source": "AdVantageNews.com",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYVhubHdRMk9YWG9oREpEUGhqem9MVXBPOWlqMW1hU29WZXh2MUZZTUZyR0w2Q1pHcFNkdWlaS1g2MURMV1ZsS3h2aFRPWUxON0p2N1BNbzN5Mm5YZ0hFWXVmSHdfYnVCUnMtOW1TV2E1bzlCUnhUaG03d2Rlek5hb2gwbHVzakRhYWdmRjA1MEMtZkVsdWNwY1FDdks1aVA1eUpJeEtUTzlqSHdqZVpVVUs2N192SGE2TVlfTm4ySk8?oc=5",
+    "at": "2026-12-27T12:00:00.000Z"
    },
    {
-    "title": "Gaming industry reportedly loses 10,977 jobs so far in 2026, topping 2025's total",
-    "source": "Digg",
-    "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBST21DWks4eTI2WUhUVDZ3bUNkVUV5UXFzZDhkWno1MVZ1VGRHcWg2MkFHWjJadGJNdG5vTmpVMlFfTHUy?oc=5",
-    "at": "2026-12-26T23:23:37.000Z"
+    "title": "Gen Z's concerns over increasingly AI-driven job market",
+    "source": "LiveNOW from FOX",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5aMlFzZDNYTnVIb1h0LUhvTC1LYWxsQ3lQcW5QUEQxWjFVWnZ3VVNEOXRZTW82UVFtSkZtTDExYUJjSHN0Yk1BWWY2X1JvdE12STRRT1lCQUdUblBuWm5HcXpoc9IBaEFVX3lxTE1iZ3M5c01xOWM5cGFRSV95ajd3YVFrYm82bE5QR3R5MDVRQTdDa3pmczJiYS1leUxHaThEU2lQWjE4cVdwZGkwTDUyNE1DNEJPYzJpLTRyeFpWem91ODdxMlRnYUctWjU0?oc=5",
+    "at": "2026-12-27T11:58:17.000Z"
    },
    {
-    "title": "Microsoft 2026 Layoffs: How 4,800 Role Cuts Relate to Xbox's 3,200-Role Reset",
-    "source": "Windows Forum",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVnByMWR2WE1UaS1jUkhFM05rakxmazhPTkkwRDI3WWQ3ZC1PNl9vemVGR29Jd3l2Q2RPNFdVcjVUalBxSHhHclFIQTVYdVdSQ25nRlRQeDlfeGVObnVrUjFzYTdINDlaNmNTTkR4eEpwLXNOazlFcXlIMm5KZUo5RjFUbExILXhPVFVmNV9rOWdzc0JkMmV1NWV2bjZzbGNIeU45dHlXbjIxQWNNNVhjRTN6eld0Tzg4dU5V?oc=5",
-    "at": "2026-12-26T22:37:23.000Z"
+    "title": "‘Everyone is terrified about layoffs’ so workers are making their efforts impossible to miss",
+    "source": "Inquirer.com",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaGgzQnYySUx6Ylh6X1ZnTmFEeFJhdXpfWUwzdVBGTTdNTGlGTVlTRFNxVlZ5NG1waURkdTdxa2JaejdCYkFlazhYVXJZVmQtbkdZdFRQdHpFbkllbVlTRjlNbnE1RDNOZHAwSjhoQ1oxWHl2Y2VxdVdENmdDa2xKVl9BY1EzNUM5Q2xSYXhtcFlpZw?oc=5",
+    "at": "2026-12-27T11:01:00.000Z"
    },
    {
-    "title": "November Unemployment Rates Remain Steady",
-    "source": "Raccoon Valley Radio",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOLWVULW1UTDJUamxrTF9yMnZEcF9Pdjh4VWJFMmt6MHNLSTNtSml3dnp3NGxLTVlpa2IyYS1xZlRUN1BiejVycTBMNlUyVC03QWYtZVdXZlBwakk4UG9iWjVWc2E2a0xXb01xdE5iMF8yU21LcXF1ekg4Zk0ySjhxSk5sM0FOa1dYU3FEZ2ZwQUMtQQ?oc=5",
-    "at": "2026-12-26T22:29:16.000Z"
+    "title": "Editorial: Jobs report brings troubling numbers for Connecticut",
+    "source": "CT Insider",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOa0hwalNnYkh1N0RFQkhpOGkxY0NYeHk2UlRSa2w4NjdvX21zTXZGRXhkSU5tMXZNRVBBUFR3Q1RUbW9JU0luNnBCTTZoWnp0MXh3dWFCbnk0OXdLWXlJVU0tTjRxWDRpYWFDZ3hId283QlpqR081MWoyWk8xVWFMQ2xibzBuX1ZpaGlVbVFaSGxEc0RaaUk5ZGhvZGswWlcx?oc=5",
+    "at": "2026-12-27T10:32:45.000Z"
    },
    {
-    "title": "France’s zero long-term unemployment initiative: when work adapts to people",
-    "source": "laclepublique.fr",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNekJLRU8tRDcxNjU3QnB5blRyN1ZGemxraTRxNjYtNWw0TkRDTlVNazU5MEJKcmpCajBFZW4wby1WMHBUdTR6YW9GQkJkYjVqOU5xamtaQVA5WWxqMkc4VlZYaTZZR1dzaVg2RUV3QlhZeVUyMm0tZmpELVpfX0pMUVlJRkMtNm43cW5WUUZxVHpYU1FOTWdaRHFSZWNPTzJJR19FanVDajZXaVZ1V0UyZTln?oc=5",
-    "at": "2026-12-26T21:57:09.000Z"
+    "title": "US Fed minutes in focus as Wall Street weighs another rate hike in January 2027",
+    "source": "The Business Times",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaWN6QkF0NmNtV0xGMVRPbUtVczlCYXQxLXppNWx3dkl6TTlHVTI5QnIxN0N3UWlsR3VNajNLdDVyMElLQTF4bkphcGdKXzZKQWZPRWppdFJ6cTgyTlR6RmlyU3RVME5Fekg3MEN4Q291ZnlwTzFWdWlpRV9iVW42MDNGakJ5R1hyd05YSk9YVjJKRzJxMWFEZl9tQkZ2WVJsbmZVTDd5ZFdkbjkybnc2Vk5PVGNUNWhGcWtpemY5YXppdDlBTi1xUFJPRm5Nd2x1dGFNX24zVUdyWEN1cnVKcWF3?oc=5",
+    "at": "2026-12-27T08:58:00.000Z"
    }
   ],
   "debt": [
    {
-    "title": "What to expect from a divided US Congress and politics in 2027",
-    "source": "Invezz",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdW1ZZl9ncTdhWWJPbElOLUNEdzh6U0hneUw2TlNKMlFTWjlfdDczZTE5bjBqUS0xdW5jNm5rclFLaHBNMDlVMzVTVXVyTDFiSmtfam1QNjhXV09BdVd2QnFjNDZKNjhYVlBodGlmdmhTVnFNZkRwbTJKdjFNX3RFVXU0Znd1MmR1NDF0M1JqOFRXY1hEUk9EYWViaFJtNjg3VEtv?oc=5",
-    "at": "2026-12-27T03:47:07.000Z"
+    "title": "US National Debt Nears $41 Trillion as Borrowing Hits $8B a Day",
+    "source": "Bitcoin News",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdnlnUTNsVE9pSUVxQVFTaVkyU0F0OUY1ZE10RWF3c1V1MGh1THluTzl5RHVhVnVkXzZqdW1taEdGTkozZjAyNE5BeUp3TVJ3dHBveXZYaVE4WXN2WjZIcG9BS0VDNHdONmk4cFJqWHh1SXdoV01nbXcyR0FLTlJoWTJ1OWJ0UWctNnBVVENvTzY2NzNuanlQeEROSQ?oc=5",
+    "at": "2026-12-27T13:09:17.000Z"
    },
    {
-    "title": "KOSPI's January Rebound Hinges on Narrowing US Big Tech Credit Spreads and a Recovery in the Yield Gap",
+    "title": "Here’s exactly what Americans want from Trump, Democrats in 2027",
+    "source": "MassLive",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQnJBT3VCSldfbXYxQmxPOXZiRnI2NUN2cmNFOVZINjNWMF9OLW5FdHJjV2tHMjlTdkxVcUQ1bFFCNTVhRG15WlV6Z3V0bTJqLWNCWmU5RDFFUHBaVlRrMnVLcktJZlBHc09hWmM1V002RFB5N1NoRHVTWGFJV00wOXFqNkpINmFQMWxZMktJZUFoZm9wUVlwcTBXbFlQWG5jdjBmeHZFSFVyYXZpWmc?oc=5",
+    "at": "2026-12-27T13:00:00.000Z"
+   },
+   {
+    "title": "The US government is selling $139 billion of debt Monday. Why treasury auctions you have never heard of ca",
+    "source": "The Economic Times",
+    "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPbkd4ZFQycWh1QVVOa0dDd2lScndwSVZnTnF0a2ZpNHEzSWVod29iN0tqTk9mRHM3NmhZX0dfVUU4ZHprZU9PWnN1Sk9Gc3NZY0EwYkRIekJmNlVMajdXZXJzclpmQVdZUjJma0RZRHdQXzRSc1d4dkN5SzIwTXgxbXdrSlVVWFVkZE1Bb0UyUVdSOGNmQWZkZDFKeGN5SEV1enVScVhUajdEd1YxUGx1TGFkaE03aUljM3Q4ZW1MZEVvLW9uQVRqZUlRb1F3R3FuR2lkOWZaZk9icG1QZ2VVSnZHZlEzdU9iVmZQQWlyS1Vxb3JPSXBPNjJNUXN2YWhYa2tIXzZKUEtjelNxb2h5VklRUUtLNHowaEZrNG9VdVVKXzdmVl9tNThwTTAtSnB0NXJF0gG4AkFVX3lxTFBwR1duakhRLVpSczl6REFlQ2lrMU10XzF5aFJtMXZEczdGOWhGOWJieWwzeXlWQTdpVTJQRWRRcUNLcVk5MmxIUC1CYnd4X3p5bnhWZEFYUkFtLTlDMU9zWGRVYmtyek13LS1hUXN4ZGVHbHNPb3VzYW9XSHBWTnA0Y2FaTXkxeGp6bW1QZkpMTlBfSUVzWWt2UEtRZ3dEc1BLM0hSUWNiVFA4N21zdlItMmpuWTN2ZFdKWjgxeXo5cDNuamJ2OEl0STRnYlgyR19qWDNPTFhjVEY3TE5yT2FFejVPVFJXbV9rZ0R6cnFOazF0TXYtSjBhR1h3WnBJWkRsdUl4Q0J4LUZlU0FfSVg5WFN3b19pMW9tdi1uNnBpWlJGNVNhNkpCemo0UFlIZHU4WkVKSUd4Tg?oc=5",
+    "at": "2026-12-27T12:30:48.000Z"
+   },
+   {
+    "title": "Plymouth reader hopes 'trifecta' helps schools, water, DNR | Letter",
+    "source": "www.fdlreporter.com",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOc2lNMkdXTXVNU0E0MTZkRXJXNjE2UFg4clRDd3JUdTV5WmY3OHhiaWZfb3ZrYTB6NnpCb21nRFJVdDBGN2RJeWJ6ZDA3TTd3c2dZZU1WNFAzVHdoREZaaVo3enBZN293WGMtekt1V3JkQ3NOejNpbUZmQWhnYWxzajVBUW1NeTNGZHZHWERjME5QcVRUZVBXR0dDMXRUQ1cwRWoyZWpnQVUzNWFoSEZDb09rMXZ2ZkFfOVNFanhIYzUwalBmVElzR2ZzWEhPT2xsQ3ludXg2d25xNlo1emc?oc=5",
+    "at": "2026-12-27T10:06:00.000Z"
+   },
+   {
+    "title": "A year of market shocks leaves Wall Street split on 2027 trades",
+    "source": "The Business Times",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMW9GWG9pYU8yMUE4bHpZc19HUkdCWnlMRThwSTZHc0NnWXk1Xy1jWTkxZTZKQS14T3AzWFB2Y092N1NENHkwUll4Q1RHdHdOcWNiemE1cDdCRTRrZFBvM3kyUnB3NlFWZVNiaWpLWkRFZkRYS0NXSE14TzEzMDlUYVJTbGQ1c2p0eHpTU1FUWnZZLU9ub0lwTUxjVXBsQlZlZWRWRw?oc=5",
+    "at": "2026-12-27T09:22:00.000Z"
+   },
+   {
+    "title": "TS Lombard Flags the Six Most Dangerous Weeks of 2027: Policy and Political Risks Converge from Mid-March to Late April",
     "source": "BigGo Finance",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9uSWd1clhfSEdNcWIyMzZZblhJV2lrZVJYWlpLY0Jydk40aGNBVkZVQXBGUWxKclo3T1g1UWVlYVkwZXQ4U1E5WWlBRkc0TlpiNzhGVzRaZTQydnVHblBldmFKLWl3NkJsTGRob1k0Z0pXY1ZzcUE?oc=5",
-    "at": "2026-12-27T02:35:00.000Z"
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9aLUt3ZllXazdQb3J0VmItbjdNbmFKYnhEZXM4cTdfWEl2VUh5THEteTRFVldhODdCaWxleDA5WHdBM0cxcEpnUUx2Ti1IWmx6Q19CU2RXVW4zam44Z0swLXdQc0tudWFwaDRvRnNaZXZHaEprcFE?oc=5",
+    "at": "2026-12-27T09:05:00.000Z"
    },
    {
-    "title": "Dow Jones Industrial Average (DJIA) Faces 50,000 Test As Rate Risks Shadow Year-End Rally",
-    "source": "Foreign Policy Journal",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSW1sY0lIZmNRaTBqYnVUOHQtZEhOZUxpS0poOE5DZ2pwYXRmdFdrcFB4bG82OVlyU3BjNjZTTHhfSTRLaGZtT0FkZTRDV042WUo5MFdmZllhOUZpWjh5cFZnZllqVDhzMkk0X2tNVzYyOU5fNHdTT2Vma1hLMURaODRJZnBvR0prR3dPb3J3ajdDbDh6WC0waXoxNXFCRzRvZXFmYm5ZTW93Sm9lVGVXeEJWdWp0bjZ5Q1E5NHRfd3ZTYmdwd1FHNG1yWkVJc1hK?oc=5",
-    "at": "2026-12-27T00:52:00.000Z"
+    "title": "[Weekly Economic and Crypto Calendar] Fed Minutes, U.S. Trade Data on Tap",
+    "source": "bloomingbit",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVaTNkdjEyeG5qYUlCSmNSeWZ3dVZnQjBwYXdBejBPV1E3c1R5azNabmUtdVYzRXpkZWhVSld6VnpxVzhOcF9qS1dLSmhmejh6djI4Ng?oc=5",
+    "at": "2026-12-27T08:35:21.000Z"
    },
    {
-    "title": "Schwab clients feared politics and geopolitics most, but rising Treasury yields appeared to weigh more on stocks.",
-    "source": "Pluang",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTHZlcEFFeDFNY3czRVhnYndmRGY0RlBPdmJyWWZmUEhtWkt1d2NSTzZHY3ZacUJjaXQxdG1lcVRMN0ktT3JQc2pCUUh6akxoeWgwNW1XME9KYzhsYUNveWQtTGtKMFd4SGpvZUpHaWFyeDhiWmFWay05cnFjaUFiODlhcEt4ZnRLbTJ5bnVXWGdQUU0?oc=5",
-    "at": "2026-12-26T22:04:34.000Z"
-   },
-   {
-    "title": "What Worries Investors Most Right Now Isn't an AI Bubble",
-    "source": "The Globe and Mail",
-    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOVZ1ZXNsbUtQQ1VuT2d0dTdkVFV1cFlzOUpRMl85NWdmbTRYX1g3clVBVkJjQlRVTmRpeW81amc1cERiWDY5SUpvQ2g3dHFoVktLaS1Fc2xxbGwxWExRcEZ4d1E4a2M5OTJEbXNvbVFVMFBzc05ScVZIUUNkUzhNMnUyak5YT3N2d0E3ek4yT2g2b1BqS2k4Z2wtV09LQUpDWkF6QkZNc0ZQX1czT0ZJbWpXNFNVOTdZX0REVUtZemxrcl9sRF9VdWtyaC04eThEdWNCLUJPLWt0Q1k?oc=5",
-    "at": "2026-12-26T21:42:50.000Z"
-   },
-   {
-    "title": "How Much Money Would You Need in US Treasury Bonds to Earn $1,000 a Month?",
-    "source": "Coinpaper",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZkktM3FreGIxSU9oT3ZVTzJodUROOHdIQnJsZU9yWVlsSTl2cndrZ1VlUzBFWTc3NVFQeDZmZjUtamEzeTZSN3dYTnZpLVBWejhlWENjMDVocFM5a2VyelhUVlhkVHpMTnA0SkM1S0VlRlNLeWVsOERMWk1nZE9scmc2LWE4NGZ0eFZ5N1JLRnlmbU1pOFdGcEllQmNTLXVTSFE?oc=5",
-    "at": "2026-12-26T19:49:06.000Z"
-   },
-   {
-    "title": "This One Side Hustle Can Easily Become a Debt Trap — Ways To Fool-Proof It",
-    "source": "AOL.com",
-    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5OSHpEMS1IWjhxVnpnQ2k1SjhjWGY0MVQxMTlBakJqMW5DSUwtVkY2WWdNd3FOay05WDRfaWpYYWhZTC1BRGNXQzlWR0JVM01rN24tSGE0SjNKUHJxRWNRUUY2VUlfcE52SVU2LUVwUHBQNkwtcEhhZGNxcUw5Zw?oc=5",
-    "at": "2026-12-26T19:30:26.000Z"
-   },
-   {
-    "title": "Congress’ budget scorekeeper expects U.S. will solve fiscal impasse. It’s just unclear when",
-    "source": "Los Angeles Times",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMmNIMV8yOTZlYkdXUVFCVm9QdjBNekdDQVEwcW11eDFvYnNNbXRjbEtQbmNrWUhmdEljTjlIZnVKLUJEUEhDWTBTTEttXzVROVpvckVWZGxsUEtObVVfbGl1dW1rOVRCdUZuQzhZd0VPNXo3NWNqdkQ4ZVFoRFNpNTNlS05pb2lCeHFFZTV3R0h1clV1NWpZV3Frb3E2ZThTZmlMSjNLQ25WdGlDZlJUblpJVm9tdnk4bnNTTy1OelYyb255WnotZ1k2bjNyY1ZaVEN3?oc=5",
-    "at": "2026-12-26T16:10:57.000Z"
+    "title": "Gold prices in the final week of 2026: The US Federal Open Market Committee (FOMC) may create volatility amid dwindling liquidity.",
+    "source": "Vietnam.vn",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQT1BPMXI1Q3dKRndpd2I5RmkyRUJ6eHc5d3U3UUllUWlFNWR5OXhCeW5EMWg4T3lPb0dfRGVuTEEtZWUtUEszNS1COUwxOXZyb1RGUnJ1TkxQeTgwSmlPQktQcFVRNEp4QmIxMHU0Y21WTVdabHZoZ3paaTVLY29TVlgxOTZyLU9uSEF0MXI1YnM1UGhIc0FTeXpfSWxkQUs0SGhqaXZuc0x6RU4tZ2ZxSVE3RERrWTZ2Z0pJcWZxSk9udHduTjduOG1jVDBIMEk?oc=5",
+    "at": "2026-12-27T07:53:27.000Z"
    }
   ]
  }
