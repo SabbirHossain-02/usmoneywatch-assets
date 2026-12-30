@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T19:59:32.260Z",
+ "updated": "2026-12-30T06:33:06.139Z",
  "ticker": [
   {
    "name": "Mortgage, 30-yr",
@@ -32,9 +32,9 @@
   {
    "name": "10-yr Treasury",
    "value": "5.04%",
-   "dir": "up",
-   "asOf": "2026-12-24",
-   "when": "Dec 24"
+   "dir": "flat",
+   "asOf": "2026-12-28",
+   "when": "Dec 28"
   }
  ],
  "videos": [
@@ -4759,112 +4759,112 @@
     {
      "name": "10-year Treasury yield",
      "value": "5.04%",
-     "when": "Dec 24",
-     "asOf": "2026-12-24",
-     "change": "+0.89 pts vs. a year ago",
+     "when": "Dec 28",
+     "asOf": "2026-12-28",
+     "change": "+0.92 pts vs. a year ago",
      "dir": "up",
      "tone": "bad",
      "spark": [
-      4.59,
-      4.57,
-      4.68,
-      4.61,
-      4.63,
       4.58,
-      4.49,
-      4.47,
-      4.4,
-      4.16,
-      4.22,
-      4.31,
-      4.34,
-      4.23,
-      4.15,
-      4.38,
-      4.41,
-      4.19,
+      4.6,
+      4.77,
+      4.61,
+      4.53,
+      4.54,
+      4.51,
+      4.55,
       4.3,
-      4.49,
-      4.48,
-      4.47,
-      4.37,
-      4.41,
-      4.38,
+      4.22,
+      4.28,
+      4.29,
+      4.31,
+      4.17,
       4.26,
       4.35,
-      4.43,
-      4.44,
       4.4,
-      4.23,
-      4.27,
-      4.33,
-      4.26,
-      4.23,
-      4.05,
-      4.05,
-      4.15,
-      4.15,
-      4.18,
-      4.03,
-      3.98,
-      3.99,
-      4.1,
-      4.08,
-      4.13,
-      4,
-      4.11,
-      4.14,
-      4.12,
-      4.14,
       4.17,
-      4.19,
-      4.3,
-      4.24,
-      4.28,
-      4.16,
-      4.09,
-      4.05,
-      4.09,
-      4.21,
       4.26,
-      4.33,
-      4.33,
-      4.29,
-      4.29,
-      4.3,
-      4.42,
+      4.53,
+      4.58,
+      4.43,
+      4.4,
       4.36,
-      4.46,
+      4.38,
+      4.29,
+      4.4,
+      4.43,
+      4.38,
+      4.42,
+      4.22,
+      4.27,
+      4.34,
+      4.28,
+      4.28,
+      4.08,
+      4.04,
+      4.12,
+      4.16,
+      4.14,
+      4.05,
+      3.97,
+      4.08,
+      4.17,
+      4.11,
+      4.1,
+      4.02,
+      4.14,
+      4.19,
+      4.16,
+      4.12,
+      4.18,
+      4.18,
+      4.26,
+      4.26,
+      4.29,
+      4.18,
+      4.08,
+      4.02,
+      4.13,
+      4.27,
+      4.25,
+      4.42,
+      4.31,
+      4.29,
+      4.32,
+      4.34,
+      4.4,
+      4.41,
+      4.47,
       4.57,
       4.45,
-      4.47,
-      4.45,
-      4.46,
-      4.38,
+      4.55,
       4.48,
-      4.62,
-      4.6,
-      4.65,
+      4.51,
+      4.38,
+      4.55,
+      4.58,
+      4.63,
+      4.61,
+      4.63,
       4.7,
-      4.72,
-      4.72,
-      4.7,
-      4.75,
-      4.8,
-      5,
-      4.96,
-      5.26,
-      5.27,
-      5.19,
-      5.13,
-      5.05,
-      4.9,
-      5.1,
-      5.04,
-      4.94,
+      4.71,
+      4.64,
+      4.79,
+      4.83,
       5.01,
-      4.88,
+      5.11,
+      5.29,
+      5.28,
+      5.1,
+      4.96,
       4.98,
+      4.84,
+      5.15,
+      4.92,
+      4.93,
+      5.01,
+      4.86,
+      5.02,
       5.04
      ],
      "source": "Federal Reserve"
@@ -5311,12 +5311,12 @@
  "news": {
   "top": [
    {
-    "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
+    "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
     "source": "MarketWatch",
-    "link": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
-    "at": "2026-12-29T19:33:00.000Z",
-    "image": "https://images.mktw.net/im-76967397",
-    "desc": "Giving annual cash gifts is a common part of retirement planning, but proceed with caution."
+    "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+    "at": "2026-12-29T23:45:00.000Z",
+    "image": "https://images.mktw.net/im-88436405",
+    "desc": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”"
    },
    {
     "title": "How high could the Federal Reserve push interest rates in 2027?",
@@ -5343,12 +5343,12 @@
     "desc": "NPR's A Martinez speaks with David Wessel of the Brookings Institution about his predictions for the health of the economy in 2027."
    },
    {
-    "title": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
+    "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
     "source": "MarketWatch",
-    "link": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
-    "at": "2026-12-29T18:43:00.000Z",
-    "image": "https://images.mktw.net/im-73287394",
-    "desc": "After ripping off the fastest pace of growth in three years, the U.S. economy appears due for a big letdown in the waning months of 2026: potentially no growth at all."
+    "link": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
+    "at": "2026-12-29T19:33:00.000Z",
+    "image": "https://images.mktw.net/im-76967397",
+    "desc": "Giving annual cash gifts is a common part of retirement planning, but proceed with caution."
    },
    {
     "title": "When does the 2027 Social Security COLA start? See the dates.",
@@ -5375,12 +5375,12 @@
     "desc": "2026 was a year of low unemployment and high inflation. How did the U.S. economy stack up?"
    },
    {
-    "title": "Want to work less but not ready to retire? Here’s how to make the shift.",
+    "title": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
     "source": "MarketWatch",
-    "link": "https://www.marketwatch.com/story/want-to-work-less-but-not-ready-to-retire-heres-how-to-make-the-shift-0001cdf7?mod=mw_rss_topstories",
-    "at": "2026-12-29T17:52:00.000Z",
-    "image": "https://images.mktw.net/im-78457548",
-    "desc": "Author of “The Shift Playbook” and others who have made the switch share their advice on this big move."
+    "link": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
+    "at": "2026-12-29T18:43:00.000Z",
+    "image": "https://images.mktw.net/im-73287394",
+    "desc": "After ripping off the fastest pace of growth in three years, the U.S. economy appears due for a big letdown in the waning months of 2026: potentially no growth at all."
    },
    {
     "title": "How to help your parents avoid fall-related injuries",
@@ -5433,60 +5433,60 @@
     "desc": "Home sales are dropping, mortgage demand is weakening and mortgage rates are rising. All would normally point to falling home prices."
    },
    {
-    "title": "Home price growth slows to 1.9% as regional divide widens",
-    "source": "Realtor.com",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5vS2I2VE9yR0M2dnJlRGRLcFQ3Q1FsLVJKMlI4SGFPYVA2YTdPZXZ6dzRNTFFMSDNzMUVyVEdsR0lPME5JLVU0X3dXSnhBa20zNVV6T01Db2ZIRmc0MU5tcS1hWEtYUU5wUENmZkJuMldxVm9rUmpuaWxLZw?oc=5",
-    "at": "2026-12-29T15:17:59.000Z"
+    "title": "Compare Today's Mortgage Interest Rates",
+    "source": "NerdWallet",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5mYUhVU09pZkpOYUR0TEl5M0xtRHZMS082M0Z3LVZrWWJ1NWdTZUlYc25kY1l6N3JtSmliYm52OEdDSy1yUWh0MUtIcWo4Vk1aZWphWmZyTHNMc2pKTnN3TA?oc=5",
+    "at": "2026-12-30T02:19:01.000Z"
    },
    {
     "title": "Today’s Refinance Mortgage Rates | Rates Chart",
     "source": "NerdWallet",
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWlF1X1h3N25UOUQ2SXphbHpiZXlHb1l4eWdZOFhvT1FkTkNFNXVtc1pOVWhPRGNoYlJzcU1yZVp6NU83VUtoY3kzODItcDFIRWIta241QVFiNUc3dkdwOV9ydDlHWHhBWnBkeTlMQzlJM3YzY3c?oc=5",
-    "at": "2026-12-29T14:50:09.000Z"
+    "at": "2026-12-29T22:55:09.000Z"
    },
    {
-    "title": "Home prices jumped 2.5% in October even as mortgage rates hit their highest levels of the year",
-    "source": "Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPdWJNLV9QdklmUGVVZGZRQ3NsZFNLRUhraW9tcFFDX1VjUVpBbmFjeWdQZDFBMHdxX3lqcHRITHRXZEdyczZOU3VIVnZ1a3dZdmFkYmhodGprTmtXelo3dmdQS3ZwQUlUTDVxSUxUbWhrMWpnMFRLcHNGZ0doQWEtUVV1Wnp6V0VMMXNEdi1iVGlaSGt0c0NxeDVFVGRMZHByZmJPQ3UxaVB1X2FqbTh4ZEJ5a0tvMmRVckF3cEwtMlZ0Q2pmbXFLa2xvVXZDV19laTN3Ql9sUDk0QTQ2dWU4em4wX0lieTlD?oc=5",
-    "at": "2026-12-29T14:39:57.000Z"
-   },
-   {
-    "title": "Mortgage Rates Today: December 29, 2026 – 15-Year And Jumbo Rates Increase",
+    "title": "Compare Today's Mortgage Rates",
     "source": "Forbes",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE14RGZBd215WGFJTU5ENkJXY0VKSnBVdnc2a1BhLWt0X0lDTEtoVWJReXJMUUhiTDB0QXJCSFRhYzRVTmJRVXZyTHczOHlnVENMbnQybFlNekctMHdnek1TaFdsWkRzdkE1OUZ3WEFveUpoa0U?oc=5",
-    "at": "2026-12-29T10:41:57.000Z"
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBZWTRCWTZjV2FtYlpMOFBxWjVNRF9EbGN0QUJYRHVXY1VyMTdSdGc2blVoM2lFYkI0elJNRVY2VER1RTJZNGEwendkNEFGejdfZkNOVTRTa3FWSkdISHNTcmNfYlBTY3M?oc=5",
+    "at": "2026-12-29T17:21:00.000Z"
    },
    {
-    "title": "With mortgage rates above 7% and climbing, 'marry the house, date the rate' is an affordability trap",
-    "source": "Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUzhsN2xHbzNwYkM3dXBDT3BYaEZ1eDRPbzNzb3NiWm9wZFl6cHE2YVZPSUg4elJ2NFVQN3pVUjhIcVZaS3J3YktVdHFIOTdkNDNSaDNkWkZ1bXF0c0NGSlNidk4wd3hJUXB0WEM2UHFhRlBZRmlmN2RNc29MNTFOY1E3TVZDeXRaalM2azFIUXdfOVR1d1NlOQ?oc=5",
-    "at": "2026-12-29T10:30:00.000Z"
+    "title": "Mortgage Rates Forecast For 2027: Experts Predict Whether Interest Rates Will Drop",
+    "source": "Forbes",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kMlJHRWhRY2owbnpsZWhWOHVVZFR1ZmM3NzhqTUVEVnpHR2xlMHp0QnR2eXFwV2wzQ2FMbXZTN3lTLUJ5OHgxdnk0S3Z2Q3hEQ2pEYW9xcWhrRktVS3B0RXB0NkdnM0hPMzBReG5neWZ1TTdvVWs4bWgxdWFNUkk?oc=5",
+    "at": "2026-12-29T17:21:00.000Z"
+   },
+   {
+    "title": "Current California Mortgage And Refinance Rates",
+    "source": "Forbes",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBTQUNIZGV0dWJVaTZ5M2VlWTZiM2hiTzRhY1BYMFRiVFYxQ2tDdlFJenIyNnkxM1h3dFl4TW5BR3hIY3dSM2lUbFJsSlA5SEY1VDlEN09QVndwN2lOMXBuQXZPbWhhTVYwbWxsVjRhQy10NG0x?oc=5",
+    "at": "2026-12-29T17:21:00.000Z"
    }
   ],
   "inflation": [
    {
-    "title": "ECB official quits early, warns of inflation missteps and looming risks",
-    "source": "Howl.Link",
-    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5GVVU0MnhvTGVsT2RmZEpTMkpndzctbEtNQkVMT01XLXg3MmN4MVptdFF0SXNHSUtBSWNj?oc=5",
-    "at": "2026-12-29T19:52:57.000Z"
+    "title": "Will inflation come down in 2027? Why Americans and Wall Street don't agree: Chart of the Day",
+    "source": "Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYlhnNTUwZXBzQVd2SVlBZzNIaS1XZEJ5RHJfMGxBSWUyVjVyR1JDZG01dmJmRlZrcTZQUVNfUVNpOXk0clFzQ1EyQTQ4d3FRZVVkZ1FtQTFrN0w3TnFRVWt0Vkdha0QxQ3c0TWNSSlFMSW1admpfMjlLY0VYZTdIdXpxYXgtSTVsTWRNdnpZYkpaaW9zOHVpMlJvVkswT2RQRkF4SzFmX0xwek15cTVNNDVQX21DOWpaSjdMOW1aUjhaTkdGeHVSNVNWZTFhV3hUX2hNRGlBWlN2T19XUnZZeA?oc=5",
+    "at": "2026-12-30T02:07:00.000Z"
    },
    {
-    "title": "Could U.S. strikes on Cuba impact gas prices? What drivers need to know",
-    "source": "FOX 32 Chicago",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5MZGN0ZGpnT0Z2enhNa2JWRlJFTWhoU0ktbzh2VEhMSHlUQWw1b2VPNEZZTDlCMl9lZVoyejVVTnh1X045NVhRYXFvbWFIX2FENEJlNERuS2xmT2FiTlgyM1RRTDJfUdIBa0FVX3lxTE9SVDlEQ3lEQ1hOMW0za3ZJLUNnS2MtbzZCcHlwOW5aSTRzSkNRWEJ5M3AyTVdQdmRJTmxsRFQ2NkFFNDk4MGZKTWp5UEU5Ylp4b3pBNmJsdTZsUGJ0bFN0Ylp2ZXVMTGpQR1NN?oc=5",
-    "at": "2026-12-29T19:50:11.000Z"
+    "title": "Companies plan 2027 price hikes as Americans keep paying",
+    "source": "Fox Business",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbWRWSzgzZ0czLW1UVmd1VUI0elhJOWEwdUVFRVMxUzUyNGZTZXhJdE9aeUxhUDNfZC03T09CbDVlZ0JzLXUyX1E4b1pnSFJ1Z0xLa3hjaTBVSU9sYkRMQldOdGVNcE9ZWnYyN2FybnpPcE1FVTBidlNERXUwRGNDUHZsMXBLRFdjcldNN2MwVnF4M3fSAZgBQVVfeXFMTWEtSFVnR1U5ZWVXVlZ1dVJ4WS0xT25mZjFiQ2FFZzNvUlVlT3FxTkZrZkUwRnk3NVdldUR4Zm5zdkhBSVFDTVdMSVlVaXFfZUFUV1hEQWhPWTR4eTVndk5mZERQa2dGc0tyZVp6Ulp2WGZWaWNsUlF0Z0hvenVZTFBmUlNsNEZCQ18wWGJsY1BlNmlVcFNQR2I?oc=5",
+    "at": "2026-12-29T22:18:00.000Z"
    },
    {
-    "title": "Local Gas Prices Ease Downward Heading Into New Year’s Weekend",
-    "source": "KWKT - FOX 44",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSWQ1R09VZzdrTzBZVmxyN2U4VmZQRVNLeDFOUmN0UGt3QXFnekxreDJoSzFoNVBsdGJ0MHlTcUdkR3VtQTdoeTh3eHkxZW9ZQUlwNFZlbV91VGJyVG1qWnlHV0pkeXI4ZVZ1ZHdFZzNYMlZqSzgwaDNYM3ZHUml6X2xtZ1R5RWVReTU3RUZKd2Z6ajBnV0hiU3pSWFhYMVhVbEpsR2RyX2dscjI2TTdHaXNPRTVsUGtpNV9mc9IBwgFBVV95cUxQR0lGbHdWQlJTVFN1OG5zZ0phM3BhOERlb01QaE4xUFdKSEJ6bkR3cjVHd2FkcDU2RHMzSzh3Sy1Hem5RZVdCR3k3aHIxVGZHVDZ3VTdZQkUxRXJveTFnZnNhUUNDOGt1dkVtOVd3aEE4SjVJNEhUanB0QnNLS3g1aEpWVlYxVVgyaG1RYk5OejJWWG5Pa1F5ZWtvU0h3VHNRWlY0RzhnRjdmakZQQW5paElndzdPQ0lQQTZwOXMwUmFnQQ?oc=5",
-    "at": "2026-12-29T19:43:56.000Z"
+    "title": "Australian Stock Market Today: ASX Futures Nudge Higher On Persistent US Inflation Watch",
+    "source": "Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVmJ6ZUN6aUR0ZFRkUGdCT00zT0ZSMmRZbXZDOXAxcnBxNG9qSkdMWVBmcEh5cmhEUkVIUEpMZFlJTnl2dG5LZHlZSjFRcVJtaFhFUC1qdTRaUjhvUVFfZFJYZWxzT0hmek9EbTRHSkppclpzZlFBdnF0YXRKUjNTMUxsQTZ6X2ZyOTJoQVhGbEp0OWZjUFp4WUlZc3lORTA?oc=5",
+    "at": "2026-12-29T21:08:41.000Z"
    },
    {
-    "title": "Area gas prices edge lower heading into the new year",
-    "source": "The News-Gazette",
-    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZGtLel9iTXAtSURVSlNEYThmUV9iYnJ5bUhxb2szZXljQV9GY3BOaTRvVUZhc2Fmel9WWmVFZ0JsZWdPempZd0xGVlBLbjNtVTVWZlo3S3lvc0FvQWZZaF9pMmpVM1pUSDFfWWpmdjRWOU9DdC15VlcxOVRNelpCQm0wa01EalJ2emVKUU9hLVBrNWpIQnJzdWEweGpnY1hwWmk4ekxOMWM1cHdmME5sRC0yeTJPZWF6R2FvdkM5WEExallveXVRaEdPalVUbzVEOEJna3ZQa2xEQ08wX24wdjFWRkRfZnAtZWFKYXhn?oc=5",
-    "at": "2026-12-29T19:35:00.000Z"
+    "title": "US attack on Cuba: Who wins and loses financially?",
+    "source": "USA Today",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPS1pTaEc0aU51MGhudm41S2JvUFk1N0pnLVgtT1c3OEYyWVMtcnd5SlJ6SW00TDBtY29SVDdiQkhLdVl2YmFkMFk1SWNQcnQtMWd4VzNJbTVLM1dYMUVtS1JCWEE1eS1SUDZSQkQ4aEFEa1h5cnBPYmZMN2F6d19sRmtkZnFVa3pEZGxXZF9TN0IxNGFMdFZVbmg0Q19jdEZxNW5fdkZsX1EtR2ZnQkFtaw?oc=5",
+    "at": "2026-12-29T20:26:00.000Z"
    },
    {
     "title": "Key questions facing the Federal Reserve in 2027, from inflation to interest rates",
@@ -5495,75 +5495,93 @@
     "at": "2026-12-29T19:29:14.000Z"
    },
    {
-    "title": "Treasuries Fall as Attack on Cuba Fuels Fiscal, Inflation Fears",
-    "source": "Bloomberg.com",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY0pBbkhqWC1rSmhUUDVyaDhjdlpuWjVnQkJ6TXZlVHZFYU1qN0o3MTEyb2RwemJnWjhaNlVCc3NsX2lrcFZuUTFna0xQZXFUOHRhNFdWR1M3ZFYxZVRWNEExd0pHMGx5S1hJWDRvalJOODZ1clB0WndMTm5JS2V3aXoyalhHeGJsaEJJWmd4MGJXc2NDRHpMZDdvYURCdmhuNURoeUg2MTJ0dnNRLV9QbjM0TQ?oc=5",
-    "at": "2026-12-29T19:10:42.000Z"
+    "title": "Inflation Pressures Impair Regal Rexnord (RRX) Share Price Despite Intact Thesis",
+    "source": "Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeE9QTHFtd3NVUlNkenlOSzkwOFRuWlB6MFVUNjRrVUdLUUtIY2pDZDlpZ291WnVyTFlvUjFWd3lhRjA0aGdFZDBuaU9lT0xkSmlNbFpRZzlQaWR6endKOENnNURwTFU5Rm5qTkpFV2ZLek5PNU5MZmtSRW9zZ3FKNmtwUXhIel9zc0E2NU54ckJ0NUV4Nm1tdHFFcmU3WWJBU0t3Z1FQTV8?oc=5",
+    "at": "2026-12-29T17:35:36.000Z"
    },
    {
-    "title": "Inflation outlook: Food prices, weak winter sowing and West Asia risks cloud 2027 outlook",
-    "source": "TradingView",
-    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOV3hFSDVRdENYcFF0VzNzck9UOTRjV1dudmdqX1dlMjl4Y21Oc3F5UVVBakx3VFBpWktaMTBYVkYtUk9ROHhlSXBrT2VhN3JmWVVQdUJXS2pPZmcxU2J0R2tOcVhjUEY5MGxkY2pVZV9NRDV5ZEJBMWlUWkZiU0hZckhYeWpZUmRkMU16QVhMODB2S0hnb3lSYWpMdjRuVGZUdXQ5MXNvX1FOZTFYZVJYZHg2d0t0S2U0Y2JXN1FxYVFCMHFrOUtmWWJGZV9xa0VKTzhXS0lZOHBBSVRf?oc=5",
-    "at": "2026-12-29T19:10:32.000Z"
+    "title": "Carsten Brzeski on global economic growth, inflation and central bank policy",
+    "source": "CNBC",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOGFzaDMzdmNTNjdnQW50Q1BMak5NcXdfc1BFQXZQTEQxLUlVQ0F3R1VqUUdwVzlFZTBiZXZKbDdOZFBWeXR3dzg2UGFvRDBhSWhBTTl0YjlTWlRtWGc0aEZ4STBVZXlOOXRSRWdkeEljdkF4YnF2NjFzZ25mYU03R1FITzIwTUd3blVjZXZSdmNLQjVvdnBnSmQ4ZnVIa0RkMmZwVEJqdTNfUndBZF9kV0loTGZhdmQ4VGc?oc=5",
+    "at": "2026-12-29T12:08:09.000Z"
    },
    {
-    "title": "Runup in revenue for Pennsylvania schools outpaced by inflation",
-    "source": "North Penn Now",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQVkxUzFXY0hUMlNFUjJmQ0JVMUllLTNEZTlvb01uY1ctX3RSOW9xeWpPOXlDWm9KWWhlMEJYNzA4ZXJKVTk3WWlVcmQ3bEFrdWdaTldyMy1xWHFpRUdiY0tFYjRVaGRXQUhuRFZkTGhkWVVpLUYzRTA4R1Q4MUhIWXRSYy0xX2tzN1JuaFV3RkdVZ0o1UmUwQUZYcmIwajNFclE?oc=5",
-    "at": "2026-12-29T18:56:00.000Z"
+    "title": "Record-high gas prices, AI and inflation: the 2026 US economy in six charts",
+    "source": "The Guardian",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYQy0xNWxvU2F6dVJDazJmWmI4b1FyYjM5U215SmhWVG5LTDdPLUk3a0VNZ2J0VkhJSTNNenhyc2o1b21FRDduOS01SkhsbTVZbDRiSzNPSUtqUEZUM3JJQkZqWndpaXNuQ3BJMmxHdWhpYkxaajRjWlVMMEphbFE?oc=5",
+    "at": "2026-12-29T11:02:00.000Z"
    }
   ],
   "jobs": [
    {
-    "title": "Tech layoffs 2026: Tracking the job losses across Spotify, Qualcomm, Amazon, Intel, Apple, Meta and others",
-    "source": "Yahoo Tech",
-    "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNb29sLTdIdHBpTlpEU095blRnYkt4V0N5YzBsSlFrdnRjME5FWEQwY3dOaVpQU19jWFdDaUJMeXo4VFlRaG9od0hxbEdyQnR6N1NITmVQNVBrM0tOdTRxYWp2V0J1UkRWeWhJcnFQSU96M1lIYUFZanNDeWVoRVR5dHFRRmEwQ1Nlbk9NN2pqcTZlRHNYYnUzbFo0VzVGYUZUSU03TEk1UGE2QjU0SmhrS3VQNjZTWjR2dnBjSldORnpNOHBjcU4zUDkyTXQzcGZUeGd0Q1dQRDdfelY2LUNsZ3NRTE42d2NZQTZSdzhMUHRxMFRGWEJjZzJSZnQ?oc=5",
-    "at": "2026-12-29T19:16:20.000Z"
+    "title": "By The Numbers: Dalton area economy",
+    "source": "Dalton Daily Citizen",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9QR1RaWlpQSy1WZVRXSUZPdDdUTnlFX1ZqMEdoVnl2Zldvenp0dmtOdXpIend5Ny05dUpuaXNGak8zNlRMbm5FNmttY2ZKOS1JanZQU0h3MG9mdThSdWhEeUtab0VLTmNpWlB6TGxtdmM1cHl3XzFzOERmSkQ?oc=5",
+    "at": "2026-12-30T06:25:57.000Z"
    },
    {
-    "title": "See which companies made the biggest Michigan layoffs in 2026",
-    "source": "MLive.com",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdUhXVFdaekdWTGpneHAzR2VTdVVZTlNHMDY1RXlzNHQ1dFp1ck1lbGF3YjY2ZFVvOGt2LXhTNjI5WW92VWF3X3J0Y2JkZjBGX0hKZ19xQ2ROXzVzQ1ljZlJrMkhad1RrUkI5Q2dNSjY5c1lic0FzLUxkTmE5aFp3dWJiT1F3VUxEUXA1WEtYaExuUzB3ZHNvQklpajVFZGp2ZnFr?oc=5",
-    "at": "2026-12-29T19:16:00.000Z"
+    "title": "Texas Workforce Commission services offline amid cybersecurity incident",
+    "source": "KSAT",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUDc2d3phY0swY1VoaDJkZ25OZzFoanByemlYWVNBS2kwWDNkemdKMUl0QkpnNk1lNms1VzZLU1JxdWJyU181eUJoVm5HSFVGb3d4VG5WdElIT2h2U0hxOW5Pa1IyQzNTRi02VS1MM2E1SlhzTWlHOVp5c0Q2TVRkQzVWUERhWTBSa0tMUlk5b2I0RDN1bk14cHNteXI0VTdrbHVVRjNpMzhrMG9LVEhOb1N3VGNTdw?oc=5",
+    "at": "2026-12-30T04:53:31.000Z"
    },
    {
-    "title": "Portugal: Unemployment in footwear sector down 28% in last two years – producers",
-    "source": "Macau Business",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTV9TV1FkOGFBZFBjWVJoeV95RUtKTWJGOFNicl93VnczdzYweDJiSTRRMUU3eVhwTFdtX2JXdUlwMENCSGFsOHpYWk55aGZtVlBmd3M0T2pNNGJwVVdLOFZ0aFYtcENmY2Fvc1ljQ2Nwc1k3TkNDN3A5WDM0NG9WN2RDdG13MndLYWEzR0NwZmxxbWMwbkdaREJjSnJlOUlxZFNPMkR3?oc=5",
-    "at": "2026-12-29T19:05:22.000Z"
+    "title": "InfoCision cuts more than 500 jobs, citing lost customer",
+    "source": "Cleveland.com",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONHEzSGRfUUo5Q1R3aGxKVUVsZGlFbXBCQmowYXl2NXQxVHNFUzBzNTFXUzN3cnFhUTdNT2o0MWdhd0hfQllSSEpXbEtJM01xbFVwXzBPdlMycjRtSlVFWFhoZURETDlnR3UyR3A2Nl9nN3NxLUtSN29uUVNCeUJ3clk3NEFaTGNlOTY0cktic2ZaUDl4aVMwaQ?oc=5",
+    "at": "2026-12-30T04:50:00.000Z"
    },
    {
-    "title": "Unemployment Remains Below Five Percent in Most Counties",
-    "source": "The McKenzie Banner",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE93MjNxRVpEUGoxS1ZHQVB3a1NTaGdRUjJrZVJjSUMtR2dRTFpNLXBzR0dWV09uaUVELXRkLWhMSUluVTdjZzVoNHhueFJPUlhJRWR2ZEJ3UzE0bVlIUE1STGNmbmE1MEwyN0JvR0JIcDhrQUJ4THc?oc=5",
-    "at": "2026-12-29T19:00:34.000Z"
+    "title": "DEW: County among state’s lowest unemployment rates |",
+    "source": "Pickens County Courier Newspaper",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeU92V2xyUlBHcDI4VU4tdkhaQ2taTjc2QVE3aGZ0R1NhZWZNTTRORFhMajVBdDdDVElZWEZwbzJyRGNOM290UUprQ0pmRU1ZMXR1S1YwMzdvbmota2pPWjBGUkROWTNLZEdDbGl4MUg5b1FCdUhLOXJBWlgzMXBSUnN6Tnk4M2xvR3VsYg?oc=5",
+    "at": "2026-12-30T04:15:12.000Z"
    },
    {
-    "title": "Here's Why Black Women Are Being Hit Hardest In This Job Market, According To New Data And Economists",
-    "source": "Blavity News",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOE1xcDdySmNFc0Rnb190bkZmeFZ5OTNCXzZPRGNza2Y5aWtkOTNOUjNEb0NuNHg2RFlvMmw4b3U5MGVtaWRka0RtVlZacHFueDVaTmlrTzVwTVNwZTFFUjRCdGlDc2xVRjc3UVV3bUh6alhsQ25PZlNaNzc2bmJmSFl3?oc=5",
-    "at": "2026-12-29T18:52:53.000Z"
+    "title": "Metro Detroit residents fear losing homes amid struggles to access unemployment benefits",
+    "source": "WXYZ 7 News Detroit",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcVp1aW1rcTJ6V0huajBMSjAxMzlwb2dtM3R1ZnRuT19oRml5MVE1OTdJNmRNVzZCLUl0ZVV5WDBvYy1IRmppazR2U0xPOXllTlVTcWVMaEJfQllxUTBVNU13WkxFLTV1eTY2X2JHb1FUY0VvZWZsMlFLWlpCV0xMWFV1bmttYUZNUTJsck81TnFGYnNBS3N4c2djSFl2b2V6YWZ1MHpqTGV4WmZWYno3Mlg3eWI?oc=5",
+    "at": "2026-12-30T03:59:07.000Z"
    },
    {
-    "title": "Evanston unemployment at a nearly two-year low",
-    "source": "Evanston Now",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1RRUt0R0s1b1VDVjdEalZqRVo5ZFZzN0JoRVBRcG9LdGRET2VBbjRuZEtiR1F0c1BKVE10RHA4NlNKMnJyZEVRNXoyUHhQZ2Q4ekhQN0RsUFdzdTEzUXVGMGNId1JNdw?oc=5",
-    "at": "2026-12-29T18:51:14.000Z"
+    "title": "NY State unemployment system experiencing frequent issues since upgrade, here's what to know",
+    "source": "WGRZ",
+    "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQb2Y1TnZFLXluWGZpX0VuZU1zajVOTmxmeUdQMGJEdk82aG5SNV9NZTJEMk42ZklpSDhhN3h0emRGcGtlWWpob29XYWV0Vy1vTjg1LURlMklERHotUlNWT1RXSjBUSHlUa3dZSGVXaDczbXpSeno3bWdEampiSGtpNzkySHRhMkgxaVg5S3JoSU9TVllYeDJVWW1Gcmk4U21yWUpCV1Nzb1lJNzc2Q1ZXWTlEaUVzbjNJU01TV2F5aS1iV2sxaHJ3MW9GS1E1TXJhYTN3MThDWDYwQjB4d19nZG5JUmNjSzkyNkpZQTFid1BkLW5zVFVSZXNuM3dFMmdo?oc=5",
+    "at": "2026-12-30T03:41:00.000Z"
    },
    {
-    "title": "The year in Amazon: New highs, record layoffs and a $220 billion spending spree",
-    "source": "GeekWire",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdXE0b3ZRZWltZS1LdlFBUzdwY2lvdkw1dmlIQl9rejJ4bEN0Q196a1dOemNGNE80Z01OdWoxRk9QZU50MkRiMXNPNE9ETmxGNWNZd0h3N3pLMEVqc24zVWZrX2xTOGVZR1FMWk1LTG9adkVEY051TzZmS1FBdmo0WGVsRGxZOXdZUl9mcjZHaTdDcm5EVFB5MlJnMGdKd1U2T0pWSmRNSlhSVnM?oc=5",
-    "at": "2026-12-29T18:46:06.000Z"
+    "title": "The Pfizer layoffs: Workers forced to pay for capitalist anti-science",
+    "source": "World Socialist Web Site",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5DRzdEQXRudXdnVUpXZEktd0Q3R3ZFb2RYdk5BX2JoTlJxZy1oTGE5SjJvdjRwWjEtcTJpVkRCZzJFZFZOZURzTHNoN0RHaFNIUHJ4ckk0SWVza1gyQS1OanJpc2p4WkpQ?oc=5",
+    "at": "2026-12-30T03:18:14.000Z"
    },
    {
-    "title": "Texas extends deadline for disaster unemployment assistance following summer floods",
-    "source": "crossroadstoday.com",
-    "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQWFRzRloyMXNiUGVsbnVTOUZYdzdBU0NoTHB2NXJ6dzNBaWZNYnZOdW8zZ0hMMDdoV2VEMDN3dGwyQ2VuSk8wRVljZWVQcExFeGdtVlhCay1Nc0hpZnpsREdsaVlNdGpkZEpwMXJ2X3ZoekN4UzZZYVlvMU4xYmhzUmNOM0Z5Wnd5aFNkTlBUb1NxSUdBQ084b2dIai1oWkZiWTRJcVNhbFlGMEhuczE1dGc2REp6bDNRN0FYWUkwZnhNalgyeXZOQjF1OFBHT1Z2MkZKdnJwUnlzMnRpWndJUFFnRVd2OERWelRTa09mUzI3bDhjam5fZFdBN2NzSkd4V2UtS3ZLeUhlMGZXbFE?oc=5",
-    "at": "2026-12-29T18:46:00.000Z"
+    "title": "Michigan unemployment benefit maximum to rise to $614 a week",
+    "source": "WILX",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPM3RwRnNVZlVjT2ZZYS1jbE02aU1KTUJCcUhMZl90cXp3QWdXUkduQnJUMlZOLTVNYWVaV1BteEZhRGZ6SjU2aTBuM0ZDaXJELVItbUFyUjBxZ1dFVDlhLXRGd2Rjdm9EZ0UwdlpMMjR0UkN1N2YxdTZYTG1CYXRTM21BT0U0eWdhaVBYedIBoAFBVV95cUxPa1h5LU5URENnYXBiWC05aFRzZHpaMWVWclZBZHpURmJLRkp6MUpoRWl1RlM2VXJSMjEwVEYxMTVtRkNpRjdIUl9tYmdGSkpFNWk2Tk9SVFgtWkRvZEoyV0dBd1hTRFRGNzRhLWI0eUxaQm1UQUJlVEFoTUUxT1hTWkdGaDdGeUdzMGZuYVltQkxBeFRJMWZuQnNBdnVpanlH?oc=5",
+    "at": "2026-12-30T01:21:00.000Z"
    }
   ],
   "debt": [
+   {
+    "title": "U.S. Stocks Fall Amid Higher Treasury Yields, Light Trading",
+    "source": "WSJ",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQekJvOXZFdmdoVTZfd2RTdEhtNG95Unk5SlJ0THFmTF9LRVN6LXJQQm51bGs5MmxRRFRKQ2hwRFRta0dKWF9HdXlEckZ6S2t4MWZWSjJxTTVCMTNGbDFwRGtia0RPcURmUGF4VDlnZFhVOVF3WGRhNzFadkVfWFRUbGtBckxWS2pvbmplcElYZklvV0Nuc1M5eXJrUDItR2xqWlhB?oc=5",
+    "at": "2026-12-29T21:35:00.000Z"
+   },
+   {
+    "title": "Stocks Drop as Treasury Yields Rise: Stock Market Today",
+    "source": "Kiplinger",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUUxYeDE2ZTdScTVYWGRKQ0gtNUlvY1JhZ0xjWHZPN2p1TFVzQXdBOWMweGtRTEhCbmdibk56Mm9fTlg2b05DR0hFdkNPOTJ4WXNIcm9HSHdZSExLbWZ4Q0JEc0M4eVpFY20ybFFtaFZ4MjZUME51b2RXdnl4ZTVPRkF3cHg3NkE4Tk50N2FfUWJGeG9NUzFvcWM4QnhYZw?oc=5",
+    "at": "2026-12-29T21:10:26.000Z"
+   },
+   {
+    "title": "Treasury and European Yields Rise on Improved Risk Sentiment, Oil Gains",
+    "source": "WSJ",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQWFSbjFFamhMYmY0bzBkLThIWEd1ZDBCaEtRaExOT0ZFX3haeFNFVlJ3WlZjQ0d0UkNiN2JteWZEVEozNWVxNlU4MHNrMmFrNTgxUF9VN1lyc09CNzdORXRQd2U2ZHlvbHcwQTd2WkJsUTdEM29GZzRxcm1BaFNJRjFSZVVYeEkyNm56MmRCQ3FpdGhsZXBJaXozTjVmeWQ0VS12RlNLTU9NR1pRa090N09fMFBjUQ?oc=5",
+    "at": "2026-12-29T21:02:00.000Z"
+   },
    {
     "title": "U.S. Stocks Slip as Treasury Yields Climb",
     "source": "WSJ",
@@ -5577,13 +5595,7 @@
     "at": "2026-12-29T13:46:46.000Z"
    },
    {
-    "title": "Treasury and European Bond Yields Climb Due to Geopolitical Concerns",
-    "source": "WSJ",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQWFSbjFFamhMYmY0bzBkLThIWEd1ZDBCaEtRaExOT0ZFX3haeFNFVlJ3WlZjQ0d0UkNiN2JteWZEVEozNWVxNlU4MHNrMmFrNTgxUF9VN1lyc09CNzdORXRQd2U2ZHlvbHcwQTd2WkJsUTdEM29GZzRxcm1BaFNJRjFSZVVYeEkyNm56MmRCQ3FpdGhsZXBJaXozTjVmeWQ0VS12RlNLTU9NR1pRa090N09fMFBjUQ?oc=5",
-    "at": "2026-12-29T13:07:00.000Z"
-   },
-   {
-    "title": "Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes",
+    "title": "10-year Treasury yield tops 5.06% as investors look ahead to Fed minutes",
     "source": "CNBC",
     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9hYnhlVmdsRzBiYzN1NHpnd3VFRmdscm1wUXBaeFdiVEJQeEhpQlRKN0RkMk5mNkQ0a3RMdEFHcm9GNnhvRXZLd2FFMUxvQ1MyREdDRzlUQzBQdWV6UDM2ZmtOWkZMZDltUkZ4Nk1JMDYxb0HSAXhBVV95cUxNMC03ZG1SeWk2Nkk5ZFlaRHluRnJ4WDVtQzJVX21YMTZVNWR6clFGWVdPSktyQnduYWdnanBzdk5BWkluTTdSWUJ3cUxNMS1TdEppbGdnbVZYTmhsR3JDWU1XNTNXSXpDLXo2WnVadlRWdmE0WW9SY1o?oc=5",
     "at": "2026-12-29T09:23:15.000Z"
