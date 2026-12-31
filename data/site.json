@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T19:34:36.899Z",
+ "updated": "2026-12-31T06:25:29.229Z",
  "ticker": [
   {
    "name": "Mortgage, 30-yr",
@@ -31,10 +31,10 @@
   },
   {
    "name": "10-yr Treasury",
-   "value": "5.04%",
-   "dir": "flat",
-   "asOf": "2026-12-28",
-   "when": "Dec 28"
+   "value": "5.07%",
+   "dir": "up",
+   "asOf": "2026-12-29",
+   "when": "Dec 29"
   }
  ],
  "videos": [
@@ -4758,114 +4758,114 @@
     },
     {
      "name": "10-year Treasury yield",
-     "value": "5.04%",
-     "when": "Dec 28",
-     "asOf": "2026-12-28",
-     "change": "+0.92 pts vs. a year ago",
+     "value": "5.07%",
+     "when": "Dec 29",
+     "asOf": "2026-12-29",
+     "change": "+0.95 pts vs. a year ago",
      "dir": "up",
      "tone": "bad",
      "spark": [
-      4.58,
-      4.6,
-      4.77,
-      4.61,
-      4.53,
-      4.54,
-      4.51,
+      4.62,
+      4.62,
+      4.79,
+      4.57,
       4.55,
-      4.3,
-      4.22,
-      4.28,
-      4.29,
-      4.31,
-      4.17,
-      4.26,
-      4.35,
-      4.4,
-      4.17,
-      4.26,
+      4.52,
+      4.54,
       4.53,
-      4.58,
-      4.43,
-      4.4,
-      4.36,
-      4.38,
-      4.29,
-      4.4,
-      4.43,
-      4.38,
-      4.42,
-      4.22,
-      4.27,
-      4.34,
-      4.28,
-      4.28,
-      4.08,
-      4.04,
-      4.12,
-      4.16,
-      4.14,
-      4.05,
-      3.97,
-      4.08,
-      4.17,
-      4.11,
-      4.1,
-      4.02,
-      4.14,
-      4.19,
-      4.16,
-      4.12,
-      4.18,
-      4.18,
-      4.26,
-      4.26,
-      4.29,
-      4.18,
-      4.08,
-      4.02,
-      4.13,
-      4.27,
       4.25,
-      4.42,
-      4.31,
+      4.28,
+      4.32,
+      4.25,
+      4.35,
+      4.2,
+      4.34,
       4.29,
       4.32,
-      4.34,
-      4.4,
-      4.41,
-      4.47,
-      4.57,
+      4.25,
+      4.37,
       4.45,
-      4.55,
-      4.48,
+      4.54,
+      4.41,
       4.51,
+      4.41,
+      4.34,
+      4.24,
+      4.42,
+      4.5,
+      4.35,
+      4.34,
+      4.22,
+      4.29,
+      4.3,
+      4.26,
+      4.22,
+      4.04,
+      4.06,
+      4.16,
+      4.12,
+      4.13,
+      3.99,
+      4.01,
+      4.11,
+      4.11,
+      4.14,
+      4.06,
+      4.09,
+      4.17,
+      4.18,
+      4.17,
+      4.14,
+      4.15,
+      4.15,
+      4.26,
+      4.24,
+      4.21,
+      4.09,
+      4.08,
+      3.97,
+      4.15,
+      4.28,
+      4.39,
+      4.44,
+      4.35,
+      4.31,
+      4.26,
+      4.31,
+      4.39,
       4.38,
+      4.59,
+      4.56,
+      4.47,
+      4.56,
+      4.47,
+      4.5,
+      4.44,
+      4.56,
       4.55,
-      4.58,
+      4.67,
+      4.67,
       4.63,
-      4.61,
-      4.63,
-      4.7,
-      4.71,
-      4.64,
+      4.68,
+      4.65,
+      4.66,
       4.79,
-      4.83,
-      5.01,
-      5.11,
-      5.29,
-      5.28,
-      5.1,
-      4.96,
-      4.98,
-      4.84,
-      5.15,
-      4.92,
-      4.93,
-      5.01,
+      4.95,
+      4.94,
+      5.18,
+      5.24,
+      5.22,
+      5.09,
+      5,
+      4.94,
       4.86,
+      5.12,
+      4.92,
+      5.06,
+      5.01,
+      4.84,
       5.02,
-      5.04
+      5.07
      ],
      "source": "Federal Reserve"
     }
@@ -5311,12 +5311,28 @@
  "news": {
   "top": [
    {
-    "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+    "title": "Fed Officials Said Progress on Taming Inflation Had ‘Stalled’",
+    "source": "The New York Times",
+    "link": "https://www.nytimes.com/2026/12/30/business/economy/inflation-fed-rates.html",
+    "at": "2026-12-31T03:30:48.000Z",
+    "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30dc-fed-minutes-gljm/30dc-fed-minutes-gljm-mediumSquareAt3X.jpg",
+    "desc": "Minutes from the Federal Reserve’s December meeting showed that some policymakers supported a half-point rate increase to help bring inflation closer to the central bank’s 2 percent target."
+   },
+   {
+    "title": "My husband, 62, wants to retire and visit Japan. Is it selfish to ask him to wait?",
     "source": "MarketWatch",
-    "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-    "at": "2026-12-30T19:30:00.000Z",
-    "image": "https://images.mktw.net/im-88436405",
-    "desc": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses."
+    "link": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
+    "at": "2026-12-31T01:45:00.000Z",
+    "image": "https://images.mktw.net/im-35585606",
+    "desc": "“I don’t like the idea of him being retired while I’m still working.”"
+   },
+   {
+    "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
+    "at": "2026-12-30T21:20:02.000Z",
+    "image": "https://i.guim.co.uk/img/media/c176fd503e10330da191fa35eccb5f10c10a8351/330_0_3298_2639/master/3298.jpg?width=700&quality=85&auto=format&fit=max&s=e8d3554c1b7566432efe2120cee99f1a",
+    "desc": "‘Almost all’ policymakers suggest further rate increases to come – and some open to more than quarter-point rises Nearly all US Federal Reserve officials ⁠at the central bank’s 8-9 December meeting saw the need for furth"
    },
    {
     "title": "When does the 2027 Social Security COLA start? See the dates.",
@@ -5343,20 +5359,20 @@
     "desc": "2026 was a bumpy ride for drivers, as they navigated high and fast-changing fuel prices. They made their displeasure known in the midterm elections."
    },
    {
+    "title": "Kering CEO’s remarks about ‘crazy’ consumers show the luxury industry is losing its way",
+    "source": "MarketWatch",
+    "link": "https://www.marketwatch.com/story/kering-ceos-remarks-about-crazy-consumers-show-the-luxury-industry-is-losing-its-way-2a858124?mod=mw_rss_topstories",
+    "at": "2026-12-31T00:22:00.000Z",
+    "image": "https://images.mktw.net/im-86912469",
+    "desc": "Comments made by Luca de Meo, CEO of Gucci parent Kering, show the luxury-goods industry doesn’t care so much about its wealthiest customers."
+   },
+   {
     "title": "Trump probably violating constitution with Truth Social posts fed to Wall Street, judge finds",
     "source": "The Guardian",
     "link": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
     "at": "2026-12-29T21:59:52.000Z",
     "image": "https://i.guim.co.uk/img/media/ed8a0d9daef6517e50fe6da388de7a74c021f57e/578_0_3993_3194/master/3993.jpg?width=700&quality=85&auto=format&fit=max&s=a06a42aff0660fffe7a363be565cd1f6",
     "desc": "President rebuked over service giving firms access to market-moving information sooner than general public Donald Trump is probably violating the constitution by letting Wall Street firms pay $100,000 a month to receive "
-   },
-   {
-    "title": "Should a 35-year-old buy a mobile home? Can you sue your landlord for not fixing the elevator? These were our most-read Dollar Signs columns of 2026.",
-    "source": "MarketWatch",
-    "link": "https://www.marketwatch.com/story/should-a-35-year-old-buy-a-mobile-home-can-you-sue-your-landlord-for-not-fixing-the-elevator-these-were-our-most-read-dollar-signs-columns-of-2026-277f39c3?mod=mw_rss_topstories",
-    "at": "2026-12-30T19:28:00.000Z",
-    "image": "https://images.mktw.net/im-42289524",
-    "desc": "Handling high housing costs and annoying co-workers were prominent themes in this year’s questions"
    },
    {
     "title": "\"You milk them like cows,\" Gucci parent CEO says of big spenders",
@@ -5383,28 +5399,12 @@
     "desc": "NPR's A Martinez speaks with David Wessel of the Brookings Institution about his predictions for the health of the economy in 2027."
    },
    {
-    "title": "Record-high gas prices, AI and inflation: the 2026 US economy in six charts",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/29/us-economy-in-charts-2026",
-    "at": "2026-12-29T11:00:50.000Z",
-    "image": "https://i.guim.co.uk/img/media/2b65aa4d95b0c1a7511955dd159cca09df6019cb/0_0_3000_2400/master/3000.jpg?width=700&quality=85&auto=format&fit=max&s=307cfe31ab5335c3ac36348e64c2168d",
-    "desc": "Economic data from 2026 shows why the US economy has felt unstable for many during a rollercoaster year It was a rollercoaster year for the US economy: war in the Middle East, record-high gas prices, the two largest shar"
-   },
-   {
-    "title": "Fed officials backed December rate hike, signaled support for future increases after inflation ‘stalled,’ minutes show",
+    "title": "‘I have no financial safety net’: I’m 66, rely on Social Security and have just $500 in savings. What hope do I have?",
     "source": "MarketWatch",
-    "link": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
-    "at": "2026-12-30T19:10:00.000Z",
-    "image": "https://images.mktw.net/im-92840448",
-    "desc": "The Federal Reserve was so worried about unyielding U.S. inflation in early December that top officials signaled they were willing to raise interest rates more aggressively to send a clear message to the public they were"
-   },
-   {
-    "title": "How high could the Federal Reserve push interest rates in 2027?",
-    "source": "CBS News",
-    "link": "https://www.cbsnews.com/news/fed-rate-hikes-2027-inflation-jobs/",
-    "at": "2026-12-29T19:29:14.000Z",
-    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/09/16/80e61f30-9716-4d1f-8b29-d335f59668b7/thumbnail/1200x630/e52dc0b910cfe3a45ea54aee7bb67ec4/takeout091626.jpg",
-    "desc": "Some economists question whether higher interest rates can actually tame inflation, while others warn of harm to the job market."
+    "link": "https://www.marketwatch.com/story/i-have-no-financial-safety-net-im-66-rely-on-social-security-and-have-500-in-savings-what-politician-speaks-for-me-be2126cb?mod=mw_rss_topstories",
+    "at": "2026-12-30T20:15:00.000Z",
+    "image": "https://images.mktw.net/im-91335118",
+    "desc": "“Sometimes I wonder whether wealthier Americans should trade places with people like me.”"
    }
   ],
   "housing": [
@@ -5449,16 +5449,16 @@
     "desc": "Home sales are dropping, mortgage demand is weakening and mortgage rates are rising. All would normally point to falling home prices."
    },
    {
-    "title": "The Iran War Sent Mortgage Rates Back Above 7%. Will U.S. Strikes in Cuba Trigger Another Shock?",
-    "source": "Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQalVjaWpaaW9mVTI5QWh1YjBlS1lHTl9IQ193WjVOZE14WEprT2JmRE54b1VXYUh3S0xmYUh1c0ZHWVhiRGN4Y2YxYTRSamFaSWIwTmpxNUVKWjdCUVNpY09aVWF5SENvTk9WQ29xSHRzaDRsTWZONU5EMHBaTlhuSXlfU1ZxenZqNVZtejlkeDMtNFFa?oc=5",
-    "at": "2026-12-30T18:32:40.000Z"
-   },
-   {
     "title": "Today’s Refinance Mortgage Rates | Rates Chart",
     "source": "NerdWallet",
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWlF1X1h3N25UOUQ2SXphbHpiZXlHb1l4eWdZOFhvT1FkTkNFNXVtc1pOVWhPRGNoYlJzcU1yZVp6NU83VUtoY3kzODItcDFIRWIta241QVFiNUc3dkdwOV9ydDlHWHhBWnBkeTlMQzlJM3YzY3c?oc=5",
-    "at": "2026-12-30T16:53:47.000Z"
+    "at": "2026-12-31T00:50:12.000Z"
+   },
+   {
+    "title": "The Iran War Sent Mortgage Rates Back Above 7%. Will U.S. Strikes in Cuba Trigger Another Shock?",
+    "source": "Realtor.com",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNd29qMFVQZzdWVkRvdHFuOUk1RnAxckE3NUtQbjFwb0UtZnJsbzN5cm1HaThXc3VSZDV1dWtlSFJ1dTBydzJHT1FPSF8wNWVEWjRHRXdFLUZPaXl6VmFaRzR2OFNqdUxxaXBVejJ0blFyNGdVR0t1WHFZSmVTSkZUakF3?oc=5",
+    "at": "2026-12-30T18:32:40.000Z"
    },
    {
     "title": "Home Depot (HD) Detracted in Q3 Amid Frozen Housing Market Conditions",
@@ -5469,12 +5469,20 @@
   ],
   "inflation": [
    {
-    "title": "Fed officials backed December rate hike, signaled support for future increases after inflation ‘stalled,’ minutes show",
-    "source": "MarketWatch",
-    "link": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
-    "at": "2026-12-30T19:10:00.000Z",
-    "image": "https://images.mktw.net/im-92840448",
-    "desc": "The Federal Reserve was so worried about unyielding U.S. inflation in early December that top officials signaled they were willing to raise interest rates more aggressively to send a clear message to the public they were"
+    "title": "Fed Officials Said Progress on Taming Inflation Had ‘Stalled’",
+    "source": "The New York Times",
+    "link": "https://www.nytimes.com/2026/12/30/business/economy/inflation-fed-rates.html",
+    "at": "2026-12-31T03:30:48.000Z",
+    "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30dc-fed-minutes-gljm/30dc-fed-minutes-gljm-mediumSquareAt3X.jpg",
+    "desc": "Minutes from the Federal Reserve’s December meeting showed that some policymakers supported a half-point rate increase to help bring inflation closer to the central bank’s 2 percent target."
+   },
+   {
+    "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
+    "at": "2026-12-30T21:20:02.000Z",
+    "image": "https://i.guim.co.uk/img/media/c176fd503e10330da191fa35eccb5f10c10a8351/330_0_3298_2639/master/3298.jpg?width=700&quality=85&auto=format&fit=max&s=e8d3554c1b7566432efe2120cee99f1a",
+    "desc": "‘Almost all’ policymakers suggest further rate increases to come – and some open to more than quarter-point rises Nearly all US Federal Reserve officials ⁠at the central bank’s 8-9 December meeting saw the need for furth"
    },
    {
     "title": "Record-high gas prices, AI and inflation: the 2026 US economy in six charts",
@@ -5485,43 +5493,55 @@
     "desc": "Economic data from 2026 shows why the US economy has felt unstable for many during a rollercoaster year It was a rollercoaster year for the US economy: war in the Middle East, record-high gas prices, the two largest shar"
    },
    {
-    "title": "Fed Officials Worried This Month That Inflation Progress Has Stalled",
-    "source": "WSJ",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYUJRUXQtUVllaFJMYnFoR19WT3BBcGY3Q1pMVG52V3RuM3pWWGJiN1MyOHhCcU9HN1BNbU80STJyWHlYNWNoTWNTY1c4ZzRHNnNsV0VkelMzekNkMjFGZm9semdKOEpHQ3dTcVZNLTl1WmRzN2Z3a283dTd5ZWFOa2pISHBYamxYS2NNU0pIYWU5NXd0Q09FWVlkZzJXU2E4QklYTnlRU1VWOFY3bjdVTzB1Y3JPUVhEVklmQlpn?oc=5",
-    "at": "2026-12-30T19:11:00.000Z"
+    "title": "Kevin McCallister’s Grocery Trip in ‘Home Alone’ Adjusted for Inflation: $19.83 Becomes…",
+    "source": "Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNDUzUXZzekIzYTVyOXFuNFkxVW54SHRpdTd6WlBtcWRrc2h0N0F0MThWUXJVV3A5VmFXcEhPdE12Tl9YeEo2MTNuNlZYVng2UU8wYUt4c2w0bldQU2lmc2tBYXEwMmU5Skwza2JOZG1IZTRZTnNiOXNob0hjNG1CbUo0WU5FNkR1aUFYY29URDQ2RWFYS0diWg?oc=5",
+    "at": "2026-12-31T02:30:00.000Z"
    },
    {
-    "title": "Nigeria central bank sees faster growth, lower inflation in 2027",
+    "title": "Australian shares set for smallest annual gain since 2014 as inflation, rate hikes bite",
     "source": "Reuters",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNczRHZHM2dFM3bmdnNUlWYllXd3FSNjdjcXpfWFlRU00wVk9kbk1oa0RTM0tJakYzY2hqUEs3NGpxOVZ6UjM2QTJjMDFuNDVRV0lBVHBiTndtRlZhelh1cVhoU2ZWX21oTVFoYVc5YkM0WWlKRlNWR0NrSVlEOUd2VWlKY1FKRVYwSkNhWHd2czFyaHNwVGYxU01Qdm1WRjVlNnpPTGdWaGdOb19FaEE?oc=5",
-    "at": "2026-12-30T17:00:27.000Z"
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbVFKNUdkLV9Day14UEMwWDZ4cXFoYVhXRmdDaElkaFJqSnJDcjlod3B1cENWT3Z2S2ZKT2c3YlVFd015SkVGV0EwemNHV0dkMDdOblF4YlViT2NRd2EwY0pqX2Z6WlpqbUpLVTJJYkJ3UjlMdEZ3WWw4dG1OM2FXSlN6YWlqNVFLbUZDVk5vMEVxbzZEWU5kbXJfd2NTaktVZDdKdHFCLTlwMGJHcG1kQUdPd1pxN3NERnVQQXBEMklzVGRPdElmbWd6eGg?oc=5",
+    "at": "2026-12-31T00:20:00.000Z"
    },
    {
-    "title": "How far is the Fed willing to go to smother inflation? Meeting minutes may offer more clues about the December vote — and the next one.",
-    "source": "MarketWatch",
-    "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPU0lzV3d5OUFmTVVIeHBNVFJuVnBSbTZmMjlVTGNVM1gxMU1aRWRIbWhzUG9nMWt2akFWVWx1Z3l2aEhMaVhuVmpwRWYxRkJIXzkyQmZjQWdNNFZHQkgtN05OT0tTTjBMdk16RUVrRnV0S0h5VVEyNVFJMUVRQjdlamZIQkxXZGpHLXViMFhPdjlPY1U4ajloT2NqXy14ZU9QRzl3eU9DalMwRXQ5SUV0NHB3T2lxX1ZaRFlIUEZSQ0JQOXZaX1I3dWprS1haSEtZNVlhTzJPMTF5cmNlcEhQQzNZMUs1eGpfMmVhR2FwZjk2RU5XZ2VCbnYzdXltUlNZYjM1WA?oc=5",
-    "at": "2026-12-30T16:41:00.000Z"
+    "title": "South Korea’s Annual Inflation Accelerates in 2026",
+    "source": "WSJ",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUlFrNGp4V290dFhBSldKb2lUUjFtTGxfWUxtMHRWVUJzNDNZd0JieVJ3MTB2RDJad0IyZEdJUXlnRDZnM1BaUlpJR0dUai1BTGV4NVdrbXJnREtNWjVIbWdtVDBfb2ZaN0w0bFZqX3huZ2F1RWlsQUJjTmJQbHRnTy1vOTlwdlJ0R1llWlZnWQ?oc=5",
+    "at": "2026-12-30T23:40:00.000Z"
    },
    {
-    "title": "Map Shows Where Gas Prices Are Falling Fastest Before 2027",
-    "source": "Newsweek",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZnhWZzc0djlVZGE2V0JZZWNmbGlPXzJzbEhDNnEzRDZTNGNDZW9QNjNrSldHSGcwQ0hRMTVSdkJueEk0MF9NVTl5Wk80T1pFQ2RfZ19WbWJOdzBtS2d4NjlhQ3NIREdFbWRianNFeC1JYjUycU9HZVNNVzZOdEhsemlVdUdrRmd5LVE?oc=5",
-    "at": "2026-12-30T16:40:00.000Z"
+    "title": "South Korea inflation quickens to 2.7% in 2026, keeps policy tightening bias alive",
+    "source": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaXRROEJfb19ocTJpd2dOdlRId2pJdjl4NjRnOG9RQlY4dmJmWV9nZ1FSWlNrMWtyT0IxQ0x5ekxIXy1kS3RGckUtTE5wT1dFQXhZQVNNXzlPWk00X0drb0VFNkVkX3ZQMmdtS1pDWXlSbzRmYkRLdG1tMlNZYS0wOEZzTFBMRkpfWm9VcTQta2ZTWVRDbmJoUDFqNlAyaUZrdm1wRUUzS2QzUGdOcUxrbmNBWkNOWWotTzlHenB1ckh4Zi1DS013?oc=5",
+    "at": "2026-12-30T23:33:55.000Z"
    },
    {
-    "title": "Gold Holds Decline as Treasury Yields Climb on Inflation Risk",
-    "source": "Bloomberg",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcER6SzdQVHR1N2NZY1FQOEdUX1hXVmNGWXdSNnEyQVctbXdES25Ga19ySF9hUzZaZzU2WnZRQW5MbjhRbDF5R0tSNVNtUmNNaTNVeDJ6djR5aEVWSHJxTnJoaUV1RU1TcjNHQkg4RzJZOWZZaEp1SUhseVVkRkk1Uzg3OV9GalZHN1BUU2xPdkJyV1dJNVdyX1A4WkQxajZRWlVzbGdiM3hCT2ozMUpiaVJR?oc=5",
-    "at": "2026-12-30T16:13:49.000Z"
-   },
-   {
-    "title": "Investors brace for Fed minutes that could give insight on inflation battle",
-    "source": "CBS News",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNnplakhraVl2b2dfSXliS2xiQUd0Y1NEV0YyaE54NTRDN3lvZ2V6Nl91UXZKWnFKVkFUSG5udlB0OHNmUXFGMkQtdmE2a1YzaFlNOThxLS16aW9YVkVlaFJ3MTFIMEUyTERZZTJCTGJNa2FwWkhPV28xNm0xX1J1UEViNFJudHY5UG1pcUhMMEMzc0RLQXVWeFlETHRyYUktSUZhWU42NTREQQ?oc=5",
-    "at": "2026-12-30T15:30:00.000Z"
+    "title": "Inflation’s character could be shifting, expert says after latest Fed meeting",
+    "source": "Fox Business",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CTWNvN3BCRm5EcXd3Qi0ydVJKWk9EdUt5OUwtRWRWc3Q2djRSUWZlUWo5T3c4Ri1rVTBmU0JNNTRiOVF4TkNVQlF3OF9Ba3liSEhHQU5KSGlIbEk?oc=5",
+    "at": "2026-12-30T22:04:12.000Z"
    }
   ],
   "jobs": [
+   {
+    "title": "Maryland's unemployment system remains down 4 weeks after cyberattack",
+    "source": "CBS News",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTjBWWTV3SWt4YWx5a0FqVk4xRVd0ZTRtZ1EtZ3ZjX0o4MVpJdDlTcjhHY0NiVTJwMnZiNnNoTVVBTnpGeTZ3Sl9mYU10TWlsMXQ1aUFuMGhJYzVjVkpydjZDYnNrcG91Sm1fcFgyOG5HQjNaVUQ3SXNYdVk5Rk5kd2RsWnl0TVlVYkdrYldiOGJtdkU3T3c?oc=5",
+    "at": "2026-12-30T23:37:13.000Z"
+   },
+   {
+    "title": "Maryland’s unemployment system remains down 4 weeks after cyberattack",
+    "source": "CBS News",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbXJHeTRjS291WWNkeFFoWklCckc5SVhUQzNKQ25Xa2p2djI3dDF5RmFLMGsyT2RTLTQ5NTNkYnFxOHlBV0hndXhua2ZBVGJGU1lNa09QRVNXbFdIM1lFMk9DQm1sQUpaM1B2djdRUnNadEVQWXE0OG0yU2FsVWMxcTE0S2VubjgySUJvck9yUXBNRWNqOUpmc2wyd2Nrdzg4aWI1WkFKSUFWcnFUMVE?oc=5",
+    "at": "2026-12-30T22:13:00.000Z"
+   },
+   {
+    "title": "HR Company Deel Just Launched a ‘Layoffs as a Service’ Tool: A Company Announcement Followed by a Party Emoji Sparks Backlash Amid Era of AI Job Cuts",
+    "source": "Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQ1JCRmh4SmVWRDJ5QlRNT1ZzcEVUM0VyQTFaUXVQWkN0SXFlZGVIaTA1bC1hM3B2dXlwSnV1Wk5BQU5VTFhlZFJsS1hzSUFOT1c5d1FhSFA0TWU1anRQdGRwR0hnMkcySjJDa19XdVpJSkZ6QVF6ZDNRRVdZVVFkVDJpZ3E5OGx3SUpVZ3daUHBJTDZ2dmkxMXJB?oc=5",
+    "at": "2026-12-30T18:49:16.000Z"
+   },
    {
     "title": "US judge will not block Meta layoffs allegedly guided by AI tools",
     "source": "Reuters",
@@ -5551,34 +5571,26 @@
     "source": "CBS News",
     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1QRkcxMHVaZ3UyVC1RUE42UFlBZE5oRDdwazlyNXE1X2puUFIya3hreVlpZHRtVVVHT09PdXJLVzVpbU8wdzJuUmxUNXVnaDM3dGtzemdFczVPMkV0RDRrb0dVckUxWi1BbnhaRXBfUWFwTG5LbW9MUlVocw?oc=5",
     "at": "2026-12-30T00:55:00.000Z"
-   },
-   {
-    "title": "AMZN Stock Alert: What to Know as Claude Forecasts Amazon Layoffs in 2027",
-    "source": "Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPek9EeTdlQmQwTTdPUmVXNGdXN0hVTTJOcmlSNkh3Wm9RaWlDZUZqcndTUTdJS1FjNnhHSGlYdTd0bl9rd3RjWGxIeTE4a0JnTEhyRXdWWndXRjE4M0pxY0RuSFAzMVN4TU1xNzVPclRyQ25IN041NEc1aEF2TFJQLWc1Vm5RallhSVY0UWVicUhzWG9mb0NhQg?oc=5",
-    "at": "2026-12-28T21:44:23.000Z"
    }
   ],
   "debt": [
    {
-    "title": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performed.",
-    "source": "MarketWatch",
-    "link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories",
-    "at": "2026-12-30T18:34:00.000Z",
-    "image": "https://images.mktw.net/im-12363987",
-    "desc": "10-year and 30-year Treasurys have seen an usually long stretch of rising yields this month."
+    "title": "3 Dividend Stocks That Could Look Better Than Bonds If Treasury Yields Stay High",
+    "source": "Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZzVUWTA5U0RJWWs5M0dtTkdPODB3UG5QaElmWWVseTMzTE9ocDlKVVpYQ3J4RFYwNDl2MUhQUEx1bXZkUFpWYnV0WWh0WjNqSWh1Q1FrdmdQT1M2LVhkdHRoX1hKbUZNRWFZeXIxOGpQZmRlTGNadUFvRklIRnlMcldnVFd3WDdzYVN6ZXZwTWFiWUxPdEJ1dA?oc=5",
+    "at": "2026-12-31T04:22:00.000Z"
    },
    {
-    "title": "Gold Holds Decline as Treasury Yields Climb on Inflation Risk",
-    "source": "Bloomberg",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcER6SzdQVHR1N2NZY1FQOEdUX1hXVmNGWXdSNnEyQVctbXdES25Ga19ySF9hUzZaZzU2WnZRQW5MbjhRbDF5R0tSNVNtUmNNaTNVeDJ6djR5aEVWSHJxTnJoaUV1RU1TcjNHQkg4RzJZOWZZaEp1SUhseVVkRkk1Uzg3OV9GalZHN1BUU2xPdkJyV1dJNVdyX1A4WkQxajZRWlVzbGdiM3hCT2ozMUpiaVJR?oc=5",
-    "at": "2026-12-30T16:13:49.000Z"
-   },
-   {
-    "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+    "title": "Short-term Treasury yields inch lower as investors assess Fed minutes",
     "source": "CNBC",
     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE53X1pic05teW5ya0xiYlkzZzNjU1huSjBVX2c2RXdfOUtWaEpsaGFuRnJCUFRhTVZJWUtKTDRXVUZNREdnbk5PdzBDVDVubS02Wi1yRHpPckpGV0hXV3Nia01raG5qMktCYTVVZ3g4WdIBdEFVX3lxTFB0dkZycGdzWjhqQ09kdndzNV9nbnJLQTZ5MnlTNklPZURnaDVyNWhBYjcwTDVGWFZ1cGtidGlwaGo3NERfQmNhSFB5QnZieTRvVHNYLU1NS1RfOEQzX2ctdUdDb2JsSHhJM0xjeEIwTHRua2Zt?oc=5",
     "at": "2026-12-30T07:49:43.000Z"
+   },
+   {
+    "title": "Bitcoin slips as Treasury yields top 5%, ETF outflows return",
+    "source": "Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcTh3RW8wNUJiaU12OGtZRzlRdk9aUkJRLV9qY05rX0RSUlA0b0FlZXpkU0J2WEJTWDUxLUg1TUkwa3JQRFkyNC1KSi1QM1ZRODdXN2IxRnViZEgzWEw0Q0czdVQ4Y1RBWlpiSUtKOWgzNHBrOTRFNXVRYXZlUkpVNHB2dHJDcm8wZGZKMUZlbV90UGFxSFB2aldGRXlKUmM?oc=5",
+    "at": "2026-12-30T07:13:00.000Z"
    },
    {
     "title": "U.S. Stocks Fall Amid Higher Treasury Yields, Light Trading",
@@ -5605,10 +5617,10 @@
     "at": "2026-12-29T19:21:00.000Z"
    },
    {
-    "title": "Gold Edges Higher as Traders Look Beyond US Airstrikes on Cuba",
-    "source": "Bloomberg",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZjE1LVRXbTdCaF9YbFgzeXQ1YWRPX0dWMGF2UkFndGFZOGZYZjRsRFU0QjNrMzRaeXQ4b1pESXo1MGR3bVpiS3FSdjU0NndhNzNGZjFZWmJiaV9sejVXd1JKUjhidkNISk9ySTF0SkJUUjdScGNZeWFzeUNHNlJ3Y1k2V2RoempFTjZ6NnI4SWFzeU5CbnBTVXVmelY4X3hkYTJwYzZTR3RpeHhXanU1cHhBSQ?oc=5",
-    "at": "2026-12-29T19:14:16.000Z"
+    "title": "Treasury yields rise ahead of 7-year note auction, Fed minutes",
+    "source": "Quartz",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1EQjlrdDFrRlZnVFBiUDlNaGxha1BiQmY1ZENxR0o5a01KaDd1bUJyTlRtbTNQTks0cXNESGNncVN2SWh0bENyajNMRk44OXpLdjBMWVYzMzBkRldReTJqVTZ1Vll0ZXM0eTQtcUk5V0xrSnIyMjVaSg?oc=5",
+    "at": "2026-12-29T13:46:46.000Z"
    }
   ]
  }
