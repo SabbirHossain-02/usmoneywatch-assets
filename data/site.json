@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T19:52:22.101Z",
+ "updated": "2027-01-01T06:57:35.848Z",
  "ticker": [
   {
    "name": "Mortgage, 30-yr",
@@ -31,10 +31,10 @@
   },
   {
    "name": "10-yr Treasury",
-   "value": "5.07%",
-   "dir": "up",
-   "asOf": "2026-12-29",
-   "when": "Dec 29"
+   "value": "5.06%",
+   "dir": "down",
+   "asOf": "2026-12-30",
+   "when": "Dec 30"
   }
  ],
  "videos": [
@@ -4762,114 +4762,114 @@
     },
     {
      "name": "10-year Treasury yield",
-     "value": "5.07%",
-     "when": "Dec 29",
-     "asOf": "2026-12-29",
-     "change": "+0.95 pts vs. a year ago",
+     "value": "5.06%",
+     "when": "Dec 30",
+     "asOf": "2026-12-30",
+     "change": "+0.92 pts vs. a year ago",
      "dir": "up",
      "tone": "bad",
      "spark": [
-      4.62,
-      4.62,
-      4.79,
-      4.57,
       4.55,
-      4.52,
-      4.54,
-      4.53,
-      4.25,
-      4.28,
-      4.32,
-      4.25,
-      4.35,
-      4.2,
-      4.34,
-      4.29,
-      4.32,
-      4.25,
-      4.37,
-      4.45,
-      4.54,
-      4.41,
-      4.51,
-      4.41,
-      4.34,
-      4.24,
-      4.42,
+      4.67,
+      4.78,
+      4.6,
+      4.55,
+      4.43,
+      4.62,
       4.5,
-      4.35,
-      4.34,
-      4.22,
       4.29,
+      4.29,
+      4.27,
+      4.24,
+      4.38,
+      4.06,
+      4.4,
+      4.34,
+      4.29,
+      4.33,
+      4.37,
+      4.43,
+      4.51,
+      4.46,
+      4.49,
+      4.46,
       4.3,
+      4.26,
+      4.34,
+      4.46,
+      4.4,
+      4.38,
+      4.22,
+      4.24,
+      4.29,
+      4.24,
+      4.17,
+      4.01,
+      4.11,
+      4.18,
+      4.1,
+      4.14,
+      4.02,
+      4.02,
+      4.11,
+      4.11,
+      4.13,
+      4.04,
+      4.09,
+      4.18,
+      4.15,
+      4.18,
+      4.18,
+      4.19,
+      4.17,
+      4.24,
       4.26,
       4.22,
       4.04,
-      4.06,
-      4.16,
+      4.03,
+      4.05,
       4.12,
-      4.13,
-      3.99,
-      4.01,
-      4.11,
-      4.11,
-      4.14,
-      4.06,
-      4.09,
-      4.17,
-      4.18,
-      4.17,
-      4.14,
-      4.15,
-      4.15,
-      4.26,
-      4.24,
-      4.21,
-      4.09,
-      4.08,
-      3.97,
-      4.15,
-      4.28,
-      4.39,
-      4.44,
+      4.23,
+      4.34,
       4.35,
-      4.31,
+      4.34,
+      4.3,
       4.26,
-      4.31,
-      4.39,
-      4.38,
-      4.59,
-      4.56,
-      4.47,
-      4.56,
-      4.47,
+      4.35,
+      4.45,
+      4.42,
+      4.61,
       4.5,
-      4.44,
-      4.56,
-      4.55,
-      4.67,
-      4.67,
-      4.63,
+      4.46,
+      4.53,
+      4.43,
+      4.41,
+      4.48,
+      4.54,
+      4.57,
+      4.71,
       4.68,
-      4.65,
-      4.66,
-      4.79,
-      4.95,
-      4.94,
-      5.18,
-      5.24,
-      5.22,
-      5.09,
-      5,
-      4.94,
-      4.86,
-      5.12,
-      4.92,
-      5.06,
+      4.69,
+      4.63,
+      4.69,
+      4.67,
+      4.77,
+      4.96,
       5.01,
-      4.84,
-      5.02,
-      5.07
+      5.17,
+      5.28,
+      5.24,
+      5.15,
+      5,
+      4.91,
+      4.88,
+      5.1,
+      4.91,
+      5.07,
+      4.92,
+      4.9,
+      5.03,
+      5.06
      ],
      "source": "Federal Reserve"
     }
@@ -5315,12 +5315,28 @@
  "news": {
   "top": [
    {
-    "title": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
+    "title": "Trump raises U.S. tariffs on Canadian cars and auto parts to 35%",
+    "source": "CBS News",
+    "link": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/",
+    "at": "2027-01-01T02:35:31.000Z",
+    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/31/959ec674-d884-4ad4-b588-a5697dedda9d/thumbnail/1200x630/ac3e1b6e933a63c3c668df94d74c307c/gettyimages-646896630.jpg",
+    "desc": "President Trump said the steeper tariffs are aimed at countering Canadian levies on the American car industry."
+   },
+   {
+    "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
     "source": "MarketWatch",
-    "link": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories",
-    "at": "2026-12-31T19:21:00.000Z",
-    "image": "https://images.mktw.net/im-00756195",
-    "desc": "2026 was supposed to be a reset for the housing market. It wasn’t."
+    "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+    "at": "2026-12-31T23:45:00.000Z",
+    "image": "https://images.mktw.net/im-88436405",
+    "desc": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”"
+   },
+   {
+    "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+    "at": "2026-12-31T23:20:27.000Z",
+    "image": "https://i.guim.co.uk/img/media/a6ecba203572ebce6e2030f69514f14ce96a012a/333_0_3333_2667/master/3333.jpg?width=700&quality=85&auto=format&fit=max&s=f3e681f68d15406b21ad3747bd4b6317",
+    "desc": "However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the"
    },
    {
     "title": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
@@ -5331,28 +5347,12 @@
     "desc": "Experts forecast trends in the housing market for 2027, including how the artificial intelligence boom could reshape all aspects of residential real estate."
    },
    {
-    "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
-    "at": "2026-12-31T17:05:15.000Z",
-    "image": "https://i.guim.co.uk/img/media/44e1f5ca41311108d4f1fafb33a92ed23e9b8f9d/0_0_4688_3751/master/4688.jpg?width=700&quality=85&auto=format&fit=max&s=8e7e466a6b3553971548588c2b8da3a9",
-    "desc": "Brent crude on track to close year 45% higher than at start of 2026 after reports president met national security aides Donald Trump has caused a jump in global oil prices after reportedly meeting with US security offici"
-   },
-   {
     "title": "U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets",
     "source": "The New York Times",
     "link": "https://www.nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html",
     "at": "2026-12-31T12:00:50.000Z",
     "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30xp-airlines/30xp-airlines-mediumSquareAt3X.jpg",
     "desc": "Several airlines and industry groups said the proposed 10 percent tariff on aircraft from Brazil could disrupt operations and lead to higher fares."
-   },
-   {
-    "title": "When does the 2027 Social Security COLA start? See the dates.",
-    "source": "CBS News",
-    "link": "https://www.cbsnews.com/news/social-security-2027-cola-payment-dates/",
-    "at": "2026-12-30T16:07:41.000Z",
-    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/06/10/168f2081-94fb-4662-ba66-27093da8379b/thumbnail/1200x630/9b016eac466229d8e524cb19055b960e/gettyimages-2177065780.jpg",
-    "desc": "The 3.6% cost-of-living adjustment will reach some recipients on Dec. 31, but most Social Security beneficiaries will have to wait until 2027."
    },
    {
     "title": "2026 was a roller-coaster year for fuel prices. What's next for 2027?",
@@ -5363,12 +5363,28 @@
     "desc": "2026 was a bumpy ride for drivers, as they navigated high and fast-changing fuel prices. They made their displeasure known in the midterm elections."
    },
    {
-    "title": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
+    "title": "When does the 2027 Social Security COLA start? See the dates.",
+    "source": "CBS News",
+    "link": "https://www.cbsnews.com/news/social-security-2027-cola-payment-dates/",
+    "at": "2026-12-30T16:07:41.000Z",
+    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/06/10/168f2081-94fb-4662-ba66-27093da8379b/thumbnail/1200x630/9b016eac466229d8e524cb19055b960e/gettyimages-2177065780.jpg",
+    "desc": "The 3.6% cost-of-living adjustment will reach some recipients on Dec. 31, but most Social Security beneficiaries will have to wait until 2027."
+   },
+   {
+    "title": "Social Security’s future, Dolly Parton’s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026",
     "source": "MarketWatch",
-    "link": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories",
-    "at": "2026-12-31T18:43:00.000Z",
-    "image": "https://images.mktw.net/im-85447883",
-    "desc": "“At some point, something is going to crack,” says one economist — and that’s when the bond market is going to rally."
+    "link": "https://www.marketwatch.com/story/social-securitys-future-dolly-partons-estate-and-college-kids-moving-into-retirement-communities-here-are-the-most-popular-retirement-stories-of-2026-f25492fd?mod=mw_rss_topstories",
+    "at": "2026-12-31T20:59:00.000Z",
+    "image": "https://images.mktw.net/im-79525034",
+    "desc": "Readers wanted to know about filing taxes and the issues bubbling with Medicare Advantage and Social Security"
+   },
+   {
+    "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+    "at": "2026-12-31T17:05:15.000Z",
+    "image": "https://i.guim.co.uk/img/media/44e1f5ca41311108d4f1fafb33a92ed23e9b8f9d/0_0_4688_3751/master/4688.jpg?width=700&quality=85&auto=format&fit=max&s=8e7e466a6b3553971548588c2b8da3a9",
+    "desc": "Brent crude on track to close year 45% higher than at start of 2026 after reports president met national security aides Donald Trump has caused a jump in global oil prices after reportedly meeting with US security offici"
    },
    {
     "title": "Where investors see opportunity in commercial real estate in 2027",
@@ -5377,14 +5393,6 @@
     "at": "2026-12-30T16:02:34.000Z",
     "image": "https://image.cnbcfm.com/api/v1/image/108560899-1796062487524-gettyimages-2241476217-anotherday129720131_ryzc8i7z.jpeg?v=1796062493&w=1920&h=1080",
     "desc": "CNBC's Property Play surveys where investors see opportunity in commercial real estate in 2027."
-   },
-   {
-    "title": "US housing market is in a slump – and next year might not be much better",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/31/us-housing-market-slump",
-    "at": "2026-12-31T11:00:48.000Z",
-    "image": "https://i.guim.co.uk/img/media/d6634a2330941253261eb901a8615011fa710a39/400_0_4000_3200/master/4000.jpg?width=700&quality=85&auto=format&fit=max&s=0faa02ce1557e2aab3eace6e8b5f1796",
-    "desc": "‘Toxic combination’ of high mortgage rates, high house prices and weak sales have caused pain – will the new Congress act? It’s been a rough year for the housing market. Next year isn’t expected to be much better. The ho"
    },
    {
     "title": "Fed Officials Said Progress on Taming Inflation Had ‘Stalled’",
@@ -5401,14 +5409,6 @@
     "at": "2026-12-30T15:21:18.000Z",
     "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/30/ced37ee5-655d-4d7a-a8ee-45d34956b7b6/thumbnail/1200x630/d35977b8430c639aaaa6af122e0a1d28/gettyimages-2277918947.jpg",
     "desc": "Shares of luxury-brand company Kering fell after a leaked video showed CEO Luca de Meo disparaging Gucci's top customers."
-   },
-   {
-    "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-    "source": "MarketWatch",
-    "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-    "at": "2026-12-31T18:15:00.000Z",
-    "image": "https://images.mktw.net/im-88436405",
-    "desc": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”"
    }
   ],
   "housing": [
@@ -5467,24 +5467,24 @@
     "at": "2026-12-29T17:56:37.000Z",
     "image": "https://image.cnbcfm.com/api/v1/image/108577853-david_Levine_3.jpg?v=1798482498&w=1920&h=1080",
     "desc": "CNBC's Diana Olick talks with Blackstone's global co-head of real estate David Levine about data centers, entertainment real estate and what he's buying now."
-   },
-   {
-    "title": "The housing market is still struggling, but prices keep rising. Here's why",
-    "source": "CNBC",
-    "link": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
-    "at": "2026-12-28T19:56:55.000Z",
-    "image": "https://image.cnbcfm.com/api/v1/image/108560266-1795803602408-gettyimages-2305797078-261121_tohomes_111.jpeg?v=1795803714&w=1920&h=1080",
-    "desc": "Home sales are dropping, mortgage demand is weakening and mortgage rates are rising. All would normally point to falling home prices."
    }
   ],
   "inflation": [
    {
-    "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+    "title": "Trump raises U.S. tariffs on Canadian cars and auto parts to 35%",
+    "source": "CBS News",
+    "link": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/",
+    "at": "2027-01-01T02:35:31.000Z",
+    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/31/959ec674-d884-4ad4-b588-a5697dedda9d/thumbnail/1200x630/ac3e1b6e933a63c3c668df94d74c307c/gettyimages-646896630.jpg",
+    "desc": "President Trump said the steeper tariffs are aimed at countering Canadian levies on the American car industry."
+   },
+   {
+    "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
     "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
-    "at": "2026-12-31T17:05:15.000Z",
-    "image": "https://i.guim.co.uk/img/media/44e1f5ca41311108d4f1fafb33a92ed23e9b8f9d/0_0_4688_3751/master/4688.jpg?width=700&quality=85&auto=format&fit=max&s=8e7e466a6b3553971548588c2b8da3a9",
-    "desc": "Brent crude on track to close year 45% higher than at start of 2026 after reports president met national security aides Donald Trump has caused a jump in global oil prices after reportedly meeting with US security offici"
+    "link": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+    "at": "2026-12-31T23:20:27.000Z",
+    "image": "https://i.guim.co.uk/img/media/a6ecba203572ebce6e2030f69514f14ce96a012a/333_0_3333_2667/master/3333.jpg?width=700&quality=85&auto=format&fit=max&s=f3e681f68d15406b21ad3747bd4b6317",
+    "desc": "However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the"
    },
    {
     "title": "U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets",
@@ -5495,12 +5495,12 @@
     "desc": "Several airlines and industry groups said the proposed 10 percent tariff on aircraft from Brazil could disrupt operations and lead to higher fares."
    },
    {
-    "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
+    "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
     "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
-    "at": "2026-12-30T21:20:02.000Z",
-    "image": "https://i.guim.co.uk/img/media/c176fd503e10330da191fa35eccb5f10c10a8351/330_0_3298_2639/master/3298.jpg?width=700&quality=85&auto=format&fit=max&s=e8d3554c1b7566432efe2120cee99f1a",
-    "desc": "‘Almost all’ policymakers suggest further rate increases to come – and some open to more than quarter-point rises Nearly all US Federal Reserve officials ⁠at the central bank’s 8-9 December meeting saw the need for furth"
+    "link": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+    "at": "2026-12-31T17:05:15.000Z",
+    "image": "https://i.guim.co.uk/img/media/44e1f5ca41311108d4f1fafb33a92ed23e9b8f9d/0_0_4688_3751/master/4688.jpg?width=700&quality=85&auto=format&fit=max&s=8e7e466a6b3553971548588c2b8da3a9",
+    "desc": "Brent crude on track to close year 45% higher than at start of 2026 after reports president met national security aides Donald Trump has caused a jump in global oil prices after reportedly meeting with US security offici"
    },
    {
     "title": "Fed Officials Said Progress on Taming Inflation Had ‘Stalled’",
@@ -5511,44 +5511,52 @@
     "desc": "Minutes from the Federal Reserve’s December meeting showed that some policymakers supported a half-point rate increase to help bring inflation closer to the central bank’s 2 percent target."
    },
    {
+    "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
+    "at": "2026-12-30T21:20:02.000Z",
+    "image": "https://i.guim.co.uk/img/media/c176fd503e10330da191fa35eccb5f10c10a8351/330_0_3298_2639/master/3298.jpg?width=700&quality=85&auto=format&fit=max&s=e8d3554c1b7566432efe2120cee99f1a",
+    "desc": "‘Almost all’ policymakers suggest further rate increases to come – and some open to more than quarter-point rises Nearly all US Federal Reserve officials ⁠at the central bank’s 8-9 December meeting saw the need for furth"
+   },
+   {
     "title": "Record-high gas prices, AI and inflation: the 2026 US economy in six charts",
     "source": "The Guardian",
     "link": "https://www.theguardian.com/business/2026/dec/29/us-economy-in-charts-2026",
     "at": "2026-12-29T11:00:50.000Z",
     "image": "https://i.guim.co.uk/img/media/2b65aa4d95b0c1a7511955dd159cca09df6019cb/0_0_3000_2400/master/3000.jpg?width=700&quality=85&auto=format&fit=max&s=307cfe31ab5335c3ac36348e64c2168d",
     "desc": "Economic data from 2026 shows why the US economy has felt unstable for many during a rollercoaster year It was a rollercoaster year for the US economy: war in the Middle East, record-high gas prices, the two largest shar"
-   },
-   {
-    "title": "Dollar Extends Rally to Reach Highest Level Since March 2025",
-    "source": "Bloomberg",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdVM0dS1DTTBWMEtjTlItSWtDSm5ZOEdGU0hSZ1VySXBFNlc0X1Q3RzBSVlg0aFVJQzV0VEZNS0pvMEF1Y1U0Z2EwV3Y4UzJYU3NldGdLcDZ3QUZUdGVnbHl4ZUJhZV96alZ2R2FVX3Z0eFNLRGpwcDRSRURpTV9BMnhvMkpaMnBScjJpeWthWVJxX3QzajNJT2RkelJxeGdUcjhNVmZqWThRLWF1S1V6Sg?oc=5",
-    "at": "2026-12-31T18:54:30.000Z"
-   },
-   {
-    "title": "US Futures Slump as Surging Copper, Oil Reignite Inflation Fears",
-    "source": "Bloomberg",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcjFuejE1dmFTSVJHSzBwTi1MS1hJVEMyc0VNZ2JEM2ZyZTlsTjhuR2lqblg2UUdlZEQzZ3JOay12eDQ5TGEwSDJXYjFRRk0zbjdVMFN2eW9ERXZaZDlQcDNnU2V6SC0tWnZxeHQ5SlRDSG9CcDVqbE1tR3hNWG4xNmI4em0tcTh3TW95RFlSRTdLd3N2VmlFMWNScFZ3a3VMZTE3Nk56NXVKQi15R2lKSmVMMTU?oc=5",
-    "at": "2026-12-31T18:20:29.000Z"
-   },
-   {
-    "title": "Three big things that will shape the U.S. economy in 2027",
-    "source": "MarketWatch",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTFBqS2luODF0MTBDU1Y1a1lBUTN1WE9DUzlkNXRFeTdESFptSTdrQml1ZXVNYWdWQ2hiNDJuenlydFlfeWxoQWZPVXNGMEtvVnFrNkFFeXNVUEEyTl8takl6X25DUFNXbVNSaHFkVWVXenEzR2hUYkMyUTZMei1IeDVuX003b1pDSkN5YzNSQmJCMlJrZFltRExic0NUS25M?oc=5",
-    "at": "2026-12-31T16:52:00.000Z"
    }
   ],
   "jobs": [
    {
+    "title": "Switzerland’s surplus bankers: unemployment in sector hits record high",
+    "source": "Financial Times",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRXJiakxhUXVVamlyT3o1dk5ET0hqRFBVTlZNMVFnS2N6ZXB6cjJKcWdxQmo1cHdMd2hSMXhGTkhfRlBOeFFNOTF5Xzdjc3lfT2s0OXRJaHcwMmx5MS1xYWNOb29LRjBxajNBalZ2ZUVTOHROaU9ibTZYYWVGeVFybmJrSTQ?oc=5",
+    "at": "2027-01-01T05:01:04.000Z"
+   },
+   {
     "title": "Virginia becomes 5th state this month to declare emergency due to escalating cyberattacks",
     "source": "CBS News",
     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQXN3UzZxOFJTcUdiY2lXaTN4LUhTbXVZZGpkR3A5YnVDamNNaU85Mlc0cU40QXh5ZFlYSWh2eHgzaW5QR0lweWdKUGh5bEJIX2tmZWhiSEsweFdvQzFyUngwU1VBaXpqaHBrMzdTRlpBQ0J2M1R1TU1xWUV4czFWWS05eWFQRW1qdEpxbw?oc=5",
-    "at": "2026-12-31T19:36:55.000Z"
+    "at": "2026-12-31T19:36:00.000Z"
    },
    {
     "title": "Unemployment benefit applications rise slightly but stay near historic lows",
     "source": "PBS",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUVplTDREc3FKbEZVSHN1SWdjQ09BSDU3dzlmdTNJSUtlaWJIQm8zaFNPSkowTndqQjJ0M0NPQkhvbkU1UDNGc3BaS1JnWTZkY2FQZThmZ0RIV3R4MWtweUpGaWxjSzBfWjRLQkFSem02MnB3R0FXOExKdlRYSEhXS3JfUklzd1JGbU5NZkYxOU9hbUxIMlIwTE9QQVNpWkgtVGlnZ183dC1aRnViYWdVMmNR?oc=5",
     "at": "2026-12-31T18:39:13.000Z"
+   },
+   {
+    "title": "Unemployment benefit applications rise slightly, yet remain near historic lows",
+    "source": "Los Angeles Times",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOXhOMmRZNUdlRHhxZGY2Y21oY0ZhSEVHZjFtV2VxX3VuOWNLUUxpUzNnM3VYZnl3RzhsU0N1TUlSTUc1WFhJUGlWRWNINzNXQzhEaVdIbVZqSkF6VHI0MzhRNFhQRG5qUjdacm5IMVpxY1pNY3d3eVFoeDJvNkViUV90aFZsbWlTdTA3LWotQjFlY3gwZFp4R3dkY2dxNXRzQ1Q1X09jSk1fcU5VeVFtOHQ0MFFrVk0tTkxpanBpQzBrWHdtRFE?oc=5",
+    "at": "2026-12-31T18:17:43.000Z"
+   },
+   {
+    "title": "US weekly jobless claims edge up from cyber-attack induced lows",
+    "source": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYU53bEF0TDYyOWdWUVl0a0hoU1A3VmhKbmI2bHRlT2xXV3RsSzg1SHlwbC1HT21XM01ldV93Wms1dHZzM29WR3J2MWtpMzNHUzVDUExKbDEyQ05hNmNacEFPMFpLSW8xbkFkN1N2YS1FNDAwRElKTTRZWEVBWUFNSE0xdVd3SFNBUlZReGJUekk2dw?oc=5",
+    "at": "2026-12-31T16:42:37.000Z"
    },
    {
     "title": "Opinion | Unemployment Stats Look Good. Why Aren’t People Getting Raises?",
@@ -5563,28 +5571,10 @@
     "at": "2026-12-31T15:37:00.000Z"
    },
    {
-    "title": "AI Is Crushing the UK Job Market as Graduate Opportunities Plunge Nearly 80%, Recruiter Warns",
-    "source": "Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQnUzamtTbFpyTE9Ob1VIbDJad3A5TmI4UmQ5Ym9WZlQxZnB4dHNSSk9XTDBKRV9vSC1TdV9SLVZmOHRfSThQS25VZ18yY3M2WFE2NW01SlFRNTE2a09tQ3R6VVVRNnc3RWEwUWlaUUJ2VWVqYU1zVXlOQnJJQVlGRXN3d05LNXY2Z3Vv?oc=5",
-    "at": "2026-12-31T15:24:13.000Z"
-   },
-   {
-    "title": "Unemployment benefit period to be cut by 60 days",
+    "title": "Guernsey cuts maximum unemployment benefit period by 60 days",
     "source": "BBC",
     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1QQTQ1dTVJTk9VaHh4RnQwNXkwMWRVMWRWRVlIVjFfbDlBeVdqMzZKbFU5VnJVZ1daZ3dQdjNvLUlQRWo4cEFyQTcxajh5bHRDZzMwR2lBeXdUNzA?oc=5",
     "at": "2026-12-31T11:31:34.000Z"
-   },
-   {
-    "title": "Silicon Valley’s tech workers faced a new reality in 2026: AI boom, shrinking workforces",
-    "source": "Los Angeles Times",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOHF3ZFFDT1U5dko0N001Z2NjM1ZJNmdyV0N3eDBvODR2dWh1Z2VpRGZaak9KYlNWYm9vVGhfX2htejdVTDlSdzFDUG9tUkxEbFp3MnRpZVA2N3pqYjNQRW5ENmJFUXdsOGxZQURYRnFlOG1wYkxNUFRqRlJrdXdkdkw2bkJLQ053YVNrdmhuRU9mVkFDRy0tdVMzN19tTGtab2FpWHRRVllEUUdKaHpDbnJ5RHpmVWY3VS14dDRxSQ?oc=5",
-    "at": "2026-12-31T11:00:00.000Z"
-   },
-   {
-    "title": "The US Economy Enters 2027 on Solid Footing But With New Risks",
-    "source": "Bloomberg",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQalAtX2k4Q2Rmb1F0RDNiZ252TmlsZU5RUlBEbEp2VHl0N0hGMGl3NEx4d3JEU1EwVXY4MFdUWFMxXzlmWC1HeEJaeVQ1ODBjTVg5NmlxWkZVdUJUbkw3aGlyZHF2emZaTElSaThrcC1DQ1B4VFZBY01ia3ExMGVmQVdXYlNQcTktc2JJenpzUUtMajdudGNYdUZ1QTRuUElqMFE3dlRzbHRUYjRMZm1yOGZFZjAwUXR1?oc=5",
-    "at": "2026-12-31T11:00:00.000Z"
    }
   ],
   "debt": [
@@ -5597,16 +5587,34 @@
     "desc": "“At some point, something is going to crack,” says one economist — and that’s when the bond market is going to rally."
    },
    {
-    "title": "Oil, Treasury Yields Jump on Prospect of Attack on Iran",
-    "source": "WSJ",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRXFzWmVwRVotTUdaVDM0S1lveWVjZ1VWT1JsMmI3RWJxNDNnck85OG5ETWFjSHhFWGJOWTdvazd3eUQ5cVQyTG1mTEZHM3JqU0FlWnBGbEZmVnoxN1Utd1g1Q2hoQ1FPamNycndfb1ppV1p1RDhHeVpXeTBtb2o2eDNIOFhfYWRGUjV3S0JES1ZmNjlzZFprbi11RmtSNUZDVHBlaHZ4SlA4TFRkRENmVURFY3Nfb2JaQnNjOXBqczdYWXFNR1A1Q1Nlbw?oc=5",
-    "at": "2026-12-31T17:57:00.000Z"
-   },
-   {
     "title": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
     "source": "Financial Times",
     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPV0trMWVVMDNYblBMMklDU0dac3duNjR6RXY1QWhfZjNzdF9EbGVuNWY5cFRid09IajVuRUhPMjZSeW9lNkROeGUzeEVyYmRuY3IwQ1lsajRsVk9fZVl6TTMwRnlWRHhZME5iTmZwR05PT3ptWHhzQlA2R21NSk1sYmo2cXk?oc=5",
-    "at": "2026-12-31T04:47:44.000Z"
+    "at": "2026-12-31T23:03:47.000Z"
+   },
+   {
+    "title": "Market slides, oil prices soar and Treasury yields tick higher to close out a turbulent 2026",
+    "source": "Los Angeles Times",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORjhLRmtRSEUzM1VnWW1kOVdWMFhPNWY3T0pBOFdmSXFhUzRVa1RidmtkVUVYblBNTmViMWZnT3lhLTAzN2dXeVBYOWRhNGR2T3hERTZqT1JuV0pYSTQ2QU95enV5QnAzaXNKc1FsSDZDemowQU80ZjhaZnVVR2dlX09fVW9WeWwzVEFGQVJHYzAyaWc2eGNuNlQzYS0yVHMtSEFFbDVWVmpjWHdxLXBKSnJDeWFhQTVIZEhLajVFNnJ2Q0l2Q082R1R2Y0tOWFIwS3c?oc=5",
+    "at": "2026-12-31T21:50:00.000Z"
+   },
+   {
+    "title": "Stocks Fall as Oil, Treasury Yields Jump on Prospect of Attack on Iran",
+    "source": "WSJ",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRXFzWmVwRVotTUdaVDM0S1lveWVjZ1VWT1JsMmI3RWJxNDNnck85OG5ETWFjSHhFWGJOWTdvazd3eUQ5cVQyTG1mTEZHM3JqU0FlWnBGbEZmVnoxN1Utd1g1Q2hoQ1FPamNycndfb1ppV1p1RDhHeVpXeTBtb2o2eDNIOFhfYWRGUjV3S0JES1ZmNjlzZFprbi11RmtSNUZDVHBlaHZ4SlA4TFRkRENmVURFY3Nfb2JaQnNjOXBqczdYWXFNR1A1Q1Nlbw?oc=5",
+    "at": "2026-12-31T18:45:41.000Z"
+   },
+   {
+    "title": "Stock Market Oil Prices Treasury Yields | December 31 Barron’s Daily",
+    "source": "Barron's",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWHpSOGpVeThqSVRMTWpCd29VNHo4Y2pyYkw4MFR6djFCbElaUDdhaFpTclYzLVprX2hYX2RkNmsxWFZKbE9GaUl4SVZlSHlsa2F5NFRIdmxxLTBsQjVzWW1DZVg1M0ZUMS1TMGJNQ1RXd3Z6cWdldkJRQWdNM2ZFTw?oc=5",
+    "at": "2026-12-31T15:34:00.000Z"
+   },
+   {
+    "title": "10-year Treasury yield jumps to 5.2% to end 2026 as oil rallies on Iran report",
+    "source": "CNBC",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13S21aQjdUSnRfQm9pVlBicER6QVBJX0N0TEJhZll5aERlMS04ZkdVUmJ2NzlBM0w2eHZhaVp1YVo3cVdCc3ZRSThTLUU0MVdXNkVxRVVfbWxmT2hUbzJqc2tHWWZjMnNFYVZDbW530gFzQVVfeXFMT3Jhd0Z0UElWM2pPTFo0OUwzQlZBaVpCZzBfOHA4bDZrQnlOQ3lSaWhsazZCT1dBMGNvOWtHczdKRENKUDM3eWw3dzZPV2lBenllcnY5ekRiTjF2UFNuVzVDSzlGbFZRekhheUdMSjFoZ1FKTQ?oc=5",
+    "at": "2026-12-31T08:51:40.000Z"
    },
    {
     "title": "3 Dividend Stocks That Could Look Better Than Bonds If Treasury Yields Stay High",
@@ -5619,24 +5627,6 @@
     "source": "CNBC",
     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE53X1pic05teW5ya0xiYlkzZzNjU1huSjBVX2c2RXdfOUtWaEpsaGFuRnJCUFRhTVZJWUtKTDRXVUZNREdnbk5PdzBDVDVubS02Wi1yRHpPckpGV0hXV3Nia01raG5qMktCYTVVZ3g4WdIBdEFVX3lxTFB0dkZycGdzWjhqQ09kdndzNV9nbnJLQTZ5MnlTNklPZURnaDVyNWhBYjcwTDVGWFZ1cGtidGlwaGo3NERfQmNhSFB5QnZieTRvVHNYLU1NS1RfOEQzX2ctdUdDb2JsSHhJM0xjeEIwTHRua2Zt?oc=5",
     "at": "2026-12-30T07:49:43.000Z"
-   },
-   {
-    "title": "National Debt Tracker: American taxpayers (you) are now on the hook for $40,913,914,962,918.97 as of 12/29/26",
-    "source": "Fox Business",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBSNkkwZXdYVm11NjF0d3g4ckUtZGxZSl9TbjUxenkzM3dSMno4TjlIV1d2OEMxaklOcnR2ZlZmUExfS1FBZDhSQ0ZMTElEUklFa2RyM3psaUFRNGtabmZ2N2hSVzlaNi15VFVaQtIBckFVX3lxTE5rVDRJWVVtV0RsMi14NXFZcy1XX25DY0FRN0k3MnIzd29HV1BnMXVSUlB4MEs5QVRLX1RwaG5xOXZIVXotdTAtTmFwcl9RaDRJWnhuRkpLcVNRQlgtLWhQeUdtc0hPcUJPTlJzMHBtRF9Sdw?oc=5",
-    "at": "2026-12-29T21:50:00.000Z"
-   },
-   {
-    "title": "U.S. Stocks Fall Amid Higher Treasury Yields, Light Trading",
-    "source": "WSJ",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQekJvOXZFdmdoVTZfd2RTdEhtNG95Unk5SlJ0THFmTF9LRVN6LXJQQm51bGs5MmxRRFRKQ2hwRFRta0dKWF9HdXlEckZ6S2t4MWZWSjJxTTVCMTNGbDFwRGtia0RPcURmUGF4VDlnZFhVOVF3WGRhNzFadkVfWFRUbGtBckxWS2pvbmplcElYZklvV0Nuc1M5eXJrUDItR2xqWlhB?oc=5",
-    "at": "2026-12-29T21:35:00.000Z"
-   },
-   {
-    "title": "Stocks Drop as Treasury Yields Rise: Stock Market Today",
-    "source": "Kiplinger",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUUxYeDE2ZTdScTVYWGRKQ0gtNUlvY1JhZ0xjWHZPN2p1TFVzQXdBOWMweGtRTEhCbmdibk56Mm9fTlg2b05DR0hFdkNPOTJ4WXNIcm9HSHdZSExLbWZ4Q0JEc0M4eVpFY20ybFFtaFZ4MjZUME51b2RXdnl4ZTVPRkF3cHg3NkE4Tk50N2FfUWJGeG9NUzFvcWM4QnhYZw?oc=5",
-    "at": "2026-12-29T21:10:26.000Z"
    }
   ]
  }
